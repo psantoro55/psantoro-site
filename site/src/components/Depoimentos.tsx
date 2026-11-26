@@ -1,5 +1,6 @@
+import Image from "next/image";
 import Link from "next/link";
-import { comentariosRedes, depoimentos, destaqueRedes } from "@/data/depoimentos";
+import { comentariosRedes, depoimentos, destaqueRedes, printsRedes } from "@/data/depoimentos";
 import { pecaPorSlug } from "@/lib/catalogo";
 import { FaixaRolagem } from "./FaixaRolagem";
 
@@ -25,16 +26,19 @@ export function Depoimentos() {
                 {d.texto}
                 <span aria-hidden className="ml-1 text-destaque">”</span>
               </blockquote>
-              <figcaption className="mt-8 text-sm font-light text-suave">
-                <span className="text-texto">{d.autor}</span>, por {d.origem}
-                {peca && (
-                  <>
-                    {", sobre o "}
-                    <Link href={`/joias/${peca.slug}`} className="underline decoration-linha underline-offset-4 hover:decoration-destaque">
-                      {peca.nome}
-                    </Link>
-                  </>
-                )}
+              <figcaption className="mt-8 flex items-end justify-between gap-6 text-sm font-light text-suave">
+                <span>
+                  <span className="text-texto">{d.autor}</span>, por {d.origem}
+                  {peca && (
+                    <>
+                      {", sobre o "}
+                      <Link href={`/joias/${peca.slug}`} className="underline decoration-linha underline-offset-4 hover:decoration-destaque">
+                        {peca.nome}
+                      </Link>
+                    </>
+                  )}
+                </span>
+                {d.print && <MiniPrint src={d.print} />}
               </figcaption>
             </figure>
           );
@@ -47,7 +51,10 @@ export function Depoimentos() {
           <blockquote className="max-w-4xl text-3xl font-light italic leading-snug text-destaque-suave sm:text-4xl lg:text-5xl">
             “{destaqueRedes.texto}”
           </blockquote>
-          <figcaption className="mt-6 text-sm font-light text-suave">Comentário no {destaqueRedes.origem}</figcaption>
+          <figcaption className="mt-6 flex items-center gap-4 text-sm font-light text-suave">
+            {destaqueRedes.print && <MiniPrint src={destaqueRedes.print} />}
+            Comentário no {destaqueRedes.origem}
+          </figcaption>
         </figure>
 
         <ul className="mt-16 columns-1 gap-12 sm:columns-2 lg:columns-3">
@@ -58,7 +65,23 @@ export function Depoimentos() {
             </li>
           ))}
         </ul>
+
+        <div className="mt-6 flex flex-wrap items-end gap-3">
+          {printsRedes.map((src) => (
+            <MiniPrint key={src} src={src} />
+          ))}
+          <p className="ml-2 text-xs font-light text-suave">Comentários originais no Instagram e no Facebook</p>
+        </div>
       </div>
     </section>
+  );
+}
+
+/** Miniatura da conversa original: só mostra que ela existe (o arquivo é pequeno e ilegível). */
+function MiniPrint({ src }: { src: string }) {
+  return (
+    <span className="relative block h-16 w-10 shrink-0 overflow-hidden border border-linha bg-superficie opacity-80" title="Conversa original">
+      <Image src={src} alt="Miniatura da conversa original" fill sizes="40px" className="object-cover object-top" unoptimized />
+    </span>
   );
 }
