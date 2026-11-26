@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+.env*
+!.env.example
+__pycache__/
+*.log
+.DS_Store
+.vercel
+~$*
+Fotos para o site/
+
+# Documentos pessoais (CPF, endereço) e configurações locais ficam fora do repositório
+*.docx
+.claude/settings.local.json

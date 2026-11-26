@@ -1,0 +1,118 @@
+import dados from "@/data/produtos.json";
+
+export type Peca = {
+  id: string;
+  slug: string;
+  nome: string;
+  preco: number;
+  metal: string;
+  metalTexto: string;
+  tipo: string;
+  colecao: string;
+  pedra: string;
+  prazo: string;
+  resumo: string;
+  fotoNova: boolean;
+  imagens: string[];
+};
+
+export type Colecao = {
+  nome: string;
+  slug: string;
+  numero: string;
+  chamada: string;
+  texto: string;
+  emBreve?: boolean;
+};
+
+export const pecas = dados as Peca[];
+
+// Textos PROVISÓRIOS, escritos a partir das descrições atuais das peças.
+// Os textos finais serão escritos na Fase 2 e aprovados pelo Paulo.
+export const colecoes: Colecao[] = [
+  {
+    nome: "CinétiKa",
+    slug: "cinetika",
+    numero: "01",
+    chamada: "Formas que se movem com você",
+    texto:
+      "Partes móveis, volumes e planos que mudam com a luz e com o gesto. Uma coleção sobre o movimento e a energia que ele carrega.",
+  },
+  {
+    nome: "SOLAR",
+    slug: "solar",
+    numero: "02",
+    chamada: "Órbitas, pêndulos e luz",
+    texto:
+      "Peças articuladas que giram, balançam e orbitam, como um pequeno sistema solar em torno de quem as usa.",
+  },
+  {
+    nome: "Línea_Leve",
+    slug: "linea-leve",
+    numero: "03",
+    chamada: "A beleza do metal em traço fino",
+    texto:
+      "Linhas leves e desenhos contidos, para o dia a dia de quem prefere a elegância discreta.",
+  },
+  {
+    nome: "Astorya",
+    slug: "astorya",
+    numero: "04",
+    chamada: "Nova coleção · em breve",
+    texto:
+      "Uma viagem pelo Universo: cargueiros estelares, nebulosas e black holes transformados em joia. Em desenvolvimento.",
+    emBreve: true,
+  },
+];
+
+// Desenhos da Astorya (arte final do papel). Os sem arquivo aparecem como espaço reservado.
+export const DESENHOS_ASTORYA: { titulo: string; arquivo?: string }[] = [
+  { titulo: "Anel Zodí-Aros", arquivo: "/prototipo/astorya-zodiaros-esboco.jpg" },
+  { titulo: "Próximo desenho" },
+];
+
+export function colecaoPorSlug(slug: string) {
+  return colecoes.find((c) => c.slug === slug);
+}
+
+export function colecaoPorNome(nome: string) {
+  return colecoes.find((c) => c.nome === nome);
+}
+
+// Trocas de posição pedidas pelo Paulo: a primeira peça do par vai para o lugar da segunda.
+// Na página da coleção, a primeira de cada dupla aparece grande; a segunda, menor.
+const TROCAR_POSICAO: [string, string][] = [
+  ["anel-solar-em-ouro-18kt", "anel-solar"], // a foto do SOLAR em prata é melhor: ela fica grande
+];
+
+export function pecasDaColecao(nome: string) {
+  // Peças com foto nova primeiro: são as que melhor representam o novo visual.
+  const lista = pecas
+    .filter((p) => p.colecao === nome)
+    .sort((a, b) => Number(b.fotoNova) - Number(a.fotoNova));
+  for (const [a, b] of TROCAR_POSICAO) {
+    const i = lista.findIndex((p) => p.slug === a);
+    const j = lista.findIndex((p) => p.slug === b);
+    if (i >= 0 && j >= 0) [lista[i], lista[j]] = [lista[j], lista[i]];
+  }
+  return lista;
+}
+
+export function pecaPorSlug(slug: string) {
+  return pecas.find((p) => p.slug === slug);
+}
+
+const brl = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL" });
+
+export function formatarPreco(valor: number) {
+  return brl.format(valor);
+}
+
+// Nuvem Pago: até 10x no cartão, juros por conta do cliente (o valor da parcela
+// depende da taxa, por isso o site não calcula; o checkout mostra). Pix sem desconto.
+export const PARCELAS_MAXIMAS = 10;
+export const CONDICAO_PAGAMENTO = `Em até ${PARCELAS_MAXIMAS}x no cartão · Pix e boleto`;
+
+export function tambemEmOuro(p: Peca) {
+  return p.metal === "Prata" && /ouro/i.test(p.metalTexto + " " + p.resumo);
+}

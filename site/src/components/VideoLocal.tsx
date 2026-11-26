@@ -1,0 +1,68 @@
+"use client";
+
+import Link from "next/link";
+import { useEffect, useRef } from "react";
+
+/** Clipe curto do próprio site: sem som, em repetição, e só baixa e toca quando aparece
+ *  na tela (pausa ao sair). O quadro quadrado corta as faixas pretas dos vídeos de celular.
+ *  Com "reduzir movimento" ligado no aparelho, não toca sozinho: mostra os controles. */
+export function VideoLocal({
+  arquivo,
+  titulo,
+  legenda,
+  verPeca,
+  className = "",
+}: {
+  arquivo: string;
+  titulo: string;
+  legenda?: string;
+  verPeca?: string;
+  className?: string;
+}) {
+  const ref = useRef<HTMLVideoElement>(null);
+
+  useEffect(() => {
+    const v = ref.current;
+    if (!v) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      v.controls = true;
+      return;
+    }
+    const obs = new IntersectionObserver(
+      ([e]) => {
+        if (e.isIntersecting) v.play().catch(() => {});
+        else v.pause();
+      },
+      { threshold: 0.35 },
+    );
+    obs.observe(v);
+    return () => obs.disconnect();
+  }, []);
+
+  return (
+    <figure className={className}>
+      <div className="relative aspect-square w-full overflow-hidden bg-superficie">
+        <video
+          ref={ref}
+          className="h-full w-full object-cover"
+          src={arquivo}
+          muted
+          loop
+          playsInline
+          preload="none"
+          aria-label={titulo}
+        />
+      </div>
+      {(legenda || verPeca) && (
+        <figcaption className="mt-3 flex items-baseline justify-between gap-4 text-sm font-light text-suave">
+          {legenda && <span>{legenda}</span>}
+          {verPeca && (
+            <Link href={`/joias/${verPeca}`} className="shrink-0 text-texto underline decoration-linha underline-offset-4 hover:decoration-destaque">
+              Ver a peça
+            </Link>
+          )}
+        </figcaption>
+      )}
+    </figure>
+  );
+}

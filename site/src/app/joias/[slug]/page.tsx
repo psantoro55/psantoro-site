@@ -1,0 +1,103 @@
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { Cabecalho } from "@/components/Cabecalho";
+import { AvisoPrototipo, CartaoPeca, FaixaConfianca, Preco, Rodape } from "@/components/Blocos";
+import { Galeria, Opcoes } from "@/components/Produto";
+import { SecaoVideos } from "@/components/SecaoVideos";
+import { videosDaPeca } from "@/data/videos";
+import { colecaoPorNome, pecaPorSlug, pecas, pecasDaColecao, tambemEmOuro } from "@/lib/catalogo";
+
+// Protótipo: página pode bloquear na navegação. Na Fase 3 o conteúdo dinâmico
+// (preço e estoque vindos da Nuvemshop) ficará dentro de <Suspense>.
+export const instant = false;
+
+export async function generateStaticParams() {
+  return pecas.map((p) => ({ slug: p.slug }));
+}
+
+export default async function PaginaProduto({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const peca = pecaPorSlug(slug);
+  if (!peca) notFound();
+
+  const colecao = colecaoPorNome(peca.colecao);
+  const relacionadas = pecasDaColecao(peca.colecao).filter((p) => p.slug !== peca.slug).slice(0, 3);
+  const detalhes = [
+    ["Metal", peca.metalTexto || peca.metal],
+    ["Pedra", peca.pedra],
+    ["Prazo", peca.prazo],
+    ["Coleção", peca.colecao],
+  ].filter(([, v]) => v && !/^sem pedra$/i.test(v));
+
+  return (
+    <div className="tema-escuro flex min-h-full flex-1 flex-col bg-fundo text-texto">
+      <AvisoPrototipo />
+      <Cabecalho />
+
+      <main className="mx-auto grid w-full max-w-[1440px] grid-cols-[minmax(0,1fr)] gap-10 px-4 py-10 sm:px-8 lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)] lg:gap-20 lg:px-12 lg:py-16">
+        <Galeria imagens={peca.imagens} nome={peca.nome} />
+
+        <div className="lg:sticky lg:top-8 lg:self-start">
+          <nav className="rotulo text-suave" aria-label="Você está em">
+            <Link href="/">Início</Link> /{" "}
+            {colecao ? <Link href={`/colecoes/${colecao.slug}`}>{colecao.nome}</Link> : peca.tipo}
+          </nav>
+          <h1 className="mt-6 text-4xl font-light tracking-tight lg:text-5xl">{peca.nome}</h1>
+          {colecao && <p className="rotulo mt-3 text-destaque">Coleção {colecao.nome}</p>}
+
+          <div className="mt-8">
+            <Preco valor={peca.preco} />
+          </div>
+
+          <div className="mt-10">
+            <Opcoes metal={peca.metal} outroMetal={tambemEmOuro(peca) ? "Ouro" : undefined} anel={peca.tipo === "Anel"} />
+          </div>
+
+          <div className="mt-10 grid gap-3">
+            <button type="button" className="rotulo bg-destaque py-5 text-fundo transition-opacity hover:opacity-85">
+              Adicionar à sacola
+            </button>
+            <button type="button" className="rotulo border border-linha py-5 transition-colors hover:border-texto">
+              Tirar dúvidas pelo WhatsApp
+            </button>
+          </div>
+
+          {peca.resumo && <p className="mt-10 font-light leading-relaxed text-suave">{peca.resumo}</p>}
+
+          <dl className="mt-10 border-t border-linha">
+            {detalhes.map(([k, v]) => (
+              <div key={k} className="flex justify-between gap-6 border-b border-linha py-4 text-sm">
+                <dt className="rotulo text-suave">{k}</dt>
+                <dd className="text-right font-light">{v}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      </main>
+
+      <SecaoVideos videos={videosDaPeca(peca.slug)} titulo={`${peca.nome} em movimento`} />
+
+      {colecao && relacionadas.length > 0 && (
+        <section className="border-t border-linha">
+          <div className="mx-auto max-w-[1440px] px-4 py-20 sm:px-8 lg:px-12">
+            <div className="flex items-end justify-between">
+              <div>
+                <p className="rotulo text-suave">Da mesma coleção</p>
+                <h2 className="mt-3 text-3xl font-light">{colecao.nome}</h2>
+              </div>
+              <Link href={`/colecoes/${colecao.slug}`} className="rotulo border-b border-linha pb-1">Ver coleção</Link>
+            </div>
+            <div className="mt-10 grid gap-10 md:grid-cols-3 md:gap-8">
+              {relacionadas.map((p) => (
+                <CartaoPeca key={p.slug} peca={p} tamanhos="(min-width: 768px) 33vw, 100vw" />
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      <FaixaConfianca pagamento />
+      <Rodape />
+    </div>
+  );
+}

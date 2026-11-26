@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+/* Cores oficiais do Manual de Aplicação da Marca Paulo Santoro:
+   preto #000, branco #FFF, cinza #E4E4E4 (apoio), azul #446992 (apoio).
+   "Grafite" e "papel" são os fundos propostos para o site (Fase 1). */
+:root {
+  --marca-cinza: #e4e4e4;
+  --marca-azul: #446992;
+  --grafite: #111111;
+  --papel: #f6f4f0;
+
+  /* tema claro (padrão) */
+  --fundo: var(--papel);
+  --superficie: #ecebe6;
+  --texto: #141414;
+  --suave: #6a6964;
+  --linha: rgb(0 0 0 / 0.12);
+  --destaque: #8a6a1f; /* dourado escurecido para leitura no claro */
+  --destaque-suave: #8a6a1f;
+}
+
+/* Escuro: fundo preto mantido; texto em marfim quente e destaques em dourado. */
+.tema-escuro {
+  --fundo: var(--grafite);
+  --superficie: #1a1a1a;
+  --texto: #ebe7e0;
+  --suave: #a39b8c;
+  --linha: rgb(223 200 150 / 0.16);
+  --destaque: #dfb03a; /* dourado: títulos de apoio, números, botões */
+  --destaque-suave: #e2ca8d; /* dourado claro: frases de destaque */
+}
+
+.tema-claro {
+  --fundo: var(--papel);
+  --superficie: #ecebe6;
+  --texto: #141414;
+  --suave: #6a6964;
+  --linha: rgb(0 0 0 / 0.12);
+  --destaque: #8a6a1f; /* dourado escurecido para leitura no claro */
+  --destaque-suave: #8a6a1f;
+}
+
+@theme inline {
+  --color-fundo: var(--fundo);
+  --color-superficie: var(--superficie);
+  --color-texto: var(--texto);
+  --color-suave: var(--suave);
+  --color-linha: var(--linha);
+  --color-destaque: var(--destaque);
+  --color-destaque-suave: var(--destaque-suave);
+  --font-sans: var(--font-lato);
+  --font-serifa: var(--font-cormorant);
+}
+
+body {
+  background: var(--fundo);
+  color: var(--texto);
+  font-family: var(--font-lato), Arial, Helvetica, sans-serif;
+}
+
+/* Títulos e frases de destaque em serifa */
+h1,
+h2,
+h3,
+blockquote,
+.serifa {
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-variant-numeric: lining-nums; /* "01", não "oI" */
+}
+
+/* Rótulo pequeno em caixa alta, usado em menus, números e chamadas */
+.rotulo {
+  font-size: 0.6875rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+}
+
+.sem-barra {
+  scrollbar-width: none;
+}
+.sem-barra::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+  }
+}
