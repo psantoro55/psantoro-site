@@ -2,8 +2,9 @@ import Image from "next/image";
 import Link from "next/link";
 import { Cabecalho } from "@/components/Cabecalho";
 import { AvisoPrototipo, FaixaConfianca, Rodape } from "@/components/Blocos";
-import { SecaoVideos } from "@/components/SecaoVideos";
-import { videosDaProposta } from "@/data/videos";
+import { CartaoVideo, larguraVideo, SecaoVideos } from "@/components/SecaoVideos";
+import { videosDaProposta, videosExperimente } from "@/data/videos";
+import { INSTAGRAM } from "@/lib/contato";
 import { colecoes, pecasDaColecao } from "@/lib/catalogo";
 
 export const metadata = { title: "Nossa Proposta · PSantoro Joias" };
@@ -87,21 +88,92 @@ export default function NossaProposta() {
 
       <SecaoVideos videos={videosDaProposta()} rotulo="Em vídeo" titulo="A proposta em movimento" />
 
-      {/* Voz do autor */}
-      <section className="border-t border-linha">
-        <div className="mx-auto grid max-w-[1200px] items-center gap-12 px-4 py-20 sm:px-8 md:grid-cols-[auto_1fr] md:gap-20 lg:px-12 lg:py-28">
-          <div className="relative mx-auto aspect-[4/5] w-[min(70vw,300px)] overflow-hidden bg-superficie">
-            <video className="h-full w-full object-cover" src="/prototipo/institucional.mp4" autoPlay muted loop playsInline preload="metadata" />
+      {/* Joia de autor: texto do Paulo ("Proposta e Apresentação"), revisado */}
+      <section className="border-t border-linha" aria-labelledby="joia-de-autor">
+        <div className="mx-auto grid max-w-[1200px] gap-10 px-4 py-20 sm:px-8 md:grid-cols-[2fr_3fr] md:gap-20 lg:px-12 lg:py-28">
+          <h2 id="joia-de-autor" className="text-4xl font-light leading-tight lg:text-5xl">
+            Joia de autor
+          </h2>
+          <div className="space-y-5 text-lg font-light leading-relaxed text-suave">
+            <p>
+              Poucos presentes marcam tanto quanto uma joia. Quanto mais especial a peça, mais inesquecível o momento: a
+              data, o gesto, quem deu e quem recebeu.
+            </p>
+            <p>
+              Essa emoção cresce quando a joia também é arte. Uma peça com qualidade escultórica e design próprio não é
+              apenas usada: é apreciada, comentada, lembrada.
+            </p>
+            <p>
+              E toda obra de arte tem um autor. Ao escolher uma joia autoral, você se aproxima de quem a criou e da ideia
+              que a fez nascer. A relação ganha nome, identidade e personalidade.
+            </p>
+            <p className="text-texto">
+              Essa é a proposta da PSantoro Joias: uma alternativa às joias impessoais, de produção industrial e criador
+              desconhecido.
+            </p>
+            <p>
+              Muitas vezes, a inspiração vem de outra obra do próprio autor: uma pintura, uma música, uma animação, um
+              vídeo. A joia se torna a forma física da história contada e ganha vida própria. É uma peça maior do que o
+              seu tamanho, com significado e história.
+            </p>
+          </div>
+        </div>
+
+        {/* "Experimente.": o vídeo fecha o texto */}
+        {videosExperimente().length > 0 && (
+          <div className="mx-auto flex max-w-[1200px] flex-col items-center px-4 pb-20 sm:px-8 lg:px-12 lg:pb-28">
+            <p className="serifa mb-8 text-3xl font-light italic text-destaque-suave lg:text-4xl">Experimente.</p>
+            {videosExperimente().map((v) => (
+              <CartaoVideo key={v.id} video={v} largura={larguraVideo(v, true)} />
+            ))}
+          </div>
+        )}
+      </section>
+
+      {/* Conheça seu novo Joalheiro: foto e trajetória (texto do Paulo, revisado) */}
+      <section className="border-t border-linha" aria-labelledby="joalheiro">
+        <div className="mx-auto grid max-w-[1200px] items-start gap-12 px-4 py-20 sm:px-8 md:grid-cols-[auto_1fr] md:gap-20 lg:px-12 lg:py-28">
+          <div className="relative mx-auto aspect-[490/649] w-[min(70vw,320px)] overflow-hidden bg-superficie">
+            <Image src="/prototipo/paulo-santoro.jpg" alt="Paulo Santoro" fill sizes="320px" className="object-cover" />
           </div>
           <div>
-            <blockquote className="max-w-2xl text-2xl font-light leading-snug lg:text-3xl">
-              “Desenho joias como quem conta histórias. Uma coleção começa com uma pergunta e só termina quando as
-              peças respondem juntas.”
-            </blockquote>
-            <Image src="/marca/logo-horizontal-branco.png" alt="Paulo Santoro" width={721} height={197} className="mt-10 h-9 w-auto opacity-90" />
-            <p className="mt-8 max-w-xl border-l border-destaque pl-4 text-sm font-light text-suave">
-              Espaço para a trajetória de Paulo Santoro, a escrever com você na Fase 2.
-            </p>
+            <h2 id="joalheiro" className="text-4xl font-light leading-tight lg:text-5xl">
+              Conheça seu novo joalheiro
+            </h2>
+            <div className="mt-8 max-w-2xl space-y-5 font-light leading-relaxed text-suave">
+              <p>
+                Engenheiro de formação, Paulo Santoro se interessa por arte desde a infância e sempre a praticou ao lado
+                da carreira em finanças e varejo: pintura, aquarela, desenho e escultura. Em 1985, começou na joalheria
+                artística. Depois vieram o vídeo, a música e a composição, estudados por conta própria, e, mais
+                recentemente, a literatura, em e-books multimídia.
+              </p>
+              <p>
+                Nos anos 90, manteve por alguns anos sua própria ourivesaria em São Paulo, até a vida levá-lo para a
+                consultoria. Na pandemia, novas oportunidades e as tecnologias digitais de criação e produção o trouxeram
+                de volta às joias, que nunca deixou de acompanhar.
+              </p>
+              <p>
+                Hoje se dedica à joalheria e à Mentoria para Joalherias, um programa nascido da própria experiência, que
+                ensina a criar e a potencializar coleções temáticas de joias.
+              </p>
+              <p>
+                As joias estão neste site e no Instagram{" "}
+                <a href={INSTAGRAM} target="_blank" rel="noopener noreferrer" className="text-texto underline decoration-linha underline-offset-4 hover:decoration-destaque">
+                  @psantorojoias
+                </a>
+                ; a mentoria, em{" "}
+                <a href="https://www.instagram.com/paulosantorojoais" target="_blank" rel="noopener noreferrer" className="text-texto underline decoration-linha underline-offset-4 hover:decoration-destaque">
+                  @paulosantorojoais
+                </a>
+                . As músicas estão no Spotify, e também nas trilhas dos vídeos deste site, todas de sua autoria. A arte e
+                a literatura estão reunidas no{" "}
+                <a href="https://www.behance.net/pauloalmeida57" target="_blank" rel="noopener noreferrer" className="text-texto underline decoration-linha underline-offset-4 hover:decoration-destaque">
+                  Behance
+                </a>
+                .
+              </p>
+            </div>
+            <Image src="/marca/logo-horizontal-branco.png" alt="PSantoro" width={721} height={197} className="mt-10 h-9 w-auto opacity-90" />
           </div>
         </div>
       </section>

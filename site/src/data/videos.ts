@@ -18,7 +18,7 @@ export type Video = {
   peca?: string;
   colecao?: string;
   home?: boolean;
-  proposta?: boolean;
+  proposta?: boolean | "experimente"; // "experimente": sozinho, depois do texto da proposta
   joias?: boolean; // página Joias, entre os filtros e as fotos
   verPeca?: string; // slug da peça para o link "Ver a peça" (clipes da Home)
 };
@@ -36,7 +36,8 @@ export const videos: Video[] = [
   // Nossa Proposta
   { id: "2TruKN0oGNM", titulo: "Afinidades", proposta: true },
   { id: "nrD_744na5A", titulo: "PSantoro e os tipos de joias", proposta: true },
-  { id: "DtI-mr82k3Y", titulo: "Linhas que guiam", vertical: true, proposta: true },
+  // Fecha o texto da proposta ("Experimente."), antes de "Conheça seu novo Joalheiro"
+  { id: "DtI-mr82k3Y", titulo: "Linhas que guiam", vertical: true, proposta: "experimente" },
   // Página Joias (entre os filtros e as fotos)
   { id: "0lLXvXvxbkA", titulo: "Joias PSantoro e Arte", vertical: true, joias: true },
   // Coleções
@@ -53,7 +54,8 @@ export const videos: Video[] = [
 ];
 
 export const videosDaHome = () => videos.filter((v) => v.home);
-export const videosDaProposta = () => videos.filter((v) => v.proposta);
+export const videosDaProposta = () => videos.filter((v) => v.proposta === true);
+export const videosExperimente = () => videos.filter((v) => v.proposta === "experimente");
 export const videosDasJoias = () => videos.filter((v) => v.joias);
 export const videosDaColecao = (slug: string) => videos.filter((v) => v.colecao === slug);
 export const videosDaPeca = (slug: string) => videos.filter((v) => v.peca === slug);
