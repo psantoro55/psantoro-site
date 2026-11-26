@@ -1,8 +1,8 @@
-import Image from "next/image";
 import Link from "next/link";
 import { comentariosRedes, depoimentos, destaqueRedes, printsRedes } from "@/data/depoimentos";
 import { pecaPorSlug } from "@/lib/catalogo";
 import { FaixaRolagem } from "./FaixaRolagem";
+import { PrintOriginal } from "./PrintOriginal";
 
 /** Depoimentos: cartões grandes de quem comprou (com setas) e, abaixo, um mural
  *  de frases curtas deixadas nas redes, com uma frase em destaque. */
@@ -38,7 +38,7 @@ export function Depoimentos() {
                     </>
                   )}
                 </span>
-                {d.print && <MiniPrint src={d.print} />}
+                {d.print && <PrintOriginal src={d.print} />}
               </figcaption>
             </figure>
           );
@@ -52,7 +52,7 @@ export function Depoimentos() {
             “{destaqueRedes.texto}”
           </blockquote>
           <figcaption className="mt-6 flex items-center gap-4 text-sm font-light text-suave">
-            {destaqueRedes.print && <MiniPrint src={destaqueRedes.print} />}
+            {destaqueRedes.print && <PrintOriginal src={destaqueRedes.print} rotulo="Ver o comentário original" />}
             Comentário no {destaqueRedes.origem}
           </figcaption>
         </figure>
@@ -68,20 +68,11 @@ export function Depoimentos() {
 
         <div className="mt-6 flex flex-wrap items-end gap-3">
           {printsRedes.map((src) => (
-            <MiniPrint key={src} src={src} />
+            <PrintOriginal key={src} src={src} rotulo="Ver os comentários originais" />
           ))}
-          <p className="ml-2 text-xs font-light text-suave">Comentários originais no Instagram e no Facebook</p>
+          <p className="ml-2 text-xs font-light text-suave">Comentários originais no Instagram e no Facebook. Clique para ampliar.</p>
         </div>
       </div>
     </section>
-  );
-}
-
-/** Miniatura da conversa original: só mostra que ela existe (o arquivo é pequeno e ilegível). */
-function MiniPrint({ src }: { src: string }) {
-  return (
-    <span className="relative block h-16 w-10 shrink-0 overflow-hidden border border-linha bg-superficie opacity-80" title="Conversa original">
-      <Image src={src} alt="Miniatura da conversa original" fill sizes="40px" className="object-cover object-top" unoptimized />
-    </span>
   );
 }
