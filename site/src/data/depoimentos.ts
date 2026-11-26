@@ -14,7 +14,7 @@ export const depoimentos: Depoimento[] = [
       "Gostaria de ter filmado, pois por mais que eu diga você jamais vai ter noção do quanto ela adorou… Desde a embalagem, a apresentação, tanto capricho, cuidado, originalidade. E, por fim, a obra de arte propriamente dita.",
     autor: "Marcelo P.",
     origem: "WhatsApp", print: P("marcelo-p-1"),
-    peca: "anel-perola-movel",
+    peca: "anel-meridianos", // Meridianos em prata
   },
   {
     texto:
