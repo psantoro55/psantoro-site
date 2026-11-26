@@ -1,6 +1,8 @@
 import { Cabecalho } from "@/components/Cabecalho";
 import { AvisoPrototipo, FaixaConfianca, Rodape } from "@/components/Blocos";
 import { Catalogo } from "@/components/Catalogo";
+import { CartaoVideo, larguraVideo } from "@/components/SecaoVideos";
+import { videosDasJoias } from "@/data/videos";
 import { colecoes, pecas } from "@/lib/catalogo";
 
 export const metadata = { title: "Joias · PSantoro Joias" };
@@ -20,7 +22,19 @@ export default function Joias() {
           Todas as peças, em ouro 18k e prata 925. Para conhecer a história de cada uma, visite as coleções.
         </p>
         <div className="mt-12">
-          <Catalogo pecas={aVenda} colecoes={nomes} />
+          <Catalogo
+            pecas={aVenda}
+            colecoes={nomes}
+            entreFiltrosEFotos={
+              videosDasJoias().length > 0 && (
+                <div className="flex flex-wrap justify-center gap-6 border-b border-linha py-10">
+                  {videosDasJoias().map((v) => (
+                    <CartaoVideo key={v.id ?? v.arquivo} video={v} largura={larguraVideo(v, true)} />
+                  ))}
+                </div>
+              )
+            }
+          />
         </div>
       </main>
       <FaixaConfianca />

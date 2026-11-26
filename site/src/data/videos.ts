@@ -19,6 +19,7 @@ export type Video = {
   colecao?: string;
   home?: boolean;
   proposta?: boolean;
+  joias?: boolean; // página Joias, entre os filtros e as fotos
   verPeca?: string; // slug da peça para o link "Ver a peça" (clipes da Home)
 };
 
@@ -35,6 +36,9 @@ export const videos: Video[] = [
   // Nossa Proposta
   { id: "2TruKN0oGNM", titulo: "Afinidades", proposta: true },
   { id: "nrD_744na5A", titulo: "PSantoro e os tipos de joias", proposta: true },
+  { id: "DtI-mr82k3Y", titulo: "Linhas que guiam", vertical: true, proposta: true },
+  // Página Joias (entre os filtros e as fotos)
+  { id: "0lLXvXvxbkA", titulo: "Joias PSantoro e Arte", vertical: true, joias: true },
   // Coleções
   { arquivo: "/prototipo/trelica-2.mp4", titulo: "Anel Treliça em ouro 18k", peca: "anel-trelica-ouro18kt", colecao: "cinetika" },
   { id: "OCDOz_tDuL8", titulo: "Coleção CinétiKa: concepção e conceito", colecao: "cinetika" },
@@ -44,9 +48,12 @@ export const videos: Video[] = [
   // Peças
   { id: "MSbIGrdVnGg", titulo: "Anel Saturno: do desenho à peça", peca: "anel-saturno" },
   { id: "6-yJGF34W5c", titulo: "Anel SOLAR", peca: "anel-solar" },
+  { id: "m7IxAFJ8WE0", titulo: "Anel Treliça em ouro 18k na OSESP", vertical: true, peca: "anel-trelica-ouro18kt" },
+  { id: "xp7wv1SkZa4", titulo: "Anel Cidades", vertical: true, peca: "anel-cidades" },
 ];
 
 export const videosDaHome = () => videos.filter((v) => v.home);
 export const videosDaProposta = () => videos.filter((v) => v.proposta);
+export const videosDasJoias = () => videos.filter((v) => v.joias);
 export const videosDaColecao = (slug: string) => videos.filter((v) => v.colecao === slug);
 export const videosDaPeca = (slug: string) => videos.filter((v) => v.peca === slug);

@@ -49,7 +49,7 @@ function Grupo({ nome, children }: { nome: string; children: React.ReactNode }) 
 }
 
 /** Catálogo com filtros por metal, tipo, coleção e faixa de preço. Grade espaçada, no máximo 3 colunas. */
-export function Catalogo({ pecas, colecoes }: { pecas: Peca[]; colecoes: string[] }) {
+export function Catalogo({ pecas, colecoes, entreFiltrosEFotos }: { pecas: Peca[]; colecoes: string[]; entreFiltrosEFotos?: React.ReactNode }) {
   const [f, setF] = useState<Filtros>(VAZIO);
   const [ordem, setOrdem] = useState<(typeof ORDENS)[number]["valor"]>("destaque");
 
@@ -103,6 +103,8 @@ export function Catalogo({ pecas, colecoes }: { pecas: Peca[]; colecoes: string[
           ))}
         </Grupo>
       </div>
+
+      {entreFiltrosEFotos}
 
       <div className="flex flex-wrap items-center justify-between gap-4 py-6">
         <p className="text-sm font-light text-suave" aria-live="polite">
