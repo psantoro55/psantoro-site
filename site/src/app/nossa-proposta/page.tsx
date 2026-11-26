@@ -162,10 +162,14 @@ export default function NossaProposta() {
                   @psantorojoias
                 </a>
                 ; a mentoria, em{" "}
-                <a href="https://www.instagram.com/paulosantorojoais" target="_blank" rel="noopener noreferrer" className="text-texto underline decoration-linha underline-offset-4 hover:decoration-destaque">
-                  @paulosantorojoais
+                <a href="https://www.instagram.com/paulosantorojoias" target="_blank" rel="noopener noreferrer" className="text-texto underline decoration-linha underline-offset-4 hover:decoration-destaque">
+                  @paulosantorojoias
                 </a>
-                . As músicas estão no Spotify, e também nas trilhas dos vídeos deste site, todas de sua autoria. A arte e
+                . As músicas estão no{" "}
+                <a href="https://open.spotify.com/artist/5IUlWCPrcuGexrg3yi6KJQ" target="_blank" rel="noopener noreferrer" className="text-texto underline decoration-linha underline-offset-4 hover:decoration-destaque">
+                  Spotify
+                </a>
+                , e também nas trilhas dos vídeos deste site, todas de sua autoria. A arte e
                 a literatura estão reunidas no{" "}
                 <a href="https://www.behance.net/pauloalmeida57" target="_blank" rel="noopener noreferrer" className="text-texto underline decoration-linha underline-offset-4 hover:decoration-destaque">
                   Behance
