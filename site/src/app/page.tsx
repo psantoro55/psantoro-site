@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Cabecalho } from "@/components/Cabecalho";
 import { AvisoPrototipo, CartaoPeca, FaixaConfianca, Rodape } from "@/components/Blocos";
 import { FaixaRolagem } from "@/components/FaixaRolagem";
+import { Depoimentos } from "@/components/Depoimentos";
 import { CartaoVideo } from "@/components/SecaoVideos";
 import { videosDaHome } from "@/data/videos";
 import { colecoes, pecaPorSlug, pecasDaColecao, type Peca } from "@/lib/catalogo";
@@ -147,6 +148,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Depoimentos de clientes */}
+      <Depoimentos />
 
       {/* 6. Astorya: nova coleção em breve */}
       <section className="relative overflow-hidden border-t border-linha">

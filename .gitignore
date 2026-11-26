@@ -13,3 +13,4 @@ Fotos para o site/
 # Documentos pessoais (CPF, endereço) e configurações locais ficam fora do repositório
 *.docx
 .claude/settings.local.json
+Imagens depoimentos/

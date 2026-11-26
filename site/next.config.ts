@@ -3,6 +3,9 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   /* config options here */
   cacheComponents: true,
+  // Não repassar o console do navegador ao servidor de desenvolvimento: neste disco,
+  // a gravação do registro fazia o servidor recarregar a página em loop.
+  logging: { browserToTerminal: false },
   partialPrefetching: true,
   images: {
     // Protótipo: fotos ainda servidas pelo site atual
