@@ -67,25 +67,6 @@ export default function NossaProposta() {
         </div>
       </section>
 
-      {/* O que isso significa para o cliente */}
-      <section className="border-t border-linha">
-        <div className="mx-auto grid max-w-[1200px] gap-10 px-4 py-20 sm:px-8 md:grid-cols-2 md:gap-20 lg:px-12 lg:py-28">
-          <p className="serifa text-3xl font-light leading-snug lg:text-4xl">
-            Você não leva uma peça de vitrine. Leva uma joia que sabe de onde veio e com quais outras conversa.
-          </p>
-          <div className="space-y-5 font-light leading-relaxed text-suave">
-            <p>
-              Como as peças de uma coleção nascem juntas, elas se combinam: um anel chama o brinco, o brinco chama o
-              pingente. Na página de cada joia mostramos com quais outras ela forma par.
-            </p>
-            <p>
-              Cada peça é feita em ouro 18k ou prata 925, sob encomenda ou a pronta entrega, e chega com a história
-              da coleção a que pertence.
-            </p>
-          </div>
-        </div>
-      </section>
-
       <SecaoVideos videos={videosDaProposta()} rotulo="Em vídeo" titulo="A proposta em movimento" />
 
       {/* Joia de autor: texto do Paulo ("Proposta e Apresentação"), revisado */}
@@ -115,6 +96,10 @@ export default function NossaProposta() {
               Muitas vezes, a inspiração vem de outra obra do próprio autor: uma pintura, uma música, uma animação, um
               vídeo. A joia se torna a forma física da história contada e ganha vida própria. É uma peça maior do que o
               seu tamanho, com significado e história.
+            </p>
+            <p>
+              E, como as peças de uma coleção nascem juntas, elas conversam entre si: o anel chama o brinco, o brinco
+              chama o pingente.
             </p>
           </div>
         </div>
