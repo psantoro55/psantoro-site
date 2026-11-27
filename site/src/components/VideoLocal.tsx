@@ -12,12 +12,14 @@ export function VideoLocal({
   legenda,
   verPeca,
   className = "",
+  quadro = "aspect-square",
 }: {
   arquivo: string;
   titulo: string;
   legenda?: string;
   verPeca?: string;
   className?: string;
+  quadro?: string; // proporção do quadro (na galeria da peça: a mesma das fotos)
 }) {
   const ref = useRef<HTMLVideoElement>(null);
 
@@ -41,11 +43,12 @@ export function VideoLocal({
 
   return (
     <figure className={className}>
-      <div className="relative aspect-square w-full overflow-hidden bg-superficie">
+      <div className={`relative ${quadro} w-full overflow-hidden bg-superficie`}>
         <video
           ref={ref}
           className="h-full w-full object-cover"
           src={arquivo}
+          poster={arquivo.replace(/\.mp4$/, ".jpg")} // quadro gravado ao lado do clipe
           muted
           loop
           playsInline

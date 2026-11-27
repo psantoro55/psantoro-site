@@ -3,7 +3,6 @@ import { notFound } from "next/navigation";
 import { Cabecalho } from "@/components/Cabecalho";
 import { AvisoPrototipo, CartaoPeca, FaixaConfianca, Preco, Rodape } from "@/components/Blocos";
 import { Galeria, Opcoes } from "@/components/Produto";
-import { SecaoVideos } from "@/components/SecaoVideos";
 import { videosDaPeca } from "@/data/videos";
 import { colecaoPorNome, pecaPorSlug, pecas, pecasDaColecao, tambemEmOuro } from "@/lib/catalogo";
 
@@ -35,7 +34,7 @@ export default async function PaginaProduto({ params }: { params: Promise<{ slug
       <Cabecalho />
 
       <main className="mx-auto grid w-full max-w-[1440px] grid-cols-[minmax(0,1fr)] gap-10 px-4 py-10 sm:px-8 lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)] lg:gap-20 lg:px-12 lg:py-16">
-        <Galeria imagens={peca.imagens} nome={peca.nome} />
+        <Galeria imagens={peca.imagens} nome={peca.nome} videos={videosDaPeca(peca.slug)} />
 
         <div className="lg:sticky lg:top-8 lg:self-start">
           <nav className="rotulo text-suave" aria-label="Você está em">
@@ -74,8 +73,6 @@ export default async function PaginaProduto({ params }: { params: Promise<{ slug
           </dl>
         </div>
       </main>
-
-      <SecaoVideos videos={videosDaPeca(peca.slug)} titulo={`${peca.nome} em movimento`} />
 
       {colecao && relacionadas.length > 0 && (
         <section className="border-t border-linha">

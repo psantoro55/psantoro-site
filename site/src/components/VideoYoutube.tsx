@@ -17,12 +17,14 @@ export function VideoYoutube({
   vertical = false,
   legenda,
   className = "",
+  quadro,
 }: {
   id: string;
   titulo: string;
   vertical?: boolean;
   legenda?: string;
   className?: string;
+  quadro?: string; // proporção do quadro da capa; padrão: 9:16 (Shorts) ou 16:9
 }) {
   const [tocando, setTocando] = useState(false);
   const player = useRef<HTMLIFrameElement>(null);
@@ -51,7 +53,7 @@ export function VideoYoutube({
     };
   }, [tocando, vertical]);
 
-  const proporcao = vertical ? "aspect-[9/16]" : "aspect-video";
+  const proporcao = quadro ?? (vertical ? "aspect-[9/16]" : "aspect-video");
   const capa = (
     <button
       type="button"

@@ -2,30 +2,61 @@
 
 import Image from "next/image";
 import { useState } from "react";
+import type { Video } from "@/data/videos";
+import { VideoLocal } from "./VideoLocal";
+import { VideoYoutube } from "./VideoYoutube";
 
-/** Galeria: imagem principal grande e miniaturas. */
-export function Galeria({ imagens, nome }: { imagens: string[]; nome: string }) {
+type Item = { tipo: "foto"; src: string } | { tipo: "video"; video: Video };
+
+/** Capa da miniatura de um vídeo: a do YouTube ou o quadro (.jpg) gravado ao lado do clipe. */
+const capaDoVideo = (v: Video) => (v.id ? `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg` : v.arquivo!.replace(/\.mp4$/, ".jpg"));
+
+/** Galeria: imagem principal grande e miniaturas. Os vídeos da peça entram logo depois
+ *  da primeira foto, com o símbolo de play na miniatura. */
+export function Galeria({ imagens, nome, videos = [] }: { imagens: string[]; nome: string; videos?: Video[] }) {
+  const fotos: Item[] = imagens.map((src) => ({ tipo: "foto", src }));
+  const itens: Item[] = [...fotos.slice(0, 1), ...videos.map((video): Item => ({ tipo: "video", video })), ...fotos.slice(1)];
   const [atual, setAtual] = useState(0);
+  const item = itens[atual] ?? itens[0];
+
   return (
     <div className="flex min-w-0 flex-col-reverse gap-4 lg:flex-row">
-      {imagens.length > 1 && (
-        <ul className="sem-barra flex gap-3 overflow-x-auto lg:flex-col lg:overflow-visible">
-          {imagens.slice(0, 7).map((src, i) => (
-            <li key={src}>
+      {itens.length > 1 && (
+        // Todas as miniaturas: rolam na horizontal no celular e na vertical no computador
+        <ul className="sem-barra flex shrink-0 gap-3 overflow-x-auto lg:max-h-[min(calc((55vw-6rem)*1.25),860px)] lg:flex-col lg:overflow-y-auto lg:overflow-x-visible">
+          {itens.map((it, i) => (
+            <li key={i} className="shrink-0">
               <button
                 type="button"
                 onClick={() => setAtual(i)}
-                aria-label={`Foto ${i + 1} de ${nome}`}
-                className={`relative block h-20 w-16 overflow-hidden bg-superficie transition-opacity ${i === atual ? "opacity-100 ring-1 ring-texto" : "opacity-50 hover:opacity-90"}`}
+                aria-label={it.tipo === "video" ? `Vídeo: ${it.video.titulo}` : `Foto ${i + 1} de ${nome}`}
+                className={`relative block h-20 w-16 overflow-hidden bg-superficie transition-opacity ${i === atual ? "opacity-100 ring-1 ring-inset ring-texto" : "opacity-50 hover:opacity-90"}`}
               >
-                <Image src={src} alt="" fill sizes="64px" className="object-cover" />
+                <Image src={it.tipo === "foto" ? it.src : capaDoVideo(it.video)} alt="" fill sizes="64px" className="object-cover" />
+                {it.tipo === "video" && (
+                  <span className="absolute inset-0 flex items-center justify-center bg-black/30">
+                    <span className="flex h-7 w-7 items-center justify-center rounded-full border border-white/80 bg-black/50">
+                      <svg viewBox="0 0 24 24" className="ml-0.5 h-3 w-3 fill-white" aria-hidden="true">
+                        <path d="M8 5v14l11-7z" />
+                      </svg>
+                    </span>
+                  </span>
+                )}
               </button>
             </li>
           ))}
         </ul>
       )}
-      <div className="relative aspect-[4/5] w-full min-w-0 flex-1 overflow-hidden bg-superficie">
-        <Image src={imagens[atual]} alt={nome} fill priority sizes="(min-width: 1024px) 55vw, 100vw" className="object-cover" />
+      <div className="relative w-full min-w-0 flex-1">
+        {item.tipo === "foto" ? (
+          <div className="relative aspect-[4/5] w-full overflow-hidden bg-superficie">
+            <Image src={item.src} alt={nome} fill priority sizes="(min-width: 1024px) 55vw, 100vw" className="object-cover" />
+          </div>
+        ) : item.video.arquivo ? (
+          <VideoLocal key={item.video.arquivo} arquivo={item.video.arquivo} titulo={item.video.titulo} quadro="aspect-[4/5]" />
+        ) : (
+          <VideoYoutube key={item.video.id} id={item.video.id!} titulo={item.video.titulo} vertical={item.video.vertical} quadro="aspect-[4/5]" />
+        )}
       </div>
     </div>
   );
