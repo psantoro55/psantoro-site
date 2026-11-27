@@ -6,7 +6,10 @@ import type { Video } from "@/data/videos";
 import { VideoLocal } from "./VideoLocal";
 import { VideoYoutube } from "./VideoYoutube";
 
-type Item = { tipo: "foto"; src: string } | { tipo: "video"; video: Video };
+const MAX_QUADROS = 7;
+const MAX_VIDEOS = 2;
+
+type Item ={ tipo: "foto"; src: string } | { tipo: "video"; video: Video };
 
 /** Capa da miniatura de um vídeo: a do YouTube ou o quadro (.jpg) gravado ao lado do clipe. */
 const capaDoVideo = (v: Video) => (v.id ? `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg` : v.arquivo!.replace(/\.mp4$/, ".jpg"));
@@ -15,15 +18,19 @@ const capaDoVideo = (v: Video) => (v.id ? `https://i.ytimg.com/vi/${v.id}/hqdefa
  *  da primeira foto, com o símbolo de play na miniatura. */
 export function Galeria({ imagens, nome, videos = [] }: { imagens: string[]; nome: string; videos?: Video[] }) {
   const fotos: Item[] = imagens.map((src) => ({ tipo: "foto", src }));
-  const itens: Item[] = [...fotos.slice(0, 1), ...videos.map((video): Item => ({ tipo: "video", video })), ...fotos.slice(1)];
+  // Decisão do Paulo: no máximo 7 quadros, dos quais no máximo 2 vídeos. A ideia é vender, não distrair.
+  const itens: Item[] = [
+    ...fotos.slice(0, 1),
+    ...videos.slice(0, MAX_VIDEOS).map((video): Item => ({ tipo: "video", video })),
+    ...fotos.slice(1),
+  ].slice(0, MAX_QUADROS);
   const [atual, setAtual] = useState(0);
   const item = itens[atual] ?? itens[0];
 
   return (
     <div className="flex min-w-0 flex-col-reverse gap-4 lg:flex-row">
       {itens.length > 1 && (
-        // Todas as miniaturas: rolam na horizontal no celular e na vertical no computador
-        <ul className="sem-barra flex shrink-0 gap-3 overflow-x-auto lg:max-h-[min(calc((55vw-6rem)*1.25),860px)] lg:flex-col lg:overflow-y-auto lg:overflow-x-visible">
+        <ul className="sem-barra flex shrink-0 gap-3 overflow-x-auto lg:flex-col lg:overflow-visible">
           {itens.map((it, i) => (
             <li key={i} className="shrink-0">
               <button
