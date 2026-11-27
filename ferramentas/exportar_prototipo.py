@@ -8,11 +8,11 @@ Uso:  python ferramentas/exportar_prototipo.py
 """
 import json
 import re
-import shutil
 import unicodedata
 from pathlib import Path
 
 from openpyxl import load_workbook
+from PIL import Image, ImageOps
 
 RAIZ = Path(__file__).resolve().parent.parent
 PLANILHA = RAIZ / "levantamento" / "levantamento_site_atual.xlsx"
@@ -33,6 +33,26 @@ def resumo(desc, nome):
     linhas = [l.strip() for l in texto.split("\n") if l.strip()]
     linhas = [l for l in linhas if l.replace("\xa0", " ").strip().lower() != nome.lower()]
     return " ".join(linhas)[:400]
+
+
+LADO_MAXIMO = 1600  # px no lado maior: nítido em tela grande, leve para o site
+
+
+def preparar_foto(origem, destino_sem_ext):
+    """Grava uma cópia reduzida da foto (o original fica intacto na pasta do Paulo).
+    PNG com transparência continua PNG; o resto vira JPG. Só refaz se o original mudou."""
+    with Image.open(origem) as im:
+        transparente = im.mode in ("RGBA", "LA") or "transparency" in im.info
+        destino = destino_sem_ext.with_suffix(".png" if transparente else ".jpg")
+        if destino.exists() and destino.stat().st_mtime >= origem.stat().st_mtime:
+            return destino
+        im = ImageOps.exif_transpose(im)
+        im.thumbnail((LADO_MAXIMO, LADO_MAXIMO), Image.LANCZOS)
+        if transparente:
+            im.save(destino, optimize=True)
+        else:
+            im.convert("RGB").save(destino, quality=85, optimize=True, progressive=True)
+    return destino
 
 
 def fotos_locais():
@@ -75,8 +95,7 @@ def main():
         pasta = re.sub(r"\s*:\s*", " - ", p["Nome"]).strip(" .")
         novas = []
         for arq in sorted(locais.get(pasta, [])):
-            destino = PUBLICO / f"{s}-{slug(arq.stem)}{arq.suffix.lower()}"
-            shutil.copy2(arq, destino)
+            destino = preparar_foto(arq, PUBLICO / f"{s}-{slug(arq.stem)}")
             novas.append(f"/prototipo/{destino.name}")
         desc = (p.get("Descrição") or "").replace("\xa0", " ")
         saida.append({
