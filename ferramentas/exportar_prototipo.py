@@ -63,6 +63,22 @@ def preparar_foto(origem, destino_sem_ext):
     return destino
 
 
+COLECOES = {"CinétiKa", "SOLAR", "Línea_Leve", "Astorya"}
+
+
+def colecao_das_pastas():
+    """Mapa 'pasta da peça' -> coleção, pela pasta-mãe em 'Fotos para o site'.
+    A organização das pastas feita pelo Paulo vale mais que a coleção detectada na planilha."""
+    mapa = {}
+    for c in COLECOES:
+        base = FOTOS / c
+        if base.exists():
+            for pasta in base.iterdir():
+                if pasta.is_dir():
+                    mapa[pasta.name] = c
+    return mapa
+
+
 def fotos_locais():
     """Mapa 'pasta da peça' -> lista de fotos encontradas em 'Fotos para o site'."""
     mapa = {}
@@ -91,6 +107,7 @@ def main():
     cab = next(linhas)
     produtos = [dict(zip(cab, l)) for l in linhas]
     locais = fotos_locais()
+    colecoes = colecao_das_pastas()
     PUBLICO.mkdir(parents=True, exist_ok=True)
 
     saida = []
@@ -125,7 +142,7 @@ def main():
             "metal": p.get("Metal (detectado)") or "",
             "metalTexto": p.get("Metal (texto)") or "",
             "tipo": p.get("Tipo (detectado)") or "Outros",
-            "colecao": p.get("Coleção (detectada)") or "",
+            "colecao": colecoes.get(pasta) or colecoes.get(renomear(pasta)) or p.get("Coleção (detectada)") or "",
             "pedra": p.get("Pedra") or "",
             "prazo": p.get("Prazo de entrega") or "",
             "resumo": renomear(resumo(desc, p["Nome"])),
