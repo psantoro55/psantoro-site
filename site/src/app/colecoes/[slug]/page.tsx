@@ -62,7 +62,7 @@ export default async function PaginaColecao({ params }: { params: Promise<{ slug
       {colecao.emBreve ? (
         <section className="mx-auto w-full max-w-[1440px] px-4 pb-24 sm:px-8 lg:px-12">
           <div className="grid items-center gap-10 md:grid-cols-[minmax(0,420px)_1fr] md:gap-16">
-            {DESENHOS_ASTORYA[0].arquivo && (
+            {DESENHOS_ASTORYA[0]?.arquivo && (
               <figure>
                 <div className="relative aspect-[3/4] overflow-hidden bg-white">
                   <Image src={DESENHOS_ASTORYA[0].arquivo} alt={`Desenho do ${DESENHOS_ASTORYA[0].titulo}`} fill sizes="420px" className="object-contain p-4" />

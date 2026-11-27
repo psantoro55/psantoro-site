@@ -1,0 +1,48 @@
+{
+ "desenhos": [
+  {
+   "titulo": "Anel Zodí-Aros",
+   "arquivo": "/prototipo/astorya-desenho-anel-zodi-aros-anel-zodiaros-esboco.jpg"
+  },
+  {
+   "titulo": "Anel, nome a definir",
+   "arquivo": "/prototipo/astorya-desenho-anel-nome-a-definir-img-6224.jpg"
+  },
+  {
+   "titulo": "Anel Astorya",
+   "arquivo": "/prototipo/astorya-desenho-anel-astorya-anel-astorya-esboco.jpg"
+  },
+  {
+   "titulo": "Anel Cargueiro Estelar",
+   "arquivo": "/prototipo/astorya-desenho-anel-cargueiro-estelar-img-6225.jpg"
+  }
+ ],
+ "pecas": [
+  {
+   "nome": "Anel Via Láctea",
+   "slug": "anel-via-lactea",
+   "imagens": [
+    "/prototipo/astorya-anel-via-lactea-anel-via-lactea-1.jpg",
+    "/prototipo/astorya-anel-via-lactea-anel-via-lactea-2.jpg",
+    "/prototipo/astorya-anel-via-lactea-anel-via-lactea-3.jpg",
+    "/prototipo/astorya-anel-via-lactea-anel-via-lactea-4.jpg",
+    "/prototipo/astorya-anel-via-lactea-anel-via-lactea.jpg"
+   ]
+  },
+  {
+   "nome": "Conjunto Black Hole",
+   "slug": "conjunto-black-hole",
+   "imagens": [
+    "/prototipo/astorya-conjunto-black-hole-cjto-cela-1.jpg",
+    "/prototipo/astorya-conjunto-black-hole-cjto-cela-2.jpg"
+   ]
+  },
+  {
+   "nome": "Conjunto Via Láctea",
+   "slug": "conjunto-via-lactea",
+   "imagens": [
+    "/prototipo/astorya-conjunto-via-lactea-conjunto-via-lactea.jpg"
+   ]
+  }
+ ]
+}

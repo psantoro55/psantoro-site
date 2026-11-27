@@ -1,4 +1,5 @@
 import dados from "@/data/produtos.json";
+import astorya from "@/data/astorya.json";
 
 export type Peca = {
   id: string;
@@ -65,11 +66,10 @@ export const colecoes: Colecao[] = [
   },
 ];
 
-// Desenhos da Astorya (arte final do papel). Os sem arquivo aparecem como espaço reservado.
-export const DESENHOS_ASTORYA: { titulo: string; arquivo?: string }[] = [
-  { titulo: "Anel Zodí-Aros", arquivo: "/prototipo/astorya-zodiaros-esboco.jpg" },
-  { titulo: "Próximo desenho" },
-];
+// Astorya, gerado pela ferramenta a partir de "Fotos para o site/Astorya":
+// desenhos (Zodí-Aros primeiro) e peças já feitas que ainda não estão na planilha.
+export const DESENHOS_ASTORYA: { titulo: string; arquivo: string }[] = astorya.desenhos;
+export const PECAS_PRONTAS_ASTORYA: { nome: string; slug: string; imagens: string[] }[] = astorya.pecas;
 
 export function colecaoPorSlug(slug: string) {
   return colecoes.find((c) => c.slug === slug);

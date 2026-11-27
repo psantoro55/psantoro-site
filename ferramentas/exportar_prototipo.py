@@ -19,6 +19,14 @@ PLANILHA = RAIZ / "levantamento" / "levantamento_site_atual.xlsx"
 FOTOS = RAIZ / "Fotos para o site"
 PUBLICO = RAIZ / "site" / "public" / "prototipo"
 SAIDA = RAIZ / "site" / "src" / "data" / "produtos.json"
+SAIDA_ASTORYA = RAIZ / "site" / "src" / "data" / "astorya.json"
+
+# Astorya: pastas que só têm desenho (sem foto de peça pronta). Qualquer arquivo com
+# "esboço" ou "desenho" no nome também conta como desenho.
+PASTAS_DE_DESENHO = {"Anel (nome...)", "Anel Astorya", "Anel Cargueiro Estelar", "Anel Zodi-Aros"}
+TITULOS = {"Anel (nome...)": "Anel, nome a definir", "Anel Zodi-Aros": "Anel Zodí-Aros"}
+# Arquivos em public/prototipo que não vêm das pastas de fotos e nunca devem ser apagados
+PRESERVAR: set[str] = set()
 EXT_FOTO = {".jpg", ".jpeg", ".png", ".webp"}
 
 
@@ -86,6 +94,7 @@ def main():
     PUBLICO.mkdir(parents=True, exist_ok=True)
 
     saida = []
+    usadas = set()
     for p in produtos:
         if p.get("Visível na loja") != "Sim" or not p.get("Preço (R$)"):
             continue
@@ -93,9 +102,19 @@ def main():
         s = SLUGS.get(s, s)
         imagens = [i for i in (p.get("Imagens") or "").split("\n") if i]
         pasta = re.sub(r"\s*:\s*", " - ", p["Nome"]).strip(" .")
+        usadas.add(pasta)
+        usadas.add(renomear(pasta))
+        # A pasta pode ter o nome da planilha ou o nome novo (ex.: "Anel Black Hole")
         novas = []
-        for arq in sorted(locais.get(pasta, [])):
-            destino = preparar_foto(arq, PUBLICO / f"{s}-{slug(arq.stem)}")
+        bases = set()
+        for arq in sorted({a for nome in (pasta, renomear(pasta)) for a in locais.get(nome, [])}):
+            # "Foto.jpg" e "Foto.jpeg" na mesma pasta: a segunda ganha "-2"
+            base = f"{s}-{slug(arq.stem)}"
+            n = 2
+            while base in bases:
+                base, n = f"{s}-{slug(arq.stem)}-{n}", n + 1
+            bases.add(base)
+            destino = preparar_foto(arq, PUBLICO / base)
             novas.append(f"/prototipo/{destino.name}")
         desc = (p.get("Descrição") or "").replace("\xa0", " ")
         saida.append({
@@ -117,6 +136,57 @@ def main():
     SAIDA.parent.mkdir(parents=True, exist_ok=True)
     SAIDA.write_text(json.dumps(saida, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"OK: {len(saida)} peças, {sum(1 for x in saida if x['fotoNova'])} com foto nova -> {SAIDA}")
+
+    astorya = exportar_astorya(usadas)
+    limpar_sobras(saida, astorya)
+
+
+def e_desenho(pasta, arq):
+    n = slug(arq.stem)
+    return pasta in PASTAS_DE_DESENHO or "esboco" in n or "desenho" in n
+
+
+def exportar_astorya(usadas):
+    """Pastas da Astorya que não são peças da planilha: desenhos (todos numa fileira)
+    e peças já feitas, mostradas sem preço na página Nova Coleção."""
+    desenhos, pecas = [], []
+    base = FOTOS / "Astorya"
+    for pasta in sorted(base.iterdir()) if base.exists() else []:
+        if not pasta.is_dir():
+            continue
+        fotos = sorted(a for a in pasta.iterdir() if a.suffix.lower() in EXT_FOTO)
+        nome = TITULOS.get(pasta.name, pasta.name)
+        s = slug(nome)
+        for arq in fotos:
+            if e_desenho(pasta.name, arq):
+                d = preparar_foto(arq, PUBLICO / f"astorya-desenho-{s}-{slug(arq.stem)}")
+                desenhos.append({"titulo": nome, "arquivo": f"/prototipo/{d.name}"})
+        reais = [a for a in fotos if not e_desenho(pasta.name, a)]
+        if reais and pasta.name not in usadas:
+            imgs = [preparar_foto(a, PUBLICO / f"astorya-{s}-{slug(a.stem)}") for a in reais]
+            pecas.append({"nome": nome, "slug": s, "imagens": [f"/prototipo/{i.name}" for i in imgs]})
+    # Zodí-Aros primeiro: é o desenho que tem vídeo ao lado
+    desenhos.sort(key=lambda d: d["titulo"] != "Anel Zodí-Aros")
+    dados = {"desenhos": desenhos, "pecas": pecas}
+    SAIDA_ASTORYA.write_text(json.dumps(dados, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"Astorya: {len(desenhos)} desenhos, {len(pecas)} peças fora da planilha -> {SAIDA_ASTORYA}")
+    return dados
+
+
+def limpar_sobras(saida, astorya):
+    """Apaga cópias reduzidas que nenhuma peça usa mais (foto renomeada ou retirada da pasta).
+    Só mexe em arquivos gerados por esta ferramenta; os originais do Paulo não são tocados."""
+    em_uso = {i.rsplit("/", 1)[-1] for p in saida for i in p["imagens"] if i.startswith("/prototipo/")}
+    em_uso |= {d["arquivo"].rsplit("/", 1)[-1] for d in astorya["desenhos"]}
+    em_uso |= {i.rsplit("/", 1)[-1] for p in astorya["pecas"] for i in p["imagens"]}
+    prefixos = tuple(f"{p['slug']}-" for p in saida) + ("astorya-",)
+    apagadas = 0
+    for arq in PUBLICO.iterdir():
+        if (arq.is_file() and arq.suffix.lower() in EXT_FOTO and arq.name.startswith(prefixos)
+                and arq.name not in em_uso and arq.name not in PRESERVAR):
+            arq.unlink()
+            apagadas += 1
+    print(f"Limpeza: {apagadas} cópias sem uso apagadas")
 
 
 if __name__ == "__main__":

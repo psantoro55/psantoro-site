@@ -5,7 +5,8 @@ import { FaixaRolagem } from "@/components/FaixaRolagem";
 import { VideoYoutube } from "@/components/VideoYoutube";
 import { videosDaColecao } from "@/data/videos";
 import Image from "next/image";
-import { colecaoPorSlug, DESENHOS_ASTORYA, pecasDaColecao } from "@/lib/catalogo";
+import { Fragment } from "react";
+import { colecaoPorSlug, DESENHOS_ASTORYA, PECAS_PRONTAS_ASTORYA, pecasDaColecao } from "@/lib/catalogo";
 import { INSTAGRAM, linkWhatsApp } from "@/lib/contato";
 
 export const metadata = { title: "Nova Coleção: Astorya · PSantoro Joias" };
@@ -65,44 +66,33 @@ export default function NovaColecao() {
         <p className="mt-4 max-w-xl font-light leading-relaxed text-suave">
           Antes do metal, o papel. Uma prévia dos estudos que dão forma à coleção.
         </p>
-        {/* Colunas 4:3:4 — o vídeo 9:16 fica com a mesma altura dos desenhos 3:4 */}
-        <div className="mt-10 grid gap-4 md:grid-cols-[4fr_3fr_4fr]">
-          {DESENHOS_ASTORYA.slice(0, 1).map((d, i) =>
-            d.arquivo ? (
-              <figure key={i}>
-                <div className="relative aspect-[3/4] overflow-hidden bg-white">
-                  <Image src={d.arquivo} alt={`Desenho do ${d.titulo}`} fill sizes="(min-width: 768px) 33vw, 100vw" className="object-contain p-4" />
-                </div>
-                <figcaption className="mt-3 text-sm font-light text-suave">{d.titulo} · desenho</figcaption>
-              </figure>
-            ) : (
-              <div key={i} className="flex aspect-[3/4] items-end border border-dashed border-linha p-5">
-                <p className="text-sm font-light text-suave">Espaço para o {d.titulo.toLowerCase()}</p>
-              </div>
-            ),
-          )}
-          {videoDesenho?.id && (
-            <VideoYoutube id={videoDesenho.id} titulo={videoDesenho.titulo} vertical legenda={videoDesenho.titulo} />
-          )}
-          {DESENHOS_ASTORYA.slice(1).map((d, i) =>
-            d.arquivo ? (
-              <figure key={`d${i}`}>
-                <div className="relative aspect-[3/4] overflow-hidden bg-white">
-                  <Image src={d.arquivo} alt={`Desenho do ${d.titulo}`} fill sizes="(min-width: 768px) 33vw, 100vw" className="object-contain p-4" />
-                </div>
-                <figcaption className="mt-3 text-sm font-light text-suave">{d.titulo} · desenho</figcaption>
-              </figure>
-            ) : (
-              <div key={`d${i}`} className="flex aspect-[3/4] items-end border border-dashed border-linha p-5">
-                <p className="text-sm font-light text-suave">Espaço para o {d.titulo.toLowerCase()}</p>
-              </div>
-            ),
-          )}
-        </div>
       </section>
+      {/* Todos os desenhos numa fileira. Desenho 3:4 com 300 px de largura e vídeo 9:16 com
+          225 px têm a mesma altura (400 px). O Short do Zodí-Aros vem logo depois do desenho dele. */}
+      <FaixaRolagem className="sem-barra -mt-10 flex snap-x scroll-px-4 items-start gap-4 overflow-x-auto px-4 pb-20 sm:scroll-px-8 sm:px-8 lg:scroll-px-12 lg:px-12">
+        {DESENHOS_ASTORYA.map((d, i) => (
+          <Fragment key={d.arquivo}>
+            <figure className="w-[min(70vw,300px)] shrink-0 snap-start">
+              <div className="relative aspect-[3/4] overflow-hidden bg-white">
+                <Image src={d.arquivo} alt={`Desenho do ${d.titulo}`} fill sizes="300px" className="object-contain p-4" />
+              </div>
+              <figcaption className="mt-3 text-sm font-light text-suave">{d.titulo} · desenho</figcaption>
+            </figure>
+            {i === 0 && videoDesenho?.id && (
+              <VideoYoutube
+                id={videoDesenho.id}
+                titulo={videoDesenho.titulo}
+                vertical
+                legenda={videoDesenho.titulo}
+                className="w-[min(52.5vw,225px)] shrink-0 snap-start"
+              />
+            )}
+          </Fragment>
+        ))}
+      </FaixaRolagem>
 
       {/* Primeiras peças já existentes */}
-      {primeiras.length > 0 && (
+      {primeiras.length + PECAS_PRONTAS_ASTORYA.length > 0 && (
         <section className="border-t border-linha py-20">
           <div className="mx-auto max-w-[1440px] px-4 sm:px-8 lg:px-12">
             <h2 className="text-4xl font-light lg:text-5xl">As primeiras peças</h2>
@@ -115,6 +105,19 @@ export default function NovaColecao() {
               <div key={p.slug} className="w-[70vw] max-w-[320px] shrink-0 snap-start">
                 <CartaoPeca peca={p} tamanhos="320px" />
               </div>
+            ))}
+            {/* Peças já feitas que ainda não estão à venda: sem preço e sem link */}
+            {PECAS_PRONTAS_ASTORYA.map((p) => (
+              <figure key={p.slug} className="w-[70vw] max-w-[320px] shrink-0 snap-start">
+                <div className="relative aspect-[4/5] overflow-hidden bg-superficie">
+                  <Image src={p.imagens[0]} alt={p.nome} fill sizes="320px" className="object-cover" />
+                </div>
+                <figcaption className="mt-4">
+                  <p className="rotulo text-suave">Astorya</p>
+                  <p className="mt-1 text-lg font-light">{p.nome}</p>
+                  <p className="mt-1 text-sm font-light text-destaque-suave">No lançamento</p>
+                </figcaption>
+              </figure>
             ))}
           </FaixaRolagem>
         </section>
