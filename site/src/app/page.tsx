@@ -6,20 +6,11 @@ import { FaixaRolagem } from "@/components/FaixaRolagem";
 import { Depoimentos } from "@/components/Depoimentos";
 import { CartaoVideo } from "@/components/SecaoVideos";
 import { videosDaHome } from "@/data/videos";
-import { colecoes, pecaPorSlug, pecasDaColecao, type Peca } from "@/lib/catalogo";
+import { capaDaColecao, colecoes, pecaPorSlug, pecasDaColecao, type Peca } from "@/lib/catalogo";
 
 // Peças escolhidas para o protótipo: as que já têm foto nova em fundo escuro.
 const DESTAQUES = ["anel-saturno", "anel-contraste-ouro18kt", "anel-lascivo"];
-const CAPA_COLECAO: Record<string, string> = {
-  cinetika: "anel-saturno",
-  solar: "anel-lascivo",
-  "linea-leve": "",
-};
-
-function capa(slugColecao: string, nome: string): Peca | undefined {
-  const escolhida = CAPA_COLECAO[slugColecao];
-  return (escolhida && pecaPorSlug(escolhida)) || pecasDaColecao(nome)[0];
-}
+const capa = capaDaColecao;
 
 export default function Home() {
   const destaques = DESTAQUES.map(pecaPorSlug).filter(Boolean) as Peca[];
@@ -161,7 +152,7 @@ export default function Home() {
             <p className="mt-6 max-w-md font-light leading-relaxed text-suave">
               {colecoes.find((c) => c.slug === "astorya")?.texto}
             </p>
-            <Link href="/nova-colecao" className="rotulo mt-8 inline-block border-b border-linha pb-1">Acompanhar o lançamento</Link>
+            <Link href="/em-breve" className="rotulo mt-8 inline-block border-b border-linha pb-1">Acompanhar o lançamento</Link>
           </div>
           <div className="flex aspect-[4/3] items-center justify-center border border-dashed border-linha text-center">
             <p className="rotulo max-w-[16rem] leading-loose text-suave">Espaço para os desenhos da coleção</p>

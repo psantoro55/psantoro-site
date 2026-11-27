@@ -1,11 +1,13 @@
+import Link from "next/link";
 import { Cabecalho } from "@/components/Cabecalho";
+import { titulo } from "@/lib/menu";
 import { AvisoPrototipo, FaixaConfianca, Rodape } from "@/components/Blocos";
 import { Catalogo } from "@/components/Catalogo";
 import { CartaoVideo, larguraVideo } from "@/components/SecaoVideos";
 import { videosDasJoias } from "@/data/videos";
 import { colecoes, pecas } from "@/lib/catalogo";
 
-export const metadata = { title: "Joias · PSantoro Joias" };
+export const metadata = { title: titulo("Vitrine Virtual") };
 
 export default function Joias() {
   // Astorya ainda não está à venda: fica na página Nova Coleção.
@@ -17,9 +19,14 @@ export default function Joias() {
       <AvisoPrototipo />
       <Cabecalho />
       <main className="mx-auto w-full max-w-[1320px] px-4 pb-24 pt-14 sm:px-8 lg:px-12 lg:pt-20">
-        <h1 className="text-5xl font-light lg:text-7xl">Joias</h1>
+        <h1 className="text-5xl font-light lg:text-7xl" aria-label="Vitrine Virtual">VitrineVirtual</h1>
         <p className="mt-5 max-w-xl font-light leading-relaxed text-suave">
-          Todas as peças, em ouro 18k e prata 925. Para conhecer a história de cada uma, visite as coleções.
+          Monte sua vitrine do jeito que quiser: combine tipo de peça, metal, coleção e faixa de preço. Para conhecer a
+          história de cada peça, visite as{" "}
+          <Link href="/colecoes" className="text-texto underline decoration-linha underline-offset-4 hover:decoration-destaque">
+            ColeçõesTemáticas
+          </Link>
+          .
         </p>
         <div className="mt-12">
           <Catalogo

@@ -185,7 +185,7 @@ export default function NossaProposta() {
               </li>
             ))}
             <li className="border-b border-linha">
-              <Link href="/nova-colecao" className="group grid items-baseline gap-2 py-8 md:grid-cols-[6rem_1fr_auto] md:gap-8">
+              <Link href="/em-breve" className="group grid items-baseline gap-2 py-8 md:grid-cols-[6rem_1fr_auto] md:gap-8">
                 <span className="serifa text-2xl font-light text-destaque">04</span>
                 <span>
                   <span className="block text-4xl font-light text-suave transition-colors group-hover:text-destaque-suave lg:text-6xl">Astorya</span>

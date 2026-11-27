@@ -8,12 +8,13 @@ import Image from "next/image";
 import { Fragment } from "react";
 import { colecaoPorSlug, DESENHOS_ASTORYA, PECAS_PRONTAS_ASTORYA, pecasDaColecao } from "@/lib/catalogo";
 import { INSTAGRAM, linkWhatsApp } from "@/lib/contato";
+import { titulo } from "@/lib/menu";
 
-export const metadata = { title: "Nova Coleção: Astorya · PSantoro Joias" };
+export const metadata = { title: titulo("Em breve: Astorya") };
 
-// Página de lançamento da coleção mais recente. Hoje: Astorya, em breve.
-// Textos PROVISÓRIOS (Fase 1).
-export default function NovaColecao() {
+// EmBreve…: tudo o que está chegando (antigos "Novos lançamentos" e "Nova Coleção").
+// Hoje: a coleção Astorya. Textos PROVISÓRIOS (Fase 1).
+export default function EmBreve() {
   const astorya = colecaoPorSlug("astorya")!;
   const primeiras = pecasDaColecao(astorya.nome);
   const [videoDesenho] = videosDaColecao("astorya");
@@ -36,7 +37,10 @@ export default function NovaColecao() {
           }}
         />
         <div className="relative mx-auto max-w-[1440px] px-4 pb-20 pt-20 sm:px-8 lg:px-12 lg:pb-28 lg:pt-32">
-          <p className="text-lg font-light text-destaque-suave">A próxima coleção de Paulo Santoro</p>
+          <p className="text-lg font-light text-destaque-suave">
+            <span aria-label="Em breve">EmBreve…</span>
+            <span className="text-suave"> · a próxima coleção de Paulo Santoro</span>
+          </p>
           <h1 className="mt-4 text-[clamp(4.5rem,19vw,17rem)] font-light leading-[0.85] tracking-[-0.02em]">Astorya</h1>
           <div className="mt-12 grid gap-10 md:grid-cols-[1fr_auto] md:items-end">
             <p className="max-w-xl text-xl font-light leading-relaxed text-suave">
@@ -126,8 +130,8 @@ export default function NovaColecao() {
       <section className="border-t border-linha">
         <div className="mx-auto flex max-w-[1440px] flex-wrap items-baseline justify-between gap-6 px-4 py-14 sm:px-8 lg:px-12">
           <p className="serifa text-2xl font-light">Enquanto Astorya não chega, conheça as coleções atuais.</p>
-          <Link href="/nossa-proposta" className="text-sm font-light underline decoration-linha underline-offset-4 hover:decoration-destaque">
-            Ver as coleções
+          <Link href="/colecoes" className="text-sm font-light underline decoration-linha underline-offset-4 hover:decoration-destaque">
+            Ver as ColeçõesTemáticas
           </Link>
         </div>
       </section>

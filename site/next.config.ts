@@ -7,6 +7,10 @@ const nextConfig: NextConfig = {
   // a gravação do registro fazia o servidor recarregar a página em loop.
   logging: { browserToTerminal: false },
   partialPrefetching: true,
+  // Endereços antigos que já circularam
+  async redirects() {
+    return [{ source: "/nova-colecao", destination: "/em-breve", permanent: true }];
+  },
   images: {
     // Protótipo: fotos ainda servidas pelo site atual
     remotePatterns: [

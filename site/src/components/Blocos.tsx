@@ -1,19 +1,13 @@
 import Image from "next/image";
 import Link from "next/link";
 import { colecaoPorNome, CONDICAO_PAGAMENTO, formatarPreco, PARCELAS_MAXIMAS, type Peca } from "@/lib/catalogo";
+import { MENU, SUA_CONTA, SUA_SACOLA } from "@/lib/menu";
 
-/** Faixa discreta avisando que é um protótipo, com atalhos para as páginas a avaliar. */
+/** Faixa discreta avisando que é um protótipo. As páginas agora estão todas no menu. */
 export function AvisoPrototipo() {
   return (
     <div className="bg-[#446992] px-4 py-2 text-center text-[11px] tracking-wide text-white">
-      Protótipo · Fase 1 · textos e preços provisórios ·{" "}
-      <Link href="/" className="underline underline-offset-2">Home</Link> ·{" "}
-      <Link href="/colecoes/cinetika" className="underline underline-offset-2">Coleção</Link> ·{" "}
-      <Link href="/joias/anel-saturno" className="underline underline-offset-2">Produto</Link> ·{" "}
-      <Link href="/joias" className="underline underline-offset-2">Joias</Link> ·{" "}
-      <Link href="/nossa-proposta" className="underline underline-offset-2">Nossa Proposta</Link> ·{" "}
-      <Link href="/sob-encomenda" className="underline underline-offset-2">Sob Encomenda</Link> ·{" "}
-      <Link href="/nova-colecao" className="underline underline-offset-2">Nova Coleção</Link>
+      Protótipo · Fase 1 · textos e preços provisórios
     </div>
   );
 }
@@ -79,11 +73,7 @@ export function FaixaConfianca({ pagamento = false }: { pagamento?: boolean }) {
 }
 
 const LINKS_RODAPE: Record<string, string> = {
-  "Nova Coleção": "/nova-colecao",
-  "Coleções Temáticas": "/#colecoes",
-  Joias: "/joias",
-  "Sob Encomenda": "/sob-encomenda",
-  "Nossa Proposta": "/nossa-proposta",
+  ...Object.fromEntries([...MENU, SUA_CONTA, SUA_SACOLA].map((m) => [m.rotulo, m.href])),
   Instagram: "https://www.instagram.com/psantorojoias",
 };
 
@@ -99,8 +89,8 @@ export function Rodape() {
           </p>
         </div>
         {[
-          ["Loja", ["Nova Coleção", "Coleções Temáticas", "Novos Lançamentos", "Joias", "Sob Encomenda"]],
-          ["A marca", ["Nossa Proposta", "Blog", "Vídeos", "Instagram"]],
+          ["Loja", ["VitrineVirtual", "ColeçõesTemáticas", "EmBreve…", "SobEncomenda", "SuaConta", "SuaSacola"]],
+          ["A marca", ["NossaProposta", "Instagram"]],
           ["Ajuda", ["Como comprar", "Pagamento", "Frete e prazos", "Trocas e devoluções", "Privacidade"]],
         ].map(([titulo, links]) => (
           <div key={titulo as string}>

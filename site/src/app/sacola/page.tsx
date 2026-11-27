@@ -23,7 +23,7 @@ export default async function Sacola() {
       <AvisoPrototipo />
       <Cabecalho />
       <main className="mx-auto w-full max-w-[900px] px-4 py-16 sm:px-8">
-        <h1 className="text-4xl font-light lg:text-5xl">Sacola</h1>
+        <h1 className="text-4xl font-light lg:text-5xl" aria-label="Sua Sacola">SuaSacola</h1>
 
         {itens.length === 0 ? (
           <div className="mt-10">

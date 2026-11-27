@@ -71,6 +71,19 @@ export const colecoes: Colecao[] = [
 export const DESENHOS_ASTORYA: { titulo: string; arquivo: string }[] = astorya.desenhos;
 export const PECAS_PRONTAS_ASTORYA: { nome: string; slug: string; imagens: string[] }[] = astorya.pecas;
 
+// Peça que dá a imagem de cada coleção (Home e ColeçõesTemáticas). Vazio: a primeira peça.
+const CAPA_COLECAO: Record<string, string> = {
+  cinetika: "anel-saturno",
+  solar: "anel-lascivo",
+  "linea-leve": "",
+  astorya: "anel-nebula",
+};
+
+export function capaDaColecao(slugColecao: string, nome: string): Peca | undefined {
+  const escolhida = CAPA_COLECAO[slugColecao];
+  return (escolhida && pecaPorSlug(escolhida)) || pecasDaColecao(nome)[0];
+}
+
 export function colecaoPorSlug(slug: string) {
   return colecoes.find((c) => c.slug === slug);
 }

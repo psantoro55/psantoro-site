@@ -4,6 +4,8 @@ import { notFound } from "next/navigation";
 import { Cabecalho } from "@/components/Cabecalho";
 import { AvisoPrototipo, CartaoPeca, FaixaConfianca, Rodape } from "@/components/Blocos";
 import { SecaoVideos } from "@/components/SecaoVideos";
+import { SeletorColecoes } from "@/components/SeletorColecoes";
+import { titulo } from "@/lib/menu";
 import { videosDaColecao } from "@/data/videos";
 import { colecaoPorSlug, colecoes, DESENHOS_ASTORYA, pecasDaColecao, type Peca } from "@/lib/catalogo";
 
@@ -12,6 +14,11 @@ export const instant = false;
 
 export async function generateStaticParams() {
   return colecoes.map((c) => ({ slug: c.slug }));
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
+  const colecao = colecaoPorSlug((await params).slug);
+  return { title: titulo(colecao ? `Coleção ${colecao.nome}` : "Coleções Temáticas") };
 }
 
 /** Agrupa em pares: uma peça grande e outra menor, deslocada — composição editorial. */
@@ -42,6 +49,7 @@ export default async function PaginaColecao({ params }: { params: Promise<{ slug
     <div className="tema-escuro flex min-h-full flex-1 flex-col bg-fundo text-texto">
       <AvisoPrototipo />
       <Cabecalho />
+      <SeletorColecoes atual={colecao.slug} />
 
       {/* Abertura da coleção */}
       <section className="mx-auto grid w-full max-w-[1440px] gap-10 px-4 pb-16 pt-16 sm:px-8 md:grid-cols-[auto_1fr] md:gap-20 lg:px-12 lg:pt-24">
@@ -75,8 +83,8 @@ export default async function PaginaColecao({ params }: { params: Promise<{ slug
               <p className="mt-4 max-w-md font-light leading-relaxed text-suave">
                 A coleção ainda está nos desenhos. Veja os estudos e as primeiras peças na página de lançamento.
               </p>
-              <Link href="/nova-colecao" className="mt-8 inline-block text-sm font-light underline decoration-linha underline-offset-4 hover:decoration-destaque">
-                Ver a Nova Coleção
+              <Link href="/em-breve" className="mt-8 inline-block text-sm font-light underline decoration-linha underline-offset-4 hover:decoration-destaque">
+                Ver em EmBreve…
               </Link>
             </div>
           </div>
