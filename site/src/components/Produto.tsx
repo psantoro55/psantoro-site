@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import type { Video } from "@/data/videos";
+import { linkWhatsApp } from "@/lib/contato";
 import { VideoLocal } from "./VideoLocal";
 import { VideoYoutube } from "./VideoYoutube";
 
@@ -96,34 +97,51 @@ export function Opcoes({
   outroMetal,
   anel,
   pedras = [],
+  nome,
 }: {
   metal: string;
   outroMetal?: string;
   anel: boolean;
   pedras?: string[];
+  nome?: string;
 }) {
   const metais = [metal, outroMetal].filter(Boolean) as string[];
   const [m, setM] = useState(metais[0]);
   const [t, setT] = useState<string | null>(null);
   const [pd, setPd] = useState<string | null>(null);
+  // Pedras de preço próximo, escolhidas pelo Paulo; outra pedra é conversa à parte, pelo WhatsApp.
+  const outraPedra = nome ? linkWhatsApp(`Olá! Gostaria de saber sobre o ${nome} com outra pedra.`) : null;
   return (
     <div className="space-y-8">
-      {pedras.length > 1 && (
+      {pedras.length > 0 && (
         <fieldset>
-          <legend className="rotulo text-suave">Pedra</legend>
-          <div className="mt-3 flex flex-wrap gap-2">
-            {pedras.map((x) => (
-              <button
-                key={x}
-                type="button"
-                onClick={() => setPd(x)}
-                aria-pressed={pd === x}
-                className={`border px-4 py-3 text-sm font-light transition-colors ${pd === x ? "border-destaque bg-destaque/10" : "border-linha text-suave hover:border-destaque"}`}
-              >
-                {x}
-              </button>
-            ))}
-          </div>
+          {pedras.length > 1 && (
+            <>
+              <legend className="rotulo text-suave">Pedra</legend>
+              <div className="mt-3 flex flex-wrap gap-2">
+                {pedras.map((x) => (
+                  <button
+                    key={x}
+                    type="button"
+                    onClick={() => setPd(x)}
+                    aria-pressed={pd === x}
+                    className={`border px-4 py-3 text-sm font-light transition-colors ${pd === x ? "border-destaque bg-destaque/10" : "border-linha text-suave hover:border-destaque"}`}
+                  >
+                    {x}
+                  </button>
+                ))}
+              </div>
+            </>
+          )}
+          {outraPedra && (
+            <p className={`${pedras.length > 1 ? "mt-3" : ""} text-xs font-light text-suave`}>
+              Quer outra pedra?{" "}
+              <a href={outraPedra} target="_blank" rel="noopener" className="text-texto underline decoration-linha underline-offset-4 hover:decoration-destaque">
+                Fale com a gente
+              </a>
+              .
+            </p>
+          )}
         </fieldset>
       )}
       <fieldset>

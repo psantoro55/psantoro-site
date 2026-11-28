@@ -49,7 +49,7 @@ export default async function PaginaProduto({ params }: { params: Promise<{ slug
           </div>
 
           <div className="mt-10">
-            <Opcoes metal={peca.metal} outroMetal={tambemEmOuro(peca) ? "Ouro" : undefined} anel={peca.tipo === "Anel"} pedras={peca.pedras} />
+            <Opcoes metal={peca.metal} outroMetal={tambemEmOuro(peca) ? "Ouro" : undefined} anel={peca.tipo === "Anel"} pedras={peca.pedras} nome={peca.nome} />
           </div>
 
           <div className="mt-10 grid gap-3">
