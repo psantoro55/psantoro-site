@@ -754,6 +754,36 @@
   "clipes": []
  },
  {
+  "id": "79",
+  "slug": "anel-mole",
+  "nome": "Anel Mole",
+  "preco": 295,
+  "metal": "Prata",
+  "metalTexto": "",
+  "tipo": "Anel",
+  "colecao": "Línea_Leve",
+  "pedra": "",
+  "prazo": "7 a 15 dias úteis",
+  "resumo": "A vida tem que ser simples, interessante..., não é assim? Anel Mole: simples, bonito, e... apaixonante.. Coleção SOLAR, de Paulo Santoro.",
+  "fotoNova": true,
+  "imagens": [
+   "/prototipo/anel-mole-1-anel-mole.jpg",
+   "/prototipo/anel-mole-3-anel-mole.jpg",
+   "/prototipo/anel-mole-4-anel-mole.jpg",
+   "https://www.psantorojoias.com.br/uploads/images/2022/09/79-anel-mole-1664047926.jpeg",
+   "https://www.psantorojoias.com.br/uploads/images/2022/09/79-1-1664048063mty2nda0oda2mw.jpeg",
+   "https://www.psantorojoias.com.br/uploads/images/2022/09/79-2-1664048064mty2nda0oda2na.jpeg",
+   "https://www.psantorojoias.com.br/uploads/images/2022/09/79-3-1664048064mty2nda0oda2na.jpeg",
+   "https://www.psantorojoias.com.br/uploads/images/2022/09/79-1664048337.jpg"
+  ],
+  "clipes": [
+   {
+    "arquivo": "/prototipo/anel-mole-2-anel-mole-apaixonante.mp4",
+    "posicao": 1
+   }
+  ]
+ },
+ {
   "id": "78",
   "slug": "anel-solar",
   "nome": "Anel SOLAR",

@@ -147,12 +147,14 @@ def main():
     saida = []
     usadas = set()
     for p in produtos:
-        if p.get("Visível na loja") != "Sim" or not p.get("Preço (R$)"):
+        pasta = re.sub(r"\s*:\s*", " - ", p["Nome"]).strip(" .")
+        # Peça escondida no site antigo entra se o Paulo pôs a pasta dela numa coleção, com fotos
+        resgatada = bool(colecoes.get(pasta) and locais.get(pasta))
+        if (p.get("Visível na loja") != "Sim" and not resgatada) or not p.get("Preço (R$)"):
             continue
         s = p["URL atual"].rstrip("/").split("/")[-1]
         s = SLUGS.get(s, s)
         imagens = [i for i in (p.get("Imagens") or "").split("\n") if i]
-        pasta = re.sub(r"\s*:\s*", " - ", p["Nome"]).strip(" .")
         usadas.add(pasta)
         usadas.add(renomear(pasta))
         # A pasta pode ter o nome da planilha ou o nome novo (ex.: "Anel Black Hole")
