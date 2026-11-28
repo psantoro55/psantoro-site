@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import { MENU, SUA_CONTA, SUA_SACOLA } from "@/lib/menu";
+import { Busca } from "./Busca";
 
 /** Cabeçalho. O logo branco ou preto segue o tema da página (tema-escuro / tema-claro).
  *  `sobreposto`: transparente por cima da imagem de abertura.
@@ -40,6 +41,7 @@ export function Cabecalho({ sobreposto = false }: { sobreposto?: boolean }) {
 
         {/* SuaConta e SuaSacola: ícones no canto, onde todo mundo procura */}
         <div className="flex items-center gap-4">
+          <Busca />
           <Link href={SUA_CONTA.href} aria-label={SUA_CONTA.falado} title={SUA_CONTA.rotulo} className="p-1 opacity-80 transition-opacity hover:opacity-100">
             <svg viewBox="0 0 24 24" className="h-[22px] w-[22px]" fill="none" stroke="currentColor" strokeWidth="1.3" aria-hidden="true">
               <circle cx="12" cy="8.5" r="3.75" />
