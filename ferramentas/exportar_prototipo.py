@@ -34,6 +34,9 @@ PRESERVAR: set[str] = set()
 EXT_FOTO = {".jpg", ".jpeg", ".png", ".webp"}
 EXT_VIDEO = {".mp4", ".mov", ".m4v"}
 CLIPE_MAX_SEG = 30  # clipes da galeria: sem som, em repetição; mais que isso cansa
+# Segundos a pular no começo de um clipe (introdução antes de a peça aparecer). Chave: nome do arquivo.
+# Ao mudar um valor aqui, apague o clipe gerado em site/public/prototipo para ele ser refeito.
+CORTE_INICIO = {"2 Saturno 15s.mp4": 2.0}
 
 
 def slug(texto):
@@ -91,7 +94,8 @@ def preparar_clipe(origem, destino_sem_ext):
     if not FFMPEG:
         print(f"  (sem ffmpeg: vídeo ignorado) {origem.name}")
         return None
-    subprocess.run([FFMPEG, "-v", "error", "-y", "-i", str(origem), "-t", str(CLIPE_MAX_SEG), "-an",
+    inicio = str(CORTE_INICIO.get(origem.name, 0))
+    subprocess.run([FFMPEG, "-v", "error", "-y", "-ss", inicio, "-i", str(origem), "-t", str(CLIPE_MAX_SEG), "-an",
                     "-vf", "scale='min(720,iw)':-2", "-c:v", "libx264", "-preset", "slow", "-crf", "28",
                     "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(destino)], check=True)
     subprocess.run([FFMPEG, "-v", "error", "-y", "-ss", "1", "-i", str(destino), "-frames:v", "1",

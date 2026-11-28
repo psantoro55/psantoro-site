@@ -13,6 +13,7 @@ export function VideoLocal({
   verPeca,
   className = "",
   quadro = "aspect-square",
+  inteiro = false,
 }: {
   arquivo: string;
   titulo: string;
@@ -20,6 +21,7 @@ export function VideoLocal({
   verPeca?: string;
   className?: string;
   quadro?: string; // proporção do quadro (na galeria da peça: a mesma das fotos)
+  inteiro?: boolean; // mostra o vídeo inteiro, com faixas nas sobras, em vez de cortar as bordas
 }) {
   const ref = useRef<HTMLVideoElement>(null);
 
@@ -46,7 +48,7 @@ export function VideoLocal({
       <div className={`relative ${quadro} w-full overflow-hidden bg-superficie`}>
         <video
           ref={ref}
-          className="h-full w-full object-cover"
+          className={`h-full w-full ${inteiro ? "object-contain" : "object-cover"}`}
           src={arquivo}
           poster={arquivo.replace(/\.mp4$/, ".jpg")} // quadro gravado ao lado do clipe
           muted

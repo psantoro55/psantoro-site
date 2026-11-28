@@ -77,7 +77,9 @@ export function Galeria({
             <Image src={item.src} alt={nome} fill priority sizes="(min-width: 1024px) 55vw, 100vw" className="object-cover" />
           </div>
         ) : item.video.arquivo ? (
-          <VideoLocal key={item.video.arquivo} arquivo={item.video.arquivo} titulo={item.video.titulo} quadro="aspect-[4/5]" />
+          // Clipe inteiro no quadro (sem cortar as bordas): com o movimento, a peça sai e entra
+          // pelas laterais e o corte escondia detalhes.
+          <VideoLocal key={item.video.arquivo} arquivo={item.video.arquivo} titulo={item.video.titulo} quadro="aspect-[4/5]" inteiro />
         ) : (
           // Na galeria, todo vídeo do YouTube abre grande, por cima da página: num quadro menor o
           // YouTube manda resolução baixa, que algumas placas de vídeo desenham com listras.

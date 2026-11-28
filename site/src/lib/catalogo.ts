@@ -89,7 +89,7 @@ export function capaDaColecao(slugColecao: string, nome: string): Peca | undefin
 // `foto`: trecho do nome do arquivo na pasta da peça (ex.: "1 Treliça.JPG" vira "1-trelica").
 const CAPA_PAGINA_COLECOES: Record<string, { peca: string; foto: string }> = {
   cinetika: { peca: "anel-trelica-ouro18kt", foto: "1-trelica" },
-  solar: { peca: "anel-lascivo", foto: "1-lascivo" },
+  solar: { peca: "anel-lascivo", foto: "3-lascivo" }, // Lascivo de fundo escuro
   "linea-leve": { peca: "brinco-egipcio", foto: "1-brinco-egipcio-m1" },
   astorya: { peca: "anel-via-lactea", foto: "4-anel-via-lactea-4" },
 };
