@@ -10,6 +10,7 @@ import json
 import re
 import shutil
 import subprocess
+import tempfile
 import unicodedata
 from pathlib import Path
 
@@ -18,6 +19,7 @@ from PIL import Image, ImageOps
 
 RAIZ = Path(__file__).resolve().parent.parent
 PLANILHA = RAIZ / "levantamento" / "levantamento_site_atual.xlsx"
+PLANILHA_NOVAS = RAIZ / "levantamento" / "Peças novas.xlsx"  # peças que não existiam no site antigo
 FOTOS = RAIZ / "Fotos para o site"
 PUBLICO = RAIZ / "site" / "public" / "prototipo"
 SAIDA = RAIZ / "site" / "src" / "data" / "produtos.json"
@@ -135,8 +137,79 @@ def renomear(texto):
     return texto
 
 
+def abrir_planilha(caminho):
+    """Lê uma cópia da planilha: funciona mesmo com o arquivo aberto no Excel.
+    Vale o que estiver SALVO; alterações ainda não salvas no Excel não entram."""
+    copia = Path(tempfile.gettempdir()) / f"ps-{caminho.name}"
+    shutil.copyfile(caminho, copia)
+    return load_workbook(copia, read_only=True, data_only=True)
+
+
+def midia_da_pasta(s, arquivos):
+    """Fotos reduzidas e clipes de uma pasta de peça, na ordem dos nomes dos arquivos.
+    Devolve (fotos, clipes); posicao do clipe = lugar dele na galeria, contando fotos e clipes."""
+    novas, clipes, bases = [], [], set()
+    for arq in sorted(arquivos):
+        # "Foto.jpg" e "Foto.jpeg" na mesma pasta: a segunda ganha "-2"
+        base = f"{s}-{slug(arq.stem)}"
+        n = 2
+        while base in bases:
+            base, n = f"{s}-{slug(arq.stem)}-{n}", n + 1
+        bases.add(base)
+        if arq.suffix.lower() in EXT_VIDEO:
+            destino = preparar_clipe(arq, PUBLICO / base)
+            if destino:
+                clipes.append({"arquivo": f"/prototipo/{destino.name}", "posicao": len(novas) + len(clipes)})
+            continue
+        destino = preparar_foto(arq, PUBLICO / base)
+        novas.append(f"/prototipo/{destino.name}")
+    return novas, clipes
+
+
+def pecas_novas(locais, colecoes, usadas, slugs_existentes):
+    """Peças que não existiam no site antigo, da planilha 'Peças novas.xlsx' (o Paulo preenche)."""
+    if not PLANILHA_NOVAS.exists():
+        return []
+    ws = abrir_planilha(PLANILHA_NOVAS)["Peças novas"]
+    linhas = ws.iter_rows(values_only=True)
+    cab = next(linhas)
+    saida = []
+    for l in linhas:
+        p = dict(zip(cab, l))
+        nome = str(p.get("Nome") or "").strip()
+        if not nome or not p.get("Preço (R$)"):
+            continue
+        s = slug(nome)
+        if s in slugs_existentes:
+            print(f"  (já existe no site antigo, ignorada na aba Peças novas) {nome}")
+            continue
+        usadas.add(nome)
+        novas, clipes = midia_da_pasta(s, locais.get(nome, []))
+        if not novas:
+            print(f"  (sem foto na pasta '{nome}': a peça nova fica de fora até ter foto)")
+            continue
+        saida.append({
+            "id": f"nova-{s}",
+            "slug": s,
+            "nome": nome,
+            "preco": float(p["Preço (R$)"]),
+            "metal": p.get("Metal") or "",
+            "metalTexto": p.get("Metal (texto)") or "",
+            "tipo": p.get("Tipo") or "Outros",
+            "colecao": p.get("Coleção") or colecoes.get(nome) or "",
+            "pedra": p.get("Pedra") or "",
+            "prazo": p.get("Prazo de entrega") or "",
+            "resumo": str(p.get("Descrição") or "").strip(),
+            "fotoNova": True,
+            "imagens": novas,
+            "clipes": clipes,
+        })
+    print(f"Peças novas: {len(saida)} -> {[x['nome'] for x in saida]}")
+    return saida
+
+
 def main():
-    ws = load_workbook(PLANILHA, read_only=True)["Produtos"]
+    ws = abrir_planilha(PLANILHA)["Produtos"]
     linhas = ws.iter_rows(values_only=True)
     cab = next(linhas)
     produtos = [dict(zip(cab, l)) for l in linhas]
@@ -158,24 +231,7 @@ def main():
         usadas.add(pasta)
         usadas.add(renomear(pasta))
         # A pasta pode ter o nome da planilha ou o nome novo (ex.: "Anel Black Hole")
-        novas = []
-        clipes = []
-        bases = set()
-        for arq in sorted({a for nome in (pasta, renomear(pasta)) for a in locais.get(nome, [])}):
-            # "Foto.jpg" e "Foto.jpeg" na mesma pasta: a segunda ganha "-2"
-            base = f"{s}-{slug(arq.stem)}"
-            n = 2
-            while base in bases:
-                base, n = f"{s}-{slug(arq.stem)}-{n}", n + 1
-            bases.add(base)
-            if arq.suffix.lower() in EXT_VIDEO:
-                # Vídeo na pasta da peça: vira clipe da galeria, na posição do seu número
-                destino = preparar_clipe(arq, PUBLICO / base)
-                if destino:
-                    clipes.append({"arquivo": f"/prototipo/{destino.name}", "posicao": len(novas) + len(clipes)})
-                continue
-            destino = preparar_foto(arq, PUBLICO / base)
-            novas.append(f"/prototipo/{destino.name}")
+        novas, clipes = midia_da_pasta(s, {a for nome in (pasta, renomear(pasta)) for a in locais.get(nome, [])})
         desc = (p.get("Descrição") or "").replace("\xa0", " ")
         saida.append({
             "id": str(p["ID"]),
@@ -194,6 +250,8 @@ def main():
             # posicao: lugar do clipe na galeria, contando fotos e clipes da pasta na ordem dos nomes
             "clipes": clipes,
         })
+
+    saida += pecas_novas(locais, colecoes, usadas, {p["slug"] for p in saida})
 
     SAIDA.parent.mkdir(parents=True, exist_ok=True)
     SAIDA.write_text(json.dumps(saida, ensure_ascii=False, indent=1), encoding="utf-8")

@@ -2087,5 +2087,23 @@
     "posicao": 4
    }
   ]
+ },
+ {
+  "id": "nova-anel-anzol",
+  "slug": "anel-anzol",
+  "nome": "Anel Anzol",
+  "preco": 450.0,
+  "metal": "Prata",
+  "metalTexto": "Prata 925, com ônix",
+  "tipo": "Anel",
+  "colecao": "CinétiKa",
+  "pedra": "Ônix",
+  "prazo": "7 a 15 dias úteis",
+  "resumo": "Anel Anzol, da Coleção CinétiKa: o aro pontilhado e o anzol que prende uma esfera de ônix, livre para balançar a cada gesto. Irmão do Brinco Anzol, com o mesmo convite: puxe, atraia para você. Prata 925 e ônix.",
+  "fotoNova": true,
+  "imagens": [
+   "/prototipo/anel-anzol-img-3822.jpg"
+  ],
+  "clipes": []
  }
 ]
