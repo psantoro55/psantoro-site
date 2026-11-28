@@ -15,6 +15,7 @@ export type Peca = {
   resumo: string;
   fotoNova: boolean;
   imagens: string[];
+  clipes: { arquivo: string; posicao: number }[]; // vídeos da pasta da peça, já leves e sem som
 };
 
 export type Colecao = {
@@ -83,6 +84,18 @@ export function capaDaColecao(slugColecao: string, nome: string): Peca | undefin
   const escolhida = CAPA_COLECAO[slugColecao];
   return (escolhida && pecaPorSlug(escolhida)) || pecasDaColecao(nome)[0];
 }
+
+/** Imagem de abertura da coleção. Astorya: Conjunto Via Láctea (peça pronta, ainda fora da loja). */
+export function imagemDaColecao(c: Colecao): string | undefined {
+  if (c.slug === "astorya") {
+    const via = PECAS_PRONTAS_ASTORYA.find((p) => p.slug === "conjunto-via-lactea");
+    if (via) return via.imagens[0];
+  }
+  return capaDaColecao(c.slug, c.nome)?.imagens[0];
+}
+
+/** Endereço da coleção. A que está para chegar vai para EmBreve…, a página completa dela. */
+export const hrefColecao = (c: Colecao) => (c.emBreve ? "/em-breve" : `/colecoes/${c.slug}`);
 
 export function colecaoPorSlug(slug: string) {
   return colecoes.find((c) => c.slug === slug);

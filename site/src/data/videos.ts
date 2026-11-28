@@ -41,14 +41,16 @@ export const videos: Video[] = [
   // Página Joias (entre os filtros e as fotos)
   { id: "0lLXvXvxbkA", titulo: "Joias PSantoro e Arte", vertical: true, joias: true },
   // Coleções
-  { arquivo: "/prototipo/trelica-2.mp4", titulo: "Anel Treliça em ouro 18k", peca: "anel-trelica-ouro18kt", colecao: "cinetika" },
+  // Na página da peça, os clipes da Treliça vêm da pasta de fotos dela (com a ordem do Paulo)
+  { arquivo: "/prototipo/trelica-2.mp4", titulo: "Anel Treliça em ouro 18k", colecao: "cinetika" },
   { id: "OCDOz_tDuL8", titulo: "Coleção CinétiKa: concepção e conceito", colecao: "cinetika" },
   { id: "GAwMDH0cpUM", titulo: "Coleção SOLAR", colecao: "solar" },
   { id: "_KCeZqx8f6E", titulo: "Coleção SOLAR: novas peças", colecao: "solar" },
   { id: "P9OVSJKAINI", titulo: "Anéis Zodí-Aros: nova coleção de joias PSantoro", vertical: true, colecao: "astorya" },
   // Peças
   { id: "MSbIGrdVnGg", titulo: "Anel Saturno: do desenho à peça", peca: "anel-saturno" },
-  { id: "6-yJGF34W5c", titulo: "Anel SOLAR", peca: "anel-solar" },
+  // Anel SOLAR: o vídeo certo é o clipe da pasta dele ("2 Anel SOLAR.mov"). O antigo do YouTube
+  // (6-yJGF34W5c), versão anterior, saiu do site.
   { id: "m7IxAFJ8WE0", titulo: "Anel Treliça em ouro 18k na OSESP", vertical: true, peca: "anel-trelica-ouro18kt" },
   { id: "xp7wv1SkZa4", titulo: "Anel Cidades", vertical: true, peca: "anel-cidades" },
 ];

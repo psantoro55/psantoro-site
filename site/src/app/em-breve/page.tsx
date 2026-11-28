@@ -9,6 +9,7 @@ import { Fragment } from "react";
 import { colecaoPorSlug, DESENHOS_ASTORYA, PECAS_PRONTAS_ASTORYA, pecasDaColecao } from "@/lib/catalogo";
 import { INSTAGRAM, linkWhatsApp } from "@/lib/contato";
 import { titulo } from "@/lib/menu";
+import { SeletorColecoes } from "@/components/SeletorColecoes";
 
 export const metadata = { title: titulo("Em breve: Astorya") };
 
@@ -24,6 +25,7 @@ export default function EmBreve() {
     <div className="tema-escuro flex min-h-full flex-1 flex-col bg-fundo text-texto">
       <AvisoPrototipo />
       <Cabecalho />
+      <SeletorColecoes atual="astorya" />
 
       {/* Abertura: o nome da coleção é o elemento principal da página */}
       <section className="relative overflow-hidden border-b border-linha">

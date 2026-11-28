@@ -9,7 +9,11 @@ const nextConfig: NextConfig = {
   partialPrefetching: true,
   // Endereços antigos que já circularam
   async redirects() {
-    return [{ source: "/nova-colecao", destination: "/em-breve", permanent: true }];
+    return [
+      { source: "/nova-colecao", destination: "/em-breve", permanent: true },
+      // A coleção que está para chegar tem uma página só: EmBreve…
+      { source: "/colecoes/astorya", destination: "/em-breve", permanent: false },
+    ];
   },
   images: {
     // Protótipo: fotos ainda servidas pelo site atual

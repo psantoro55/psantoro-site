@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Cabecalho } from "@/components/Cabecalho";
 import { AvisoPrototipo, FaixaConfianca, Rodape } from "@/components/Blocos";
-import { capaDaColecao, colecoes, pecasDaColecao } from "@/lib/catalogo";
+import { colecoes, hrefColecao, imagemDaColecao, pecasDaColecao } from "@/lib/catalogo";
 import { titulo } from "@/lib/menu";
 
 export const metadata = { title: titulo("Coleções Temáticas") };
@@ -22,15 +22,15 @@ export default function ColecoesTematicas() {
 
         <ul className="mt-14 grid grid-cols-2 gap-x-4 gap-y-12 sm:gap-x-8 lg:grid-cols-4 lg:gap-x-10">
           {colecoes.map((c) => {
-            const capa = capaDaColecao(c.slug, c.nome);
+            const capa = imagemDaColecao(c);
             const n = pecasDaColecao(c.nome).length;
             return (
               <li key={c.slug}>
-                <Link href={`/colecoes/${c.slug}`} className="group block">
+                <Link href={hrefColecao(c)} className="group block">
                   <div className="relative aspect-[4/5] overflow-hidden bg-superficie">
                     {capa && (
                       <Image
-                        src={capa.imagens[0]}
+                        src={capa}
                         alt={`Coleção ${c.nome}`}
                         fill
                         sizes="(min-width: 1024px) 25vw, 50vw"

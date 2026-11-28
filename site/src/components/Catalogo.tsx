@@ -31,7 +31,7 @@ function Opcao({ ativo, onClick, children }: { ativo: boolean; onClick: () => vo
       aria-pressed={ativo}
       onClick={onClick}
       className={`border px-4 py-2 text-sm font-light transition-colors focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-2 focus-visible:outline-destaque ${
-        ativo ? "border-destaque text-texto" : "border-linha text-suave hover:border-texto hover:text-texto"
+        ativo ? "border-destaque bg-destaque/10 text-texto" : "border-linha text-suave hover:border-destaque hover:text-texto"
       }`}
     >
       {children}

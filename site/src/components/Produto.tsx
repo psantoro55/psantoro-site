@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useState } from "react";
 import type { Video } from "@/data/videos";
 import { VideoLocal } from "./VideoLocal";
@@ -16,14 +17,30 @@ const capaDoVideo = (v: Video) => (v.id ? `https://i.ytimg.com/vi/${v.id}/hqdefa
 
 /** Galeria: imagem principal grande e miniaturas. Os vídeos da peça entram logo depois
  *  da primeira foto, com o símbolo de play na miniatura. */
-export function Galeria({ imagens, nome, videos = [] }: { imagens: string[]; nome: string; videos?: Video[] }) {
-  const fotos: Item[] = imagens.map((src) => ({ tipo: "foto", src }));
+export function Galeria({
+  imagens,
+  nome,
+  videos = [],
+  clipes = [],
+}: {
+  imagens: string[];
+  nome: string;
+  videos?: Video[];
+  clipes?: { arquivo: string; posicao: number }[];
+}) {
+  // Fotos e clipes da pasta da peça, na ordem dos números que o Paulo dá aos arquivos
+  const daPasta: Item[] = imagens.map((src) => ({ tipo: "foto", src }));
+  for (const c of [...clipes].sort((a, b) => a.posicao - b.posicao)) {
+    daPasta.splice(c.posicao, 0, { tipo: "video", video: { arquivo: c.arquivo, titulo: nome } });
+  }
+  // Vídeos do YouTube: logo depois do primeiro quadro ou, se a pasta tem clipes, depois do último
+  // deles. Assim os vídeos escolhidos pelo Paulo na pasta têm prioridade no limite de 2.
+  const ultimoClipe = daPasta.findLastIndex((it) => it.tipo === "video");
+  const corte = Math.max(1, ultimoClipe + 1);
+  const todos: Item[] = [...daPasta.slice(0, corte), ...videos.map((video): Item => ({ tipo: "video", video })), ...daPasta.slice(corte)];
   // Decisão do Paulo: no máximo 7 quadros, dos quais no máximo 2 vídeos. A ideia é vender, não distrair.
-  const itens: Item[] = [
-    ...fotos.slice(0, 1),
-    ...videos.slice(0, MAX_VIDEOS).map((video): Item => ({ tipo: "video", video })),
-    ...fotos.slice(1),
-  ].slice(0, MAX_QUADROS);
+  let nVideos = 0;
+  const itens = todos.filter((it) => it.tipo === "foto" || ++nVideos <= MAX_VIDEOS).slice(0, MAX_QUADROS);
   const [atual, setAtual] = useState(0);
   const item = itens[atual] ?? itens[0];
 
@@ -62,7 +79,9 @@ export function Galeria({ imagens, nome, videos = [] }: { imagens: string[]; nom
         ) : item.video.arquivo ? (
           <VideoLocal key={item.video.arquivo} arquivo={item.video.arquivo} titulo={item.video.titulo} quadro="aspect-[4/5]" />
         ) : (
-          <VideoYoutube key={item.video.id} id={item.video.id!} titulo={item.video.titulo} vertical={item.video.vertical} quadro="aspect-[4/5]" />
+          // Na galeria, todo vídeo do YouTube abre grande, por cima da página: num quadro menor o
+          // YouTube manda resolução baixa, que algumas placas de vídeo desenham com listras.
+          <VideoYoutube key={item.video.id} id={item.video.id!} titulo={item.video.titulo} vertical={item.video.vertical} quadro="aspect-[4/5]" janela />
         )}
       </div>
     </div>
@@ -85,7 +104,7 @@ export function Opcoes({ metal, outroMetal, anel }: { metal: string; outroMetal?
               type="button"
               onClick={() => setM(x)}
               aria-pressed={m === x}
-              className={`border px-4 py-3 text-sm font-light transition-colors ${m === x ? "border-texto" : "border-linha text-suave hover:border-texto"}`}
+              className={`border px-4 py-3 text-sm font-light transition-colors ${m === x ? "border-destaque bg-destaque/10" : "border-linha text-suave hover:border-destaque"}`}
             >
               {x === "Ouro" ? "Ouro 18k" : x === "Prata" ? "Prata 925" : x}
               {x === outroMetal && <span className="ml-2 text-xs text-suave">sob consulta</span>}
@@ -97,7 +116,7 @@ export function Opcoes({ metal, outroMetal, anel }: { metal: string; outroMetal?
         <fieldset>
           <div className="flex items-baseline justify-between">
             <legend className="rotulo text-suave">Tamanho</legend>
-            <span className="text-xs text-suave underline underline-offset-4">Guia de tamanhos</span>
+            <Link href="/guia-de-tamanhos" className="text-xs text-suave underline underline-offset-4 hover:text-texto">Guia de tamanhos</Link>
           </div>
           <div className="mt-3 flex flex-wrap gap-2">
             {["12", "14", "16", "18", "20", "22", "24"].map((x) => (
@@ -106,7 +125,7 @@ export function Opcoes({ metal, outroMetal, anel }: { metal: string; outroMetal?
                 type="button"
                 onClick={() => setT(x)}
                 aria-pressed={t === x}
-                className={`h-11 w-11 border text-sm font-light transition-colors ${t === x ? "border-texto" : "border-linha text-suave hover:border-texto"}`}
+                className={`h-11 w-11 border text-sm font-light transition-colors ${t === x ? "border-destaque bg-destaque/10" : "border-linha text-suave hover:border-destaque"}`}
               >
                 {x}
               </button>

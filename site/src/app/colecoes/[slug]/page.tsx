@@ -7,7 +7,7 @@ import { SecaoVideos } from "@/components/SecaoVideos";
 import { SeletorColecoes } from "@/components/SeletorColecoes";
 import { titulo } from "@/lib/menu";
 import { videosDaColecao } from "@/data/videos";
-import { colecaoPorSlug, colecoes, DESENHOS_ASTORYA, pecasDaColecao, type Peca } from "@/lib/catalogo";
+import { colecaoPorSlug, colecoes, DESENHOS_ASTORYA, hrefColecao, pecasDaColecao, type Peca } from "@/lib/catalogo";
 
 // Protótipo: ver comentário em joias/[slug]/page.tsx
 export const instant = false;
@@ -130,7 +130,7 @@ export default async function PaginaColecao({ params }: { params: Promise<{ slug
           {colecoes
             .filter((c) => c.slug !== colecao.slug)
             .map((c) => (
-              <Link key={c.slug} href={`/colecoes/${c.slug}`} className="group py-6 md:pr-8">
+              <Link key={c.slug} href={hrefColecao(c)} className="group py-6 md:pr-8">
                 <p className="rotulo text-destaque">{c.numero}</p>
                 <p className="mt-2 text-2xl font-light transition-opacity group-hover:opacity-70">{c.nome}</p>
                 <p className="mt-1 text-sm font-light text-suave">{c.chamada}</p>

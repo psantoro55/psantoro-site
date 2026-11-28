@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { colecoes } from "@/lib/catalogo";
+import { colecoes, hrefColecao } from "@/lib/catalogo";
 
 /** Faixa no topo de cada coleção: pula para as outras sem precisar rolar até o fim. */
 export function SeletorColecoes({ atual }: { atual: string }) {
@@ -19,7 +19,7 @@ export function SeletorColecoes({ atual }: { atual: string }) {
                 {c.nome}
               </span>
             ) : (
-              <Link href={`/colecoes/${c.slug}`} className="text-sm font-light opacity-80 transition-opacity hover:opacity-100">
+              <Link href={hrefColecao(c)} className="text-sm font-light opacity-80 transition-opacity hover:opacity-100">
                 <span className="mr-2 text-xs text-suave">{c.numero}</span>
                 {c.nome}
               </Link>

@@ -18,6 +18,7 @@ export function VideoYoutube({
   legenda,
   className = "",
   quadro,
+  janela = false,
 }: {
   id: string;
   titulo: string;
@@ -25,7 +26,9 @@ export function VideoYoutube({
   legenda?: string;
   className?: string;
   quadro?: string; // proporção do quadro da capa; padrão: 9:16 (Shorts) ou 16:9
+  janela?: boolean; // abre grande, por cima da página, mesmo sendo horizontal
 }) {
+  const grande = vertical || janela;
   const [tocando, setTocando] = useState(false);
   const player = useRef<HTMLIFrameElement>(null);
 
@@ -42,7 +45,7 @@ export function VideoYoutube({
 
   // Janela dos Shorts: fecha com Esc e trava a rolagem da página enquanto aberta.
   useEffect(() => {
-    if (!tocando || !vertical) return;
+    if (!tocando || !grande) return;
     const fechar = (e: KeyboardEvent) => e.key === "Escape" && setTocando(false);
     const antes = document.body.style.overflow;
     document.body.style.overflow = "hidden";
@@ -51,7 +54,7 @@ export function VideoYoutube({
       document.body.style.overflow = antes;
       window.removeEventListener("keydown", fechar);
     };
-  }, [tocando, vertical]);
+  }, [tocando, grande]);
 
   const proporcao = quadro ?? (vertical ? "aspect-[9/16]" : "aspect-video");
   const capa = (
@@ -80,7 +83,7 @@ export function VideoYoutube({
   return (
     <figure className={className}>
       <div className={`relative ${proporcao} w-full overflow-hidden bg-superficie`}>
-        {tocando && !vertical ? (
+        {tocando && !grande ? (
           <iframe
             ref={player}
             className="absolute inset-0 h-full w-full"
@@ -96,7 +99,7 @@ export function VideoYoutube({
       {legenda && <figcaption className="mt-3 text-sm font-light text-suave">{legenda}</figcaption>}
 
       {tocando &&
-        vertical &&
+        grande &&
         createPortal(
           <div
             role="dialog"
@@ -105,7 +108,14 @@ export function VideoYoutube({
             className="fixed inset-0 z-[60] flex items-center justify-center bg-black/90 p-4"
             onClick={() => setTocando(false)}
           >
-            <div className="relative aspect-[9/16] h-[min(90svh,calc((100vw-2rem)*16/9))]" onClick={(e) => e.stopPropagation()}>
+            <div
+              className={
+                vertical
+                  ? "relative aspect-[9/16] h-[min(90svh,calc((100vw-2rem)*16/9))]"
+                  : "relative aspect-video w-[min(calc(100vw-2rem),calc(90svh*16/9))]"
+              }
+              onClick={(e) => e.stopPropagation()}
+            >
               <iframe
                 ref={player}
                 className="absolute inset-0 h-full w-full"

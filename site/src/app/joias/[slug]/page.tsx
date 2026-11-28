@@ -34,7 +34,7 @@ export default async function PaginaProduto({ params }: { params: Promise<{ slug
       <Cabecalho />
 
       <main className="mx-auto grid w-full max-w-[1440px] grid-cols-[minmax(0,1fr)] gap-10 px-4 py-10 sm:px-8 lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)] lg:gap-20 lg:px-12 lg:py-16">
-        <Galeria imagens={peca.imagens} nome={peca.nome} videos={videosDaPeca(peca.slug)} />
+        <Galeria imagens={peca.imagens} nome={peca.nome} videos={videosDaPeca(peca.slug)} clipes={peca.clipes} />
 
         <div className="lg:sticky lg:top-8 lg:self-start">
           <nav className="rotulo text-suave" aria-label="Você está em">

@@ -8,6 +8,8 @@ Uso:  python ferramentas/exportar_prototipo.py
 """
 import json
 import re
+import shutil
+import subprocess
 import unicodedata
 from pathlib import Path
 
@@ -28,6 +30,8 @@ TITULOS = {"Anel (nome...)": "Anel, nome a definir", "Anel Zodi-Aros": "Anel Zod
 # Arquivos em public/prototipo que não vêm das pastas de fotos e nunca devem ser apagados
 PRESERVAR: set[str] = set()
 EXT_FOTO = {".jpg", ".jpeg", ".png", ".webp"}
+EXT_VIDEO = {".mp4", ".mov", ".m4v"}
+CLIPE_MAX_SEG = 30  # clipes da galeria: sem som, em repetição; mais que isso cansa
 
 
 def slug(texto):
@@ -63,6 +67,36 @@ def preparar_foto(origem, destino_sem_ext):
     return destino
 
 
+def achar_ffmpeg():
+    exe = shutil.which("ffmpeg")
+    if exe:
+        return exe
+    base = Path.home() / "AppData" / "Local" / "Microsoft" / "WinGet" / "Packages"
+    achados = sorted(base.glob("Gyan.FFmpeg*/*/bin/ffmpeg.exe")) if base.exists() else []
+    return str(achados[-1]) if achados else None
+
+
+FFMPEG = achar_ffmpeg()
+
+
+def preparar_clipe(origem, destino_sem_ext):
+    """Clipe leve para a galeria: sem som, até 720 px de largura, no máximo CLIPE_MAX_SEG
+    segundos, e um quadro .jpg ao lado (capa da miniatura). O original não é tocado."""
+    destino = destino_sem_ext.with_suffix(".mp4")
+    capa = destino.with_suffix(".jpg")
+    if destino.exists() and capa.exists() and destino.stat().st_mtime >= origem.stat().st_mtime:
+        return destino
+    if not FFMPEG:
+        print(f"  (sem ffmpeg: vídeo ignorado) {origem.name}")
+        return None
+    subprocess.run([FFMPEG, "-v", "error", "-y", "-i", str(origem), "-t", str(CLIPE_MAX_SEG), "-an",
+                    "-vf", "scale='min(720,iw)':-2", "-c:v", "libx264", "-preset", "slow", "-crf", "28",
+                    "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(destino)], check=True)
+    subprocess.run([FFMPEG, "-v", "error", "-y", "-ss", "1", "-i", str(destino), "-frames:v", "1",
+                    "-q:v", "4", str(capa)], check=True)
+    return destino
+
+
 COLECOES = {"CinétiKa", "SOLAR", "Línea_Leve", "Astorya"}
 
 
@@ -85,7 +119,7 @@ def fotos_locais():
     if not FOTOS.exists():
         return mapa
     for arq in FOTOS.rglob("*"):
-        if arq.suffix.lower() in EXT_FOTO and not arq.parent.name.startswith("_"):
+        if arq.suffix.lower() in EXT_FOTO | EXT_VIDEO and not arq.parent.name.startswith("_"):
             mapa.setdefault(arq.parent.name, []).append(arq)
     return mapa
 
@@ -123,6 +157,7 @@ def main():
         usadas.add(renomear(pasta))
         # A pasta pode ter o nome da planilha ou o nome novo (ex.: "Anel Black Hole")
         novas = []
+        clipes = []
         bases = set()
         for arq in sorted({a for nome in (pasta, renomear(pasta)) for a in locais.get(nome, [])}):
             # "Foto.jpg" e "Foto.jpeg" na mesma pasta: a segunda ganha "-2"
@@ -131,6 +166,12 @@ def main():
             while base in bases:
                 base, n = f"{s}-{slug(arq.stem)}-{n}", n + 1
             bases.add(base)
+            if arq.suffix.lower() in EXT_VIDEO:
+                # Vídeo na pasta da peça: vira clipe da galeria, na posição do seu número
+                destino = preparar_clipe(arq, PUBLICO / base)
+                if destino:
+                    clipes.append({"arquivo": f"/prototipo/{destino.name}", "posicao": len(novas) + len(clipes)})
+                continue
             destino = preparar_foto(arq, PUBLICO / base)
             novas.append(f"/prototipo/{destino.name}")
         desc = (p.get("Descrição") or "").replace("\xa0", " ")
@@ -148,6 +189,8 @@ def main():
             "resumo": renomear(resumo(desc, p["Nome"])),
             "fotoNova": bool(novas),
             "imagens": novas + imagens,
+            # posicao: lugar do clipe na galeria, contando fotos e clipes da pasta na ordem dos nomes
+            "clipes": clipes,
         })
 
     SAIDA.parent.mkdir(parents=True, exist_ok=True)
@@ -196,10 +239,14 @@ def limpar_sobras(saida, astorya):
     em_uso = {i.rsplit("/", 1)[-1] for p in saida for i in p["imagens"] if i.startswith("/prototipo/")}
     em_uso |= {d["arquivo"].rsplit("/", 1)[-1] for d in astorya["desenhos"]}
     em_uso |= {i.rsplit("/", 1)[-1] for p in astorya["pecas"] for i in p["imagens"]}
+    for p in saida:  # clipe e a capa .jpg gravada ao lado
+        for c in p["clipes"]:
+            nome = c["arquivo"].rsplit("/", 1)[-1]
+            em_uso |= {nome, nome.rsplit(".", 1)[0] + ".jpg"}
     prefixos = tuple(f"{p['slug']}-" for p in saida) + ("astorya-",)
     apagadas = 0
     for arq in PUBLICO.iterdir():
-        if (arq.is_file() and arq.suffix.lower() in EXT_FOTO and arq.name.startswith(prefixos)
+        if (arq.is_file() and arq.suffix.lower() in EXT_FOTO | {".mp4"} and arq.name.startswith(prefixos)
                 and arq.name not in em_uso and arq.name not in PRESERVAR):
             arq.unlink()
             apagadas += 1

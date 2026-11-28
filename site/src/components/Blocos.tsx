@@ -75,6 +75,7 @@ export function FaixaConfianca({ pagamento = false }: { pagamento?: boolean }) {
 const LINKS_RODAPE: Record<string, string> = {
   ...Object.fromEntries([...MENU, SUA_CONTA, SUA_SACOLA].map((m) => [m.rotulo, m.href])),
   Instagram: "https://www.instagram.com/psantorojoias",
+  "Guia de tamanhos": "/guia-de-tamanhos",
 };
 
 export function Rodape() {
@@ -91,7 +92,7 @@ export function Rodape() {
         {[
           ["Loja", ["VitrineVirtual", "ColeçõesTemáticas", "EmBreve…", "SobEncomenda", "SuaConta", "SuaSacola"]],
           ["A marca", ["NossaProposta", "Instagram"]],
-          ["Ajuda", ["Como comprar", "Pagamento", "Frete e prazos", "Trocas e devoluções", "Privacidade"]],
+          ["Ajuda", ["Guia de tamanhos", "Como comprar", "Pagamento", "Frete e prazos", "Trocas e devoluções", "Privacidade"]],
         ].map(([titulo, links]) => (
           <div key={titulo as string}>
             <p className="rotulo">{titulo}</p>
