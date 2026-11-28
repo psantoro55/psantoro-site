@@ -674,7 +674,7 @@
   "resumo": "Simples, expressivo, o desenho atraente do Brinco Egípcio remete ao imaginário de épocas milenares, clássicas e elegantes…",
   "fotoNova": true,
   "imagens": [
-   "/prototipo/brinco-egipcio-brinco-egipcio-m1.jpg",
+   "/prototipo/brinco-egipcio-1-brinco-egipcio-m1.jpg",
    "/prototipo/brinco-egipcio-egipcio-2.jpg",
    "/prototipo/brinco-egipcio-egipcio.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/10/84-brinco-egipcio-1665093016.jpg",
@@ -1604,12 +1604,12 @@
   "fotoNova": true,
   "imagens": [
    "/prototipo/anel-saturno-1-saturno-dark.jpg",
-   "/prototipo/anel-saturno-2-anel-saturno-m1.jpg",
-   "/prototipo/anel-saturno-3-anel-saturno.jpg",
-   "/prototipo/anel-saturno-4-anel-saturno-m5.jpg",
-   "/prototipo/anel-saturno-5-saturno-pqno.jpg",
-   "/prototipo/anel-saturno-6-anel-saturno-m3.jpg",
-   "/prototipo/anel-saturno-7-saturno.jpg",
+   "/prototipo/anel-saturno-3-anel-saturno-m1.jpg",
+   "/prototipo/anel-saturno-4-anel-saturno.jpg",
+   "/prototipo/anel-saturno-5-anel-saturno.jpg",
+   "/prototipo/anel-saturno-6-saturno-pqno.jpg",
+   "/prototipo/anel-saturno-7-anel-saturno-m3.jpg",
+   "/prototipo/anel-saturno-8-saturno.jpg",
    "/prototipo/anel-saturno-anel-saturno-m2.jpg",
    "/prototipo/anel-saturno-anel-saturno-m4.jpg",
    "/prototipo/anel-saturno-anel-saturno-m6.jpg",
@@ -1622,7 +1622,12 @@
    "https://www.psantorojoias.com.br/uploads/images/2023/11/43-1-1698930051mty5odkzmda1mq.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/10/43-1664817902.jpg"
   ],
-  "clipes": []
+  "clipes": [
+   {
+    "arquivo": "/prototipo/anel-saturno-2-saturno-15s.mp4",
+    "posicao": 1
+   }
+  ]
  },
  {
   "id": "42",
@@ -1699,13 +1704,13 @@
   "resumo": "Anel Lascivo, unindo seu design esguio e sinuoso à beleza da pedra azul encantadora…",
   "fotoNova": true,
   "imagens": [
-   "/prototipo/anel-lascivo-img-2964.jpg",
+   "/prototipo/anel-lascivo-1-lascivo.jpg",
+   "/prototipo/anel-lascivo-3-lascivo.jpg",
+   "/prototipo/anel-lascivo-4-lascivo.jpg",
+   "/prototipo/anel-lascivo-5-lascivo.jpg",
+   "/prototipo/anel-lascivo-6-lascivo.png",
+   "/prototipo/anel-lascivo-7lascivo-detalhe.jpg",
    "/prototipo/anel-lascivo-img-2965.jpg",
-   "/prototipo/anel-lascivo-lascivo-detalhe.jpg",
-   "/prototipo/anel-lascivo-lascivo-dark.jpg",
-   "/prototipo/anel-lascivo-lascivo-orbitas-clean-first-frame.png",
-   "/prototipo/anel-lascivo-whatsapp-image-2022-05-05-at-13-22-54-1.jpg",
-   "/prototipo/anel-lascivo-whatsapp-image-2022-05-05-at-13-22-55-1.jpg",
    "/prototipo/anel-lascivo-whatsapp-image-2024-08-29-at-10-14-03.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2023/09/40-anel-lascivo-1695061622.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2023/09/40-1-1695061647mty5nta2mty0nw.jpg",
@@ -1716,7 +1721,7 @@
   "clipes": [
    {
     "arquivo": "/prototipo/anel-lascivo-img-3484.mp4",
-    "posicao": 2
+    "posicao": 7
    }
   ]
  },
@@ -1789,14 +1794,14 @@
   "resumo": "Eleve-se. Suas ideias, suas crenças. Coloque-as faiscando, iluminando seu caminho para o alto, como a pedra faiscante no Anel Tocha. Coleção Cinétika de Paulo Santoro.",
   "fotoNova": true,
   "imagens": [
-   "/prototipo/anel-tocha-anel-tocha-au-gde.jpg",
+   "/prototipo/anel-tocha-1-tocha-2.jpg",
+   "/prototipo/anel-tocha-3-anel-tocha-m4.jpg",
+   "/prototipo/anel-tocha-4-tocha-1.jpg",
+   "/prototipo/anel-tocha-5-anel-tocha-m2.jpg",
+   "/prototipo/anel-tocha-6-anel-tocha-m1.jpg",
+   "/prototipo/anel-tocha-7-anel-tocha-au-gde.jpg",
    "/prototipo/anel-tocha-anel-tocha-au.jpg",
-   "/prototipo/anel-tocha-anel-tocha-m1.jpg",
-   "/prototipo/anel-tocha-anel-tocha-m2.jpg",
    "/prototipo/anel-tocha-anel-tocha-m3.jpg",
-   "/prototipo/anel-tocha-anel-tocha-m4.jpg",
-   "/prototipo/anel-tocha-tocha-1.jpg",
-   "/prototipo/anel-tocha-tocha-2.jpg",
    "/prototipo/anel-tocha-tocha-3.jpg",
    "/prototipo/anel-tocha-tocha-4.jpg",
    "/prototipo/anel-tocha-tocha-5.jpg",
@@ -1808,7 +1813,12 @@
    "https://www.psantorojoias.com.br/uploads/images/2022/09/38-1-1663189761mty2mze4otc2mq.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/09/38-1663189291.jpg"
   ],
-  "clipes": []
+  "clipes": [
+   {
+    "arquivo": "/prototipo/anel-tocha-2-tocha-16s.mp4",
+    "posicao": 1
+   }
+  ]
  },
  {
   "id": "36",
@@ -1908,27 +1918,27 @@
   "resumo": "O prazer da liberdade está por trás do que inspira a criação dessa peça. Sentir-se livre combina com você? Coleção CinétiKa de Paulo Santoro.",
   "fotoNova": true,
   "imagens": [
+   "/prototipo/anel-perola-movel-1-anel-perola-movel-lista.jpg",
+   "/prototipo/anel-perola-movel-3-perola-mvl-1.jpg",
+   "/prototipo/anel-perola-movel-4-anel-perola-movel-m2.jpg",
+   "/prototipo/anel-perola-movel-5-img-6238.jpg",
+   "/prototipo/anel-perola-movel-6-anel-perola-movel-m4.jpg",
+   "/prototipo/anel-perola-movel-7-perola-movel-au.jpg",
    "/prototipo/anel-perola-movel-anel-perola-movel-gde.jpg",
-   "/prototipo/anel-perola-movel-anel-perola-movel-lista.jpg",
    "/prototipo/anel-perola-movel-anel-perola-movel-m1.jpg",
-   "/prototipo/anel-perola-movel-anel-perola-movel-m2.jpg",
    "/prototipo/anel-perola-movel-anel-perola-movel-m3.jpg",
-   "/prototipo/anel-perola-movel-anel-perola-movel-m4.jpg",
    "/prototipo/anel-perola-movel-anel-perola-movel-mix.jpg",
    "/prototipo/anel-perola-movel-anel-perola-movel-qdrado.jpg",
    "/prototipo/anel-perola-movel-anel-perola-movel-slim.jpg",
    "/prototipo/anel-perola-movel-anel-perola-movel.jpg",
-   "/prototipo/anel-perola-movel-img-6238.jpg",
    "/prototipo/anel-perola-movel-img-6240.jpg",
    "/prototipo/anel-perola-movel-img-6242.jpg",
-   "/prototipo/anel-perola-movel-perola-mvl-1.jpg",
    "/prototipo/anel-perola-movel-perola-mvl-2.jpg",
    "/prototipo/anel-perola-movel-perola-movel-0.jpg",
    "/prototipo/anel-perola-movel-perola-movel-1.jpg",
    "/prototipo/anel-perola-movel-perola-movel-2.jpg",
    "/prototipo/anel-perola-movel-perola-movel-4.jpg",
    "/prototipo/anel-perola-movel-perola-movel-5.jpg",
-   "/prototipo/anel-perola-movel-perola-movel-au.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/09/28-anel-perola-movel-28-1663005692.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/09/28-2-1663027056mty2mzaynza1ng.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/09/28-3-1663027056mty2mzaynza1ng.jpg",
@@ -1936,7 +1946,12 @@
    "https://www.psantorojoias.com.br/uploads/images/2023/10/28-1-1698174670mty5ode3ndy3ma.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2023/10/28-2-1698174670mty5ode3ndy3ma.jpg"
   ],
-  "clipes": []
+  "clipes": [
+   {
+    "arquivo": "/prototipo/anel-perola-movel-2-perola-movel-18s.mp4",
+    "posicao": 1
+   }
+  ]
  },
  {
   "id": "24",
@@ -2062,7 +2077,7 @@
   "resumo": "Anel Treliça, de elegante e impressiva estrutura, em versão ouro 18k tem a face fosca e as laterais polidas. Impossível passar desapercebido… Coleção CinétiKa de Paulo Santoro.",
   "fotoNova": true,
   "imagens": [
-   "/prototipo/anel-trelica-ouro18kt-1-img-1586.jpg",
+   "/prototipo/anel-trelica-ouro18kt-1-trelica.jpg",
    "/prototipo/anel-trelica-ouro18kt-3-img-e1642.jpg",
    "/prototipo/anel-trelica-ouro18kt-4-img-1649.png",
    "/prototipo/anel-trelica-ouro18kt-6-trelica-ouro.jpg",

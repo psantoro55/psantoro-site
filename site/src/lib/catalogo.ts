@@ -85,11 +85,22 @@ export function capaDaColecao(slugColecao: string, nome: string): Peca | undefin
   return (escolhida && pecaPorSlug(escolhida)) || pecasDaColecao(nome)[0];
 }
 
-/** Imagem de abertura da coleção. Astorya: Conjunto Via Láctea (peça pronta, ainda fora da loja). */
+// Capas da página ColeçõesTemáticas, escolhidas pelo Paulo (28/11/2026) para não repetir a Home.
+// `foto`: trecho do nome do arquivo na pasta da peça (ex.: "1 Treliça.JPG" vira "1-trelica").
+const CAPA_PAGINA_COLECOES: Record<string, { peca: string; foto: string }> = {
+  cinetika: { peca: "anel-trelica-ouro18kt", foto: "1-trelica" },
+  solar: { peca: "anel-lascivo", foto: "1-lascivo" },
+  "linea-leve": { peca: "brinco-egipcio", foto: "1-brinco-egipcio-m1" },
+  astorya: { peca: "anel-via-lactea", foto: "4-anel-via-lactea-4" },
+};
+
+/** Imagem da coleção na página ColeçõesTemáticas. Se a foto escolhida sumir, usa a capa da Home. */
 export function imagemDaColecao(c: Colecao): string | undefined {
-  if (c.slug === "astorya") {
-    const via = PECAS_PRONTAS_ASTORYA.find((p) => p.slug === "conjunto-via-lactea");
-    if (via) return via.imagens[0];
+  const escolha = CAPA_PAGINA_COLECOES[c.slug];
+  if (escolha) {
+    const imagens = pecaPorSlug(escolha.peca)?.imagens ?? PECAS_PRONTAS_ASTORYA.find((p) => p.slug === escolha.peca)?.imagens ?? [];
+    const achada = imagens.find((i) => i.includes(`-${escolha.foto}.`));
+    if (achada) return achada;
   }
   return capaDaColecao(c.slug, c.nome)?.imagens[0];
 }
