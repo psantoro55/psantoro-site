@@ -20,6 +20,7 @@ from PIL import Image, ImageOps
 RAIZ = Path(__file__).resolve().parent.parent
 PLANILHA = RAIZ / "levantamento" / "levantamento_site_atual.xlsx"
 PLANILHA_NOVAS = RAIZ / "levantamento" / "Peças novas.xlsx"  # peças que não existiam no site antigo
+PLANILHA_PEDRAS = RAIZ / "levantamento" / "Pedras.xlsx"  # opções de pedra de cada peça
 FOTOS = RAIZ / "Fotos para o site"
 PUBLICO = RAIZ / "site" / "public" / "prototipo"
 SAIDA = RAIZ / "site" / "src" / "data" / "produtos.json"
@@ -212,6 +213,28 @@ def pecas_novas(locais, colecoes, usadas, slugs_existentes):
     return saida
 
 
+def aplicar_pedras(saida):
+    """Opções de pedra de cada peça, da planilha 'Pedras.xlsx' (o Paulo mantém).
+    Peça que não está na planilha fica com o texto do site antigo, sem opções para escolher."""
+    pedras = {}
+    if PLANILHA_PEDRAS.exists():
+        linhas = abrir_planilha(PLANILHA_PEDRAS)["Pedras"].iter_rows(values_only=True)
+        cab = next(linhas)
+        for l in linhas:
+            r = dict(zip(cab, l))
+            if r.get("Peça"):
+                opcoes = [o.strip() for o in str(r.get("Pedras (opções)") or "").split(";") if o.strip()]
+                pedras[str(r["Peça"]).strip()] = (opcoes, str(r.get("Detalhe") or "").strip())
+    for p in saida:
+        if p["nome"] in pedras:
+            opcoes, detalhe = pedras[p["nome"]]
+            p["pedras"] = opcoes
+            p["pedra"] = (" ou ".join(opcoes) + (f", {detalhe}" if detalhe and opcoes else "")) if opcoes else ""
+        else:
+            p["pedras"] = []
+    print(f"Pedras: {sum(1 for p in saida if len(p['pedras']) > 1)} peças com escolha de pedra")
+
+
 def main():
     ws = abrir_planilha(PLANILHA)["Produtos"]
     linhas = ws.iter_rows(values_only=True)
@@ -256,6 +279,7 @@ def main():
         })
 
     saida += pecas_novas(locais, colecoes, usadas, {p["slug"] for p in saida})
+    aplicar_pedras(saida)
 
     SAIDA.parent.mkdir(parents=True, exist_ok=True)
     SAIDA.write_text(json.dumps(saida, ensure_ascii=False, indent=1), encoding="utf-8")

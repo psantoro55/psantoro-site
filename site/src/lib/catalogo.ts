@@ -10,7 +10,8 @@ export type Peca = {
   metalTexto: string;
   tipo: string;
   colecao: string;
-  pedra: string;
+  pedra: string; // texto para os detalhes, ex.: "Ônix ou Lápis-lazúli"
+  pedras: string[]; // opções de pedra (planilha Pedras.xlsx); com duas ou mais, o cliente escolhe
   prazo: string;
   resumo: string;
   fotoNova: boolean;

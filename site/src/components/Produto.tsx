@@ -91,12 +91,41 @@ export function Galeria({
 }
 
 /** Escolha de metal e tamanho (visual; a compra será ligada à Nuvemshop na Fase 3). */
-export function Opcoes({ metal, outroMetal, anel }: { metal: string; outroMetal?: string; anel: boolean }) {
+export function Opcoes({
+  metal,
+  outroMetal,
+  anel,
+  pedras = [],
+}: {
+  metal: string;
+  outroMetal?: string;
+  anel: boolean;
+  pedras?: string[];
+}) {
   const metais = [metal, outroMetal].filter(Boolean) as string[];
   const [m, setM] = useState(metais[0]);
   const [t, setT] = useState<string | null>(null);
+  const [pd, setPd] = useState<string | null>(null);
   return (
     <div className="space-y-8">
+      {pedras.length > 1 && (
+        <fieldset>
+          <legend className="rotulo text-suave">Pedra</legend>
+          <div className="mt-3 flex flex-wrap gap-2">
+            {pedras.map((x) => (
+              <button
+                key={x}
+                type="button"
+                onClick={() => setPd(x)}
+                aria-pressed={pd === x}
+                className={`border px-4 py-3 text-sm font-light transition-colors ${pd === x ? "border-destaque bg-destaque/10" : "border-linha text-suave hover:border-destaque"}`}
+              >
+                {x}
+              </button>
+            ))}
+          </div>
+        </fieldset>
+      )}
       <fieldset>
         <legend className="rotulo text-suave">Metal</legend>
         <div className="mt-3 flex flex-wrap gap-2">
