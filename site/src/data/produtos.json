@@ -433,6 +433,7 @@
   "resumo": "Laborioso, operativo, a sugestão do traçado do Pingente Mecânico traz força e presença ao seu estilo. Exponha-o! Coleção CinétiKa, de Paulo Santoro.",
   "fotoNova": true,
   "imagens": [
+   "/prototipo/pingente-mecanico-1-pingente-mecanico.jpg",
    "/prototipo/pingente-mecanico-ping-mecanico-e-escorrer.jpg",
    "/prototipo/pingente-mecanico-pingente-mecanico.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/10/97-pingente-mecanico-1665263827.jpg",
@@ -557,7 +558,12 @@
    "https://www.psantorojoias.com.br/uploads/images/2022/10/92-1-1665260123mty2nti2mdeymw.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/10/92-2-1665260123mty2nti2mdeymw.jpg"
   ],
-  "clipes": [],
+  "clipes": [
+   {
+    "arquivo": "/prototipo/brinco-pendulo-2-brinco-pendulo.mp4",
+    "posicao": 0
+   }
+  ],
   "pedras": [
    "Ônix"
   ]
@@ -618,7 +624,7 @@
   "resumo": "Puxe, atraia para você, classe e elegância, com esse design raro e diferenciado. Coleção CinétiKa de Paulo Santoro.",
   "fotoNova": true,
   "imagens": [
-   "/prototipo/brinco-anzol-brinco-anzol.jpg",
+   "/prototipo/brinco-anzol-img-1823.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/10/89-brinco-anzol-1665259368.jpeg",
    "https://www.psantorojoias.com.br/uploads/images/2022/10/89-1-1665259371mty2nti1otm3mq.jpeg"
   ],
@@ -684,8 +690,12 @@
   "pedra": "",
   "prazo": "7 a 15 dias úteis",
   "resumo": "O par ideal para completar a elegância do Anel Cardeal. O design das peças foi inspirado no desenho e arquitetura da aquarela de PSantoro, que materializa o sonho do personagem descrito em um de seus livros. Coleção CinétiKa de Paulo Santoro .",
-  "fotoNova": false,
+  "fotoNova": true,
   "imagens": [
+   "/prototipo/brinco-cardeal-0-brinco-cardeal.jpg",
+   "/prototipo/brinco-cardeal-1-cardeal.jpg",
+   "/prototipo/brinco-cardeal-3-cardeal.jpg",
+   "/prototipo/brinco-cardeal-3-cjto-cardeal.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/10/86-1665178668.jpeg",
    "https://www.psantorojoias.com.br/uploads/images/2022/10/86-1-1665178753mty2nte3odc1mw.jpeg",
    "https://www.psantorojoias.com.br/uploads/images/2022/10/86-2-1665178753mty2nte3odc1mw.jpeg",
@@ -864,8 +874,8 @@
   "imagens": [
    "/prototipo/anel-solar-1-anel-solar.jpg",
    "/prototipo/anel-solar-3-anel-solar.jpg",
-   "/prototipo/anel-solar-4-solar-qdo.jpg",
-   "/prototipo/anel-solar-5-anel-solar.jpg",
+   "/prototipo/anel-solar-5-solar-qdo.jpg",
+   "/prototipo/anel-solar-6-anel-solar.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/09/78-anel-solar-1664198430.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/09/78-2-1664198571mty2nde5odu3mq.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/09/78-3-1664198571mty2nde5odu3mq.jpg",
@@ -876,6 +886,10 @@
    {
     "arquivo": "/prototipo/anel-solar-2-anel-solar.mp4",
     "posicao": 1
+   },
+   {
+    "arquivo": "/prototipo/anel-solar-4-solar.mp4",
+    "posicao": 3
    }
   ],
   "pedras": []
@@ -1211,19 +1225,19 @@
   "resumo": "Anel Cidades: A potência e a beleza das grandes megalópoles, a silhueta exuberante e arrojada de seus arranha céus. A infinidade de possibilidades das grandes cidades inspirou o design único desta peça. Coleção CinétiKa de Paulo Santoro.",
   "fotoNova": true,
   "imagens": [
-   "/prototipo/anel-cidades-2baeeb62-2f74-4cb4-8e30-2435c9f3e765.jpg",
-   "/prototipo/anel-cidades-5b2b7353-db21-40ce-adf8-eff34c1d9bcc.jpg",
+   "/prototipo/anel-cidades-1-anel-cidades-1.jpg",
+   "/prototipo/anel-cidades-2-cidades.jpg",
+   "/prototipo/anel-cidades-3-cidades-4.jpg",
+   "/prototipo/anel-cidades-5-cidades.jpg",
+   "/prototipo/anel-cidades-6-cidades.jpg",
    "/prototipo/anel-cidades-6c73bdad-6260-45f0-856e-958efd00ade1.jpg",
-   "/prototipo/anel-cidades-anel-cidades-1.jpg",
+   "/prototipo/anel-cidades-7-cidades-5.jpg",
    "/prototipo/anel-cidades-anel-cidades.jpg",
    "/prototipo/anel-cidades-cidades-1.jpg",
    "/prototipo/anel-cidades-cidades-2.jpg",
    "/prototipo/anel-cidades-cidades-3.jpg",
-   "/prototipo/anel-cidades-cidades-4.jpg",
-   "/prototipo/anel-cidades-cidades-5.jpg",
    "/prototipo/anel-cidades-cidades-6.jpg",
    "/prototipo/anel-cidades-cidades-au.jpg",
-   "/prototipo/anel-cidades-img-9874.jpg",
    "/prototipo/anel-cidades-whatsapp-image-2026-10-06-at-17-35-15-2.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/10/61-anel-cidades-1664653611.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/10/61-1-1664653764mty2ndy1mzc2na.jpg",
@@ -1273,18 +1287,19 @@
   "resumo": "O design das peças do Anel Cardeal, denso e criativo, foi inspirado no desenho e arquitetura da aquarela de PSantoro, que materializa o sonho do personagem descrito em um de seus livros. Coleção CinétiKa de Paulo Santoro.",
   "fotoNova": true,
   "imagens": [
-   "/prototipo/anel-cardeal-anel-cardeal-1.jpg",
-   "/prototipo/anel-cardeal-anel-cardeal-2.jpg",
-   "/prototipo/anel-cardeal-anel-cardeal.jpg",
+   "/prototipo/anel-cardeal-1-anel-cardeal.jpg",
+   "/prototipo/anel-cardeal-2-dsc00591.jpg",
+   "/prototipo/anel-cardeal-3-cardeal.jpg",
+   "/prototipo/anel-cardeal-4anel-cardeal-2.jpg",
+   "/prototipo/anel-cardeal-5-anel-cardeal-1.jpg",
+   "/prototipo/anel-cardeal-6-cardeal-2.jpg",
+   "/prototipo/anel-cardeal-7-cardeal-au.jpg",
    "/prototipo/anel-cardeal-cardeal-1.jpg",
-   "/prototipo/anel-cardeal-cardeal-2.jpg",
    "/prototipo/anel-cardeal-cardeal-3.jpg",
    "/prototipo/anel-cardeal-cardeal-4.jpg",
    "/prototipo/anel-cardeal-cardeal-5.jpg",
    "/prototipo/anel-cardeal-cardeal-6.jpg",
-   "/prototipo/anel-cardeal-cardeal-au.jpg",
    "/prototipo/anel-cardeal-cardeal.jpg",
-   "/prototipo/anel-cardeal-dsc00591.jpg",
    "/prototipo/anel-cardeal-dsc00593.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/10/59-anel-cardeal-1664825409.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/09/59-1-1664466322mty2ndq2njmymg.jpg",
@@ -1424,14 +1439,19 @@
   "resumo": "Presença forte. Muita personalidade. Mostre seu estilo com uma joia atraente, diferenciada , que chama a atenção: Anel Mecânico, da Coleção SOLAR.",
   "fotoNova": true,
   "imagens": [
-   "/prototipo/anel-mecanico-anel-mecanico.jpg",
+   "/prototipo/anel-mecanico-1-anel-mecanico.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/10/54-anel-mecanico-1665084539.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/10/54-1-1665084563mty2nta4ndu2mw.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/10/54-2-1665084563mty2nta4ndu2mw.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/10/54-3-1665084563mty2nta4ndu2mw.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/10/54-1665084468.jpg"
   ],
-  "clipes": [],
+  "clipes": [
+   {
+    "arquivo": "/prototipo/anel-mecanico-2-anel-mecanico.mp4",
+    "posicao": 1
+   }
+  ],
   "pedras": [
    "Ônix",
    "Hematita"
@@ -1452,14 +1472,19 @@
   "fotoNova": true,
   "imagens": [
    "/prototipo/anel-trespassagem-1-anel-trespassagem.jpg",
-   "/prototipo/anel-trespassagem-2-anel-trespassagem.jpg",
+   "/prototipo/anel-trespassagem-3-anel-trespassagem.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/10/53-anel-trespassagem-1664939787.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/10/53-1-1664939807mty2ndkzotgwnw.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/10/53-2-1664939807mty2ndkzotgwnw.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/10/53-3-1664939807mty2ndkzotgwnw.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/10/53-1664939712.jpg"
   ],
-  "clipes": [],
+  "clipes": [
+   {
+    "arquivo": "/prototipo/anel-trespassagem-2-trespassagem.mp4",
+    "posicao": 1
+   }
+  ],
   "pedras": []
  },
  {
@@ -1476,13 +1501,18 @@
   "resumo": "A leveza de seus traçados complementam a potência de seu significado – acredite! Coleção SOLAR de PSantoro, 2022.",
   "fotoNova": true,
   "imagens": [
-   "/prototipo/anel-fe-anel-fe.jpg",
+   "/prototipo/anel-fe-1-anel-fe.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/09/52-anel-fe-1664306014.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/09/52-1-1664306029mty2ndmwnjayoq.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/09/52-2-1664306029mty2ndmwnjayoq.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/09/52-1664305342.jpg"
   ],
-  "clipes": [],
+  "clipes": [
+   {
+    "arquivo": "/prototipo/anel-fe-2-fe.mp4",
+    "posicao": 1
+   }
+  ],
   "pedras": []
  },
  {
@@ -1573,7 +1603,9 @@
   "fotoNova": true,
   "imagens": [
    "/prototipo/anel-cordas-1-anel-cordas.jpg",
-   "/prototipo/anel-cordas-img-6227.jpg",
+   "/prototipo/anel-cordas-3-cordas.jpg",
+   "/prototipo/anel-cordas-4-cordas.jpg",
+   "/prototipo/anel-cordas-5-cordas.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/09/48-anel-cordas-1664482957.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/09/48-2-1664482972mty2ndq4mjk3mg.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/09/48-3-1664482972mty2ndq4mjk3mg.jpg",
@@ -1636,15 +1668,15 @@
   "resumo": "Formas lindas, geométricas, mas não duras. São curvas, remetendo às retas que as inspiraram. A delicadeza dos movimentos que inspirou cada detalhe dessa peça irá inspirar seus dias da mesma forma. Coleção CinétiKa de Paulo Santoro.",
   "fotoNova": true,
   "imagens": [
-   "/prototipo/anel-trelica-anel-trelica-1.jpg",
-   "/prototipo/anel-trelica-anel-trelica-m1.jpg",
-   "/prototipo/anel-trelica-anel-trelica-m2.jpg",
-   "/prototipo/anel-trelica-anel-trelica-m3.jpg",
-   "/prototipo/anel-trelica-anel-trelica-m4.jpg",
+   "/prototipo/anel-trelica-1-anel-trelica.jpg",
+   "/prototipo/anel-trelica-2-anel-trelica-m1.jpg",
+   "/prototipo/anel-trelica-3-trelica.jpg",
+   "/prototipo/anel-trelica-4-anel-trelica-m4.jpg",
+   "/prototipo/anel-trelica-5-anel-trelica-1.jpg",
+   "/prototipo/anel-trelica-6anel-trelica-m3.jpg",
+   "/prototipo/anel-trelica-7-anel-trelica-m2.jpg",
    "/prototipo/anel-trelica-anel-trelica-m5.jpg",
    "/prototipo/anel-trelica-anel-trelica-m6.jpg",
-   "/prototipo/anel-trelica-anel-trelica.jpg",
-   "/prototipo/anel-trelica-trelica.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/10/46-anel-trelica-1665006654.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/10/46-1-1665006682mty2ntawnjy4mg.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/10/46-2-1665006682mty2ntawnjy4mg.jpg",
@@ -1794,12 +1826,13 @@
   "resumo": "Luz e sombra, polido ou texturizado, brilhante ou fosco. A vida é feita de contrastes, assuma mais um, com opções de pedras variadas. Coleção CinétiKa de Paulo Santoro.",
   "fotoNova": true,
   "imagens": [
-   "/prototipo/anel-contraste-1-anel-contraste-m1.jpg",
-   "/prototipo/anel-contraste-2-contraste-8.jpg",
-   "/prototipo/anel-contraste-3-contraste-3.jpg",
+   "/prototipo/anel-contraste-0-anel-contraste.jpg",
+   "/prototipo/anel-contraste-1-anel-contraste-m2.jpg",
+   "/prototipo/anel-contraste-4-contraste-8.jpg",
    "/prototipo/anel-contraste-5-anel-contraste-par.jpg",
    "/prototipo/anel-contraste-6-anel-contraste.jpg",
-   "/prototipo/anel-contraste-7-anel-contraste-m2.jpg",
+   "/prototipo/anel-contraste-7-anel-contraste-m1.jpg",
+   "/prototipo/anel-contraste-8-contraste-3.jpg",
    "/prototipo/anel-contraste-contraste-1.jpg",
    "/prototipo/anel-contraste-contraste-2.jpg",
    "/prototipo/anel-contraste-contraste-6.jpg",
@@ -1811,7 +1844,12 @@
    "https://www.psantorojoias.com.br/uploads/images/2022/09/41-1-1664287442mty2ndi4nzq0mg.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/09/41-1664286859.jpg"
   ],
-  "clipes": [],
+  "clipes": [
+   {
+    "arquivo": "/prototipo/anel-contraste-2-contraste-bale.mp4",
+    "posicao": 2
+   }
+  ],
   "pedras": []
  },
  {
@@ -1969,7 +2007,12 @@
    "https://www.psantorojoias.com.br/uploads/images/2022/09/36-3-1663116343mty2mzexnjm0mw.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/09/36-1663115906.jpg"
   ],
-  "clipes": [],
+  "clipes": [
+   {
+    "arquivo": "/prototipo/anel-paralelo-2-paralelo.mp4",
+    "posicao": 0
+   }
+  ],
   "pedras": []
  },
  {
@@ -2011,21 +2054,21 @@
   "resumo": "Movimento, surpresa e elegância. As formas curvas, limpas e assimétricas levam ao resultado almejado, o de quebrar as proporções esperadas. A esta peça foi dado o nome de Anel Morphus. Coleção CinétiKa de Paulo Santoro.",
   "fotoNova": true,
   "imagens": [
-   "/prototipo/anel-morphus-anel-morphus-1.jpg",
+   "/prototipo/anel-morphus-1-morphus-3.jpg",
+   "/prototipo/anel-morphus-2-morphus-m1.jpg",
+   "/prototipo/anel-morphus-3-morphus.jpg",
+   "/prototipo/anel-morphus-4-morphus-m4.jpg",
+   "/prototipo/anel-morphus-5-morphus-1.jpg",
+   "/prototipo/anel-morphus-6-morphus.jpg",
+   "/prototipo/anel-morphus-7-morphus-m6.jpg",
    "/prototipo/anel-morphus-anel-morphus-2.jpg",
-   "/prototipo/anel-morphus-anel-morphus-3.jpg",
-   "/prototipo/anel-morphus-anel-morphus-m1.jpg",
    "/prototipo/anel-morphus-anel-morphus-m2.jpg",
    "/prototipo/anel-morphus-anel-morphus-m3.jpg",
-   "/prototipo/anel-morphus-anel-morphus.jpg",
-   "/prototipo/anel-morphus-img-6227.jpg",
    "/prototipo/anel-morphus-morphus-1.jpg",
    "/prototipo/anel-morphus-morphus-2.jpg",
    "/prototipo/anel-morphus-morphus-3.jpg",
    "/prototipo/anel-morphus-morphus-m3.jpg",
-   "/prototipo/anel-morphus-morphus-m4.jpg",
    "/prototipo/anel-morphus-morphus-m5.jpg",
-   "/prototipo/anel-morphus-morphus-m6.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/09/31-anel-morphus-1663007375.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2022/09/31-1-1663007501mty2mzawnzuwmq.jpeg",
    "https://www.psantorojoias.com.br/uploads/images/2022/09/31-2-1663007501mty2mzawnzuwmq.jpeg",
@@ -2182,12 +2225,12 @@
   "resumo": "Anel com personalidade, presença e elegância notáveis, numa forma muito impressiva, com detalhes em ouro na face superior. Design de Paulo Santoro, Coleção CinétiKa Anel Cruzado Metal: Prata 925 e detalhe em ouro 18k Disponível em pedras: turmalina, ônix, zircônia Prazo de Entrega: 7 a 15 dias úteis",
   "fotoNova": true,
   "imagens": [
-   "/prototipo/anel-cruzado-anel-cruzado.jpg",
-   "/prototipo/anel-cruzado-anel-cruzado-1.jpg",
-   "/prototipo/anel-cruzado-anel-cruzado-2.jpg",
-   "/prototipo/anel-cruzado-anel-cruzado-3.jpg",
-   "/prototipo/anel-cruzado-anel-cruzado-4.jpg",
-   "/prototipo/anel-cruzado-cruzado-1.jpg",
+   "/prototipo/anel-cruzado-3-anel-cruzado-3.jpg",
+   "/prototipo/anel-cruzado-4-anel-cruzado-4.jpg",
+   "/prototipo/anel-cruzado-5-anel-cruzado.jpg",
+   "/prototipo/anel-cruzado-7-anel-cruzado-1.jpg",
+   "/prototipo/anel-cruzado-7-cruzado-1.jpg",
+   "/prototipo/anel-cruzado-8-anel-cruzado-2.jpg",
    "/prototipo/anel-cruzado-cruzado-1a.jpg",
    "/prototipo/anel-cruzado-cruzado-2.jpg",
    "/prototipo/anel-cruzado-cruzado-2a.jpg",
@@ -2207,7 +2250,16 @@
    "https://www.psantorojoias.com.br/uploads/images/2023/10/21-3-1698174351mty5ode3ndm1mq.jpg",
    "https://www.psantorojoias.com.br/uploads/images/2023/10/21-4-1698174351mty5ode3ndm1mq.jpg"
   ],
-  "clipes": [],
+  "clipes": [
+   {
+    "arquivo": "/prototipo/anel-cruzado-1-cruzado.mp4",
+    "posicao": 0
+   },
+   {
+    "arquivo": "/prototipo/anel-cruzado-2-cruzado.mp4",
+    "posicao": 1
+   }
+  ],
   "pedras": []
  },
  {
@@ -2228,7 +2280,7 @@
    "/prototipo/anel-trelica-ouro18kt-3-img-e1642.jpg",
    "/prototipo/anel-trelica-ouro18kt-4-img-1649.png",
    "/prototipo/anel-trelica-ouro18kt-6-trelica-ouro.jpg",
-   "/prototipo/anel-trelica-ouro18kt-7-trelica-au.jpg",
+   "/prototipo/anel-trelica-ouro18kt-8-trelica-au.jpg",
    "/prototipo/anel-trelica-ouro18kt-8-whatsapp-image-2021-09-14-at-07-09-14-1.jpg",
    "/prototipo/anel-trelica-ouro18kt-9-whatsapp-image-2021-09-14-at-07-09-14.jpg",
    "/prototipo/anel-trelica-ouro18kt-img-1585.jpg",
@@ -2245,8 +2297,12 @@
     "posicao": 1
    },
    {
-    "arquivo": "/prototipo/anel-trelica-ouro18kt-5-trelica-au-i-2026.mp4",
+    "arquivo": "/prototipo/anel-trelica-ouro18kt-5-trelica.mp4",
     "posicao": 4
+   },
+   {
+    "arquivo": "/prototipo/anel-trelica-ouro18kt-7-trelica-au-i-2026.mp4",
+    "posicao": 6
    }
   ],
   "pedras": []
