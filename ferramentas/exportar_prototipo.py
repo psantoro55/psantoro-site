@@ -131,7 +131,10 @@ def fotos_locais():
     if not FOTOS.exists():
         return mapa
     for arq in FOTOS.rglob("*"):
-        if arq.suffix.lower() in EXT_FOTO | EXT_VIDEO and not arq.parent.name.startswith("_"):
+        # Fora do site: pastas com "_" na frente e a subpasta "Pequenas", onde o Paulo guarda as
+        # fotos pequenas/borradas para não perder a referência
+        guardada = arq.parent.name.startswith("_") or arq.parent.name.strip().lower() == "pequenas"
+        if arq.suffix.lower() in EXT_FOTO | EXT_VIDEO and not guardada:
             mapa.setdefault(arq.parent.name, []).append(arq)
     return mapa
 
