@@ -60,13 +60,7 @@
   "resumo": "Anel Sete Peças, beleza do metal com movimentos.",
   "fotoNova": true,
   "imagens": [
-   "/prototipo/anel-sete-pecas-anel-sete-pecas.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/07/115-anel-sete-pecas-1688568317.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/07/115-2-1688567613mty4odu2nzyxmw.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/07/115-3-1688567613mty4odu2nzyxmw.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/07/115-4-1688567613mty4odu2nzyxmw.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/07/115-1-1688568328mty4odu2odmyoa.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/07/115-1688567468.jpg"
+   "/prototipo/anel-sete-pecas-anel-sete-pecas.jpg"
   ],
   "clipes": [],
   "pedras": []
@@ -85,10 +79,7 @@
   "resumo": "Brinco Sete Peças, beleza do metal com movimentos.",
   "fotoNova": true,
   "imagens": [
-   "/prototipo/brinco-sete-pecas-brinco-sete-pecas.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/07/114-brinco-sete-pecas-1688566892.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/07/114-1-1688566906mty4odu2njkwng.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/07/114-2-1688566906mty4odu2njkwng.jpg"
+   "/prototipo/brinco-sete-pecas-brinco-sete-pecas.jpg"
   ],
   "clipes": [],
   "pedras": []
@@ -102,7 +93,7 @@
   "metalTexto": "Prata 925 polida",
   "tipo": "Conjunto",
   "colecao": "Línea_Leve",
-  "pedra": "Coral marinho ou Hematita",
+  "pedra": "Coral ou Hematita",
   "prazo": "7 a 15 dias úteis",
   "resumo": "Adquira juntos o Anel e Brinco Contido formando o par, e aproveite um desconto pela compra conjunta! Coleção Línea_Leve de Paulo Santoro.",
   "fotoNova": false,
@@ -114,7 +105,7 @@
   ],
   "clipes": [],
   "pedras": [
-   "Coral marinho",
+   "Coral",
    "Hematita"
   ]
  },
@@ -132,16 +123,10 @@
   "resumo": "Brinco Contido, beleza do metal combinado com corais dos mares.",
   "fotoNova": true,
   "imagens": [
-   "/prototipo/brinco-contido-metal-mais-corais-do-mar-anel-contido.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/07/112-brinco-contido-metal-mais-corais-do-mar-1688247531.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/07/112-1-1688247557mty4odi0nzu1nw.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/07/112-2-1688247557mty4odi0nzu1nw.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/07/112-3-1688247558mty4odi0nzu1oa.jpeg"
+   "/prototipo/brinco-contido-metal-mais-corais-do-mar-anel-contido.jpg"
   ],
   "clipes": [],
-  "pedras": [
-   "Hematita"
-  ]
+  "pedras": []
  },
  {
   "id": "111",
@@ -152,7 +137,7 @@
   "metalTexto": "",
   "tipo": "Anel",
   "colecao": "Línea_Leve",
-  "pedra": "Hematita",
+  "pedra": "Hematita ou Coral",
   "prazo": "7 a 15 dias úteis",
   "resumo": ", beleza do metal combinado com corais dos mares.",
   "fotoNova": false,
@@ -165,7 +150,8 @@
   ],
   "clipes": [],
   "pedras": [
-   "Hematita"
+   "Hematita",
+   "Coral"
   ]
  },
  {
@@ -271,13 +257,7 @@
   "resumo": "Anel Órbitas , da nova Coleção Línea_Leve: Precisamos de leveza em nossas vidas, desapego, mais liberdade e originalidade... Deixe suas partes soltas girarem em torno de seus dedos, em torno de você, levemente, livremente, deixe as coisas fluirem... Experimente o novo!",
   "fotoNova": true,
   "imagens": [
-   "/prototipo/anel-orbitas-anel-orbitas.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/10/106-anel-orbitas-1698174561.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/06/106-2-1687354505mty4nzm1nduwnq.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/06/106-3-1687354505mty4nzm1nduwnq.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/06/106-1-1687354520mty4nzm1nduyma.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/10/106-1-1698174570mty5ode3ndu3ma.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/06/106-1687354332.jpg"
+   "/prototipo/anel-orbitas-anel-orbitas.jpg"
   ],
   "clipes": [],
   "pedras": []
@@ -296,13 +276,7 @@
   "resumo": "Anel Vivências , da nova Coleção Línea_Leve: Precisamos de leveza em nossas vidas, desapego, mais liberdade e originalidade... Sinta isso com o Anel Vivências, com movimentos contínuos, maiores ou maiores... como é nossa vida, não? Experimente o novo!",
   "fotoNova": true,
   "imagens": [
-   "/prototipo/anel-vivencias-anel-vivencias.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/10/105-anel-vivencias-1698174482.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/06/105-2-1687349023mty4nzm0otaymw.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/06/105-3-1687349024mty4nzm0otayna.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/10/105-1-1698174510mty5ode3nduxma.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/10/105-2-1698174510mty5ode3nduxma.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/06/105-1687349968.jpg"
+   "/prototipo/anel-vivencias-anel-vivencias.jpg"
   ],
   "clipes": [],
   "pedras": []
@@ -316,7 +290,7 @@
   "metalTexto": "Ouro Branco",
   "tipo": "Anel",
   "colecao": "CinétiKa",
-  "pedra": "",
+  "pedra": "Turmalina ou Topázio",
   "prazo": "7 a 15 dias úteis",
   "resumo": "Ilumine-se, e aos outros, com o Anel Tocha, em sua versão 2023, em Ouro Branco. Coleção CinétiKa de Paulo Santoro.",
   "fotoNova": false,
@@ -327,7 +301,10 @@
    "https://www.psantorojoias.com.br/uploads/images/2023/02/104-3-1676641306mty3njy0mtmwng.jpeg"
   ],
   "clipes": [],
-  "pedras": []
+  "pedras": [
+   "Turmalina",
+   "Topázio"
+  ]
  },
  {
   "id": "103",
@@ -338,7 +315,7 @@
   "metalTexto": "Ouro Branco",
   "tipo": "Anel",
   "colecao": "CinétiKa",
-  "pedra": "",
+  "pedra": "Turmalina ou Topázio",
   "prazo": "7 a 15 dias úteis",
   "resumo": "Marque sua presença. Dê suas coordenadas com o Anel Meridianos, em sua versão Ouro Branco. Coleção CinétiKa de Paulo Santoro.",
   "fotoNova": false,
@@ -349,7 +326,10 @@
    "https://www.psantorojoias.com.br/uploads/images/2023/02/103-1-1676639203mty3njyzotiwmw.jpeg"
   ],
   "clipes": [],
-  "pedras": []
+  "pedras": [
+   "Turmalina",
+   "Topázio"
+  ]
  },
  {
   "id": "101",
@@ -360,18 +340,19 @@
   "metalTexto": "Prata 925 polida e texturizada",
   "tipo": "Brinco",
   "colecao": "CinétiKa",
-  "pedra": "",
+  "pedra": "Ônix ou Lápis-lazúli ou Pérola",
   "prazo": "7 a 15 dias úteis",
   "resumo": "As formas exóticas, tridimensionais e instigantes do Brinco Marciano inspiram para uma visual diferenciado e atraente. Veja na seção “Conjuntos” a sugestão perfeita de anel, para complementar o uso com este brinco único. Coleção CinétiKa de Paulo Santoro.",
   "fotoNova": true,
   "imagens": [
-   "/prototipo/brinco-marciano-brinco-marciano-pedras-azuis.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/101-brinco-marciano-1666638205.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/101-1-1666638221mty2njyzodiymq.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/101-1-1666638260mty2njyzodi2ma.jpg"
+   "/prototipo/brinco-marciano-1-brinco-marciano-pedras-azuis.jpg"
   ],
   "clipes": [],
-  "pedras": []
+  "pedras": [
+   "Ônix",
+   "Lápis-lazúli",
+   "Pérola"
+  ]
  },
  {
   "id": "99",
@@ -411,8 +392,7 @@
   "resumo": "Leves e bem humorados, propõem um complemento esportivo ao seu estilo.",
   "fotoNova": true,
   "imagens": [
-   "/prototipo/pingente-escorrer-ping-mecanico-e-escorrer.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/98-pingente-escorrer-1665264622.jpg"
+   "/prototipo/pingente-escorrer-ping-mecanico-e-escorrer.jpg"
   ],
   "clipes": [],
   "pedras": [
@@ -435,10 +415,7 @@
   "imagens": [
    "/prototipo/pingente-mecanico-1-pingente-mecanico.jpg",
    "/prototipo/pingente-mecanico-ping-mecanico-e-escorrer.jpg",
-   "/prototipo/pingente-mecanico-pingente-mecanico.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/97-pingente-mecanico-1665263827.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/97-1-1665263847mty2nti2mzg0nw.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/97-1-1665263864mty2nti2mzg2na.jpg"
+   "/prototipo/pingente-mecanico-pingente-mecanico.jpg"
   ],
   "clipes": [],
   "pedras": [
@@ -460,10 +437,7 @@
   "fotoNova": true,
   "imagens": [
    "/prototipo/brinco-abril-brinco-abril-1.jpg",
-   "/prototipo/brinco-abril-brinco-abril-2.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/96-brinco-abril-1665262811.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/96-1-1665262825mty2nti2mjgynq.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/96-2-1665262825mty2nti2mjgynq.jpeg"
+   "/prototipo/brinco-abril-brinco-abril-2.jpg"
   ],
   "clipes": [],
   "pedras": [
@@ -509,9 +483,7 @@
   "fotoNova": true,
   "imagens": [
    "/prototipo/brinco-nebula-ouro-18kt-dsc00584.jpg",
-   "/prototipo/brinco-nebula-ouro-18kt-dsc00586.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/94-brinco-gotas-ouro-18kt-1665261745.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/94-1-1665261608mty2nti2mtywoa.jpg"
+   "/prototipo/brinco-nebula-ouro-18kt-dsc00586.jpg"
   ],
   "clipes": [],
   "pedras": [
@@ -577,7 +549,7 @@
   "metalTexto": "Prata 925, em estrutura articulada",
   "tipo": "Brinco",
   "colecao": "SOLAR",
-  "pedra": "",
+  "pedra": "Ônix ou Pérola",
   "prazo": "7 a 15 dias úteis",
   "resumo": "Todo articulado e com partes móveis, o Brinco Vetorial da Coleção SOLAR chama a atenção sempre que é exibido. Combine-o com o Anel Vetorial, para um look bem arrojado.",
   "fotoNova": false,
@@ -587,7 +559,10 @@
    "https://www.psantorojoias.com.br/uploads/images/2022/10/91-1-1665259901mty2nti1otkwmq.png"
   ],
   "clipes": [],
-  "pedras": []
+  "pedras": [
+   "Ônix",
+   "Pérola"
+  ]
  },
  {
   "id": "90",
@@ -597,18 +572,19 @@
   "metal": "Ouro",
   "metalTexto": "Ouro 18kt",
   "tipo": "Brinco",
-  "colecao": "SOLAR",
-  "pedra": "",
+  "colecao": "CinétiKa",
+  "pedra": "Ônix ou Pérola",
   "prazo": "7 a 15 dias úteis",
   "resumo": "Versão em Ouro 18kt do Brinco Anzol: Puxe, atraia para você, classe e elegância, com esse design raro e diferenciado. Coleção SOLAR de Paulo Santoro.",
-  "fotoNova": false,
+  "fotoNova": true,
   "imagens": [
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/90-anel-anzol-ouro-18kt-1665259636.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/90-1-1665259645mty2nti1oty0nq.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/90-2-1665259645mty2nti1oty0nq.jpg"
+   "/prototipo/brinco-anzol-ouro-18kt-brinco-anzol.jpg"
   ],
   "clipes": [],
-  "pedras": []
+  "pedras": [
+   "Ônix",
+   "Pérola"
+  ]
  },
  {
   "id": "89",
@@ -619,17 +595,19 @@
   "metalTexto": "Prata 925",
   "tipo": "Brinco",
   "colecao": "CinétiKa",
-  "pedra": "",
+  "pedra": "Ônix ou Pérola",
   "prazo": "7 a 15 dias úteis",
   "resumo": "Puxe, atraia para você, classe e elegância, com esse design raro e diferenciado. Coleção CinétiKa de Paulo Santoro.",
   "fotoNova": true,
   "imagens": [
-   "/prototipo/brinco-anzol-img-1823.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/89-brinco-anzol-1665259368.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/89-1-1665259371mty2nti1otm3mq.jpeg"
+   "/prototipo/brinco-anzol-1-brinco-anzol.jpg",
+   "/prototipo/brinco-anzol-2-brinco-anzol.jpg"
   ],
   "clipes": [],
-  "pedras": []
+  "pedras": [
+   "Ônix",
+   "Pérola"
+  ]
  },
  {
   "id": "88",
@@ -646,10 +624,7 @@
   "fotoNova": true,
   "imagens": [
    "/prototipo/anel-vetorial-ouro-18kt-anel-vetorial-copia.jpg",
-   "/prototipo/anel-vetorial-ouro-18kt-whatsapp-image-2026-10-06-at-17-35-31-2.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/88-anel-vetorial-ouro-18kt-1665179981.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/88-1-1665179989mty2nte3otk4oq.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/88-1665179771.jpg"
+   "/prototipo/anel-vetorial-ouro-18kt-whatsapp-image-2026-10-06-at-17-35-31-2.jpg"
   ],
   "clipes": [],
   "pedras": [
@@ -671,9 +646,7 @@
   "resumo": "Brinco Cardeal, em Ouro 18kt - o par ideal para completar a elegância do Anel Cardeal. O design das peças foi inspirado no desenho e arquitetura da aquarela de PSantoro, que materializa o sonho do personagem descrito em um de seus livros. Coleção CinétiKa de Paulo Santoro .",
   "fotoNova": true,
   "imagens": [
-   "/prototipo/brinco-cardeal-ouro18kt-br-cardeal-au.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/87-brinco-cardeal-ouro18kt-1665179518.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/87-1-1665179512mty2nte3otuxmg.jpg"
+   "/prototipo/brinco-cardeal-ouro18kt-br-cardeal-au.jpg"
   ],
   "clipes": [],
   "pedras": []
@@ -695,12 +668,7 @@
    "/prototipo/brinco-cardeal-0-brinco-cardeal.jpg",
    "/prototipo/brinco-cardeal-1-cardeal.jpg",
    "/prototipo/brinco-cardeal-3-cardeal.jpg",
-   "/prototipo/brinco-cardeal-3-cjto-cardeal.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/86-1665178668.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/86-1-1665178753mty2nte3odc1mw.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/86-2-1665178753mty2nte3odc1mw.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/86-3-1665178753mty2nte3odc1mw.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/86-1-1665178799mty2nte3odc5oq.jpg"
+   "/prototipo/brinco-cardeal-3-cjto-cardeal.jpg"
   ],
   "clipes": [],
   "pedras": []
@@ -714,21 +682,21 @@
   "metalTexto": "Prata 925 polida e texturizada",
   "tipo": "Brinco",
   "colecao": "CinétiKa",
-  "pedra": "",
+  "pedra": "Madrepérola ou Ônix ou Hematita",
   "prazo": "7 a 15 dias úteis",
   "resumo": "Luz e sombra, polido ou texturizado, brilhante ou fosco, como sugerido também no Anel Contraste. A vida é feita de contrastes, não? Coleção CinétiKa de Paulo Santoro.",
   "fotoNova": true,
   "imagens": [
    "/prototipo/brinco-contraste-brinco-contraste-mdreperola.jpg",
    "/prototipo/brinco-contraste-brinco-contraste.jpg",
-   "/prototipo/brinco-contraste-brinco-contraste-2.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/85-brinco-contraste-1665178416.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/85-1-1665178126mty2nte3odeyng.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/85-2-1665178126mty2nte3odeyng.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/85-1-1665178281mty2nte3odi4mq.jpg"
+   "/prototipo/brinco-contraste-brinco-contraste-2.jpg"
   ],
   "clipes": [],
-  "pedras": []
+  "pedras": [
+   "Madrepérola",
+   "Ônix",
+   "Hematita"
+  ]
  },
  {
   "id": "84",
@@ -746,11 +714,7 @@
   "imagens": [
    "/prototipo/brinco-egipcio-1-brinco-egipcio-m1.jpg",
    "/prototipo/brinco-egipcio-egipcio-2.jpg",
-   "/prototipo/brinco-egipcio-egipcio.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/84-brinco-egipcio-1665093016.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/84-1-1665092319mty2nta5mjmxoq.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/84-1665091597.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/84-1665091597-1665091597.jpg"
+   "/prototipo/brinco-egipcio-egipcio.jpg"
   ],
   "clipes": [],
   "pedras": []
@@ -764,20 +728,19 @@
   "metalTexto": "Ouro 18kt",
   "tipo": "Anel",
   "colecao": "CinétiKa",
-  "pedra": "",
+  "pedra": "Pérola ou Lápis-lazúli",
   "prazo": "7 a 15 dias úteis",
   "resumo": "Esplêndidos anéis circundam o núcleo do planeta. Permita-se encantar com a representação em formas vazadas, geométricas, generosas e diferenciadas, inspiradas nas formas que compõem nosso universo. Coleção CinétiKa de Paulo Santoro.",
   "fotoNova": true,
   "imagens": [
    "/prototipo/anel-saturno-ouro-18kt-anel-saturno-au-perola.jpg",
-   "/prototipo/anel-saturno-ouro-18kt-anel-saturno-au.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/83-anel-saturno-ouro-18kt-1664817568.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/83-1-1664817639mty2ndgxnzyzoq.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/83-1-1664817732mty2ndgxnzczmg.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/83-1664817793.jpg"
+   "/prototipo/anel-saturno-ouro-18kt-anel-saturno-au.jpg"
   ],
   "clipes": [],
-  "pedras": []
+  "pedras": [
+   "Pérola",
+   "Lápis-lazúli"
+  ]
  },
  {
   "id": "81",
@@ -788,21 +751,21 @@
   "metalTexto": "Prata 925",
   "tipo": "Anel",
   "colecao": "CinétiKa",
-  "pedra": "",
+  "pedra": "Ônix ou Lápis-lazúli ou Pérola",
   "prazo": "7 a 15 dias úteis",
   "resumo": "A forma perfeita, tridimensional. Como trazê-la para um anel, fugindo da sua forma vazada, transformada num aro? Claro, quebrando-a em suas representações geométricas básicas, manipulando-as em seu espaço circular natural. Coleção CinétiKa de Paulo Santoro.",
   "fotoNova": true,
   "imagens": [
    "/prototipo/anel-tres-esferas-3-esferas-2.jpg",
    "/prototipo/anel-tres-esferas-3-esferas-3.jpg",
-   "/prototipo/anel-tres-esferas-img-0399.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/81-anel-de-tres-esferas-1664286729.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/81-1-1664286601mty2ndi4njywmq.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/81-2-1664286601mty2ndi4njywmq.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/81-1664233831.jpg"
+   "/prototipo/anel-tres-esferas-img-0399.jpg"
   ],
   "clipes": [],
-  "pedras": []
+  "pedras": [
+   "Ônix",
+   "Lápis-lazúli",
+   "Pérola"
+  ]
  },
  {
   "id": "80",
@@ -843,12 +806,7 @@
   "imagens": [
    "/prototipo/anel-mole-1-anel-mole.jpg",
    "/prototipo/anel-mole-3-anel-mole.jpg",
-   "/prototipo/anel-mole-4-anel-mole.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/79-anel-mole-1664047926.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/79-1-1664048063mty2nda0oda2mw.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/79-2-1664048064mty2nda0oda2na.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/79-3-1664048064mty2nda0oda2na.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/79-1664048337.jpg"
+   "/prototipo/anel-mole-4-anel-mole.jpg"
   ],
   "clipes": [
    {
@@ -875,12 +833,7 @@
    "/prototipo/anel-solar-1-anel-solar.jpg",
    "/prototipo/anel-solar-3-anel-solar.jpg",
    "/prototipo/anel-solar-5-solar-qdo.jpg",
-   "/prototipo/anel-solar-6-anel-solar.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/78-anel-solar-1664198430.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/78-2-1664198571mty2nde5odu3mq.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/78-3-1664198571mty2nde5odu3mq.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/78-1-1664202320mty2ndiwmjmyma.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/78-1664046407.jpg"
+   "/prototipo/anel-solar-6-anel-solar.jpg"
   ],
   "clipes": [
    {
@@ -908,8 +861,7 @@
   "resumo": "Brinco Treliça: par perfeito do deslumbrante Anel Treliça, formando um conjunto notável. Peça da Coleção Solar.   Brilhe.  Muito.",
   "fotoNova": true,
   "imagens": [
-   "/prototipo/brinco-trelica-dsc00585.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/77-brinco-trelica-1663704806.jpg"
+   "/prototipo/brinco-trelica-dsc00585.jpg"
   ],
   "clipes": [],
   "pedras": []
@@ -931,11 +883,7 @@
    "/prototipo/conjunto-direcoes-brinco-direcoes-ok-copia.jpg",
    "/prototipo/conjunto-direcoes-cjto-direcoes-1.jpg",
    "/prototipo/conjunto-direcoes-cjto-direcoes-2.jpg",
-   "/prototipo/conjunto-direcoes-cjto-direcoes-3.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/76-conjunto-direcoes-1664319111.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/76-1-1664314444mty2ndmxndq0na.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/76-2-1664314445mty2ndmxndq0nq.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/76-1664311925.jpg"
+   "/prototipo/conjunto-direcoes-cjto-direcoes-3.jpg"
   ],
   "clipes": [],
   "pedras": [
@@ -959,11 +907,7 @@
    "/prototipo/conjunto-saturno-2-cjto-saturno-longo.jpg",
    "/prototipo/conjunto-saturno-cjto-saturno-m1.jpg",
    "/prototipo/conjunto-saturno-cjto-saturno.jpg",
-   "/prototipo/conjunto-saturno-cjto-saturno-2.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/73-conjunto-saturno-1664819892.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/73-1-1664819503mty2ndgxotuwmw.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/73-1-1664819942mty2ndgxotk0mg.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/73-1664819992.jpg"
+   "/prototipo/conjunto-saturno-cjto-saturno-2.jpg"
   ],
   "clipes": [],
   "pedras": [
@@ -986,13 +930,7 @@
   "fotoNova": true,
   "imagens": [
    "/prototipo/conjunto-lua-conjunto-lua.jpg",
-   "/prototipo/conjunto-lua-pingente-lua.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/70-conjunto-lua-1665087433.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/70-1-1665087463mty2nta4nzq2mw.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/70-2-1665087464mty2nta4nzq2na.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/70-1-1665087484mty2nta4nzq4na.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/70-1665087242.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/70-1665087242-1665087242.jpg"
+   "/prototipo/conjunto-lua-pingente-lua.jpg"
   ],
   "clipes": [],
   "pedras": [
@@ -1019,12 +957,7 @@
    "/prototipo/conjunto-cardeal-cjto-cardeal-2.jpg",
    "/prototipo/conjunto-cardeal-conjto-cardeal-1.jpg",
    "/prototipo/conjunto-cardeal-conjto-cardeal-2.jpg",
-   "/prototipo/conjunto-cardeal-dsc00588.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/68-conjunto-cardeal-1664825199.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/68-1-1664824844mty2ndgyndg0na.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/68-2-1664824844mty2ndgyndg0na.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/68-1-1664825070mty2ndgynta3ma.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/68-1664825269.jpg"
+   "/prototipo/conjunto-cardeal-dsc00588.jpg"
   ],
   "clipes": [],
   "pedras": []
@@ -1038,7 +971,7 @@
   "metalTexto": "Prata 925",
   "tipo": "Anel",
   "colecao": "CinétiKa",
-  "pedra": "",
+  "pedra": "Turmalina ou Topázio ou Safira",
   "prazo": "7 a 15 dias úteis",
   "resumo": "A cada dia um salto, um pulo, uma dificuldade superada. Brilho e patamares a serem alcançados. Coleção CinétiKa de Paulo Santoro.",
   "fotoNova": true,
@@ -1049,14 +982,14 @@
    "/prototipo/anel-trapezio-trapezio-4.jpg",
    "/prototipo/anel-trapezio-trapezio-az-1.jpg",
    "/prototipo/anel-trapezio-trapezio-az-2.jpg",
-   "/prototipo/anel-trapezio-trapezio3.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/67-anel-trapezio-1664937887.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/67-1-1664937904mty2ndkznzkwna.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/67-2-1664937904mty2ndkznzkwna.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/67-1664937964.jpg"
+   "/prototipo/anel-trapezio-trapezio3.jpg"
   ],
   "clipes": [],
-  "pedras": []
+  "pedras": [
+   "Turmalina",
+   "Topázio",
+   "Safira"
+  ]
  },
  {
   "id": "66",
@@ -1084,11 +1017,7 @@
    "/prototipo/anel-lua-anel-lua-3.jpg",
    "/prototipo/anel-lua-anel-lua-lista1.jpg",
    "/prototipo/anel-lua-anel-lua-m3.jpg",
-   "/prototipo/anel-lua-lua-au.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/66-anel-lua-1663856117.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/66-1-1664047603mty2nda0nzywmw.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/66-1-1664047737mty2nda0nzcznw.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/66-1663855534.jpg"
+   "/prototipo/anel-lua-lua-au.jpg"
   ],
   "clipes": [],
   "pedras": [
@@ -1117,13 +1046,7 @@
    "/prototipo/anel-nebula-gotas-2.jpg",
    "/prototipo/anel-nebula-gotas-3.jpg",
    "/prototipo/anel-nebula-gotas-au-qdo.jpg",
-   "/prototipo/anel-nebula-gotas-au.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/65-anel-gotas-1664652567.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/65-1-1664652589mty2ndy1mju4oq.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/65-2-1664652590mty2ndy1mju5ma.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/65-3-1664652590mty2ndy1mju5ma.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/65-1-1664652808mty2ndy1mjgwoa.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/65-1664652656.jpg"
+   "/prototipo/anel-nebula-gotas-au.jpg"
   ],
   "clipes": [],
   "pedras": [
@@ -1161,7 +1084,7 @@
   "metalTexto": "Prata 925",
   "tipo": "Anel",
   "colecao": "CinétiKa",
-  "pedra": "",
+  "pedra": "Hematita",
   "prazo": "7 a 15 dias úteis",
   "resumo": "Vamos celebrar a beleza da natureza, sugestão do Anel Floral. Como ele, deixe-se circundar inteira por aros de beleza e encantamento. Coleção CinétiKa de Paulo Santoro.",
   "fotoNova": true,
@@ -1171,15 +1094,12 @@
    "/prototipo/anel-floral-anel-floral-3.jpg",
    "/prototipo/anel-floral-anel-floral-4.jpg",
    "/prototipo/anel-floral-anel-floral-pedras-5.jpg",
-   "/prototipo/anel-floral-anel-floral-pedras-6.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/63-anel-floral-1664826119.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/63-1-1664826106mty2ndgynjewng.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/63-2-1664826106mty2ndgynjewng.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/63-1-1664826166mty2ndgynje2ng.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/63-1664826228.jpg"
+   "/prototipo/anel-floral-anel-floral-pedras-6.jpg"
   ],
   "clipes": [],
-  "pedras": []
+  "pedras": [
+   "Hematita"
+  ]
  },
  {
   "id": "62",
@@ -1198,12 +1118,7 @@
    "/prototipo/anel-cilindro-anel-cilindro-1.jpg",
    "/prototipo/anel-cilindro-anel-cilindro-2.jpg",
    "/prototipo/anel-cilindro-cilindro-1.jpg",
-   "/prototipo/anel-cilindro-cilindro.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/62-anel-cilindro-1664938125.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/62-1-1664650651mty2ndy1mdy1mq.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/62-2-1664650651mty2ndy1mdy1mq.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/62-3-1664650651mty2ndy1mdy1mq.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/62-1664650703.jpg"
+   "/prototipo/anel-cilindro-cilindro.jpg"
   ],
   "clipes": [],
   "pedras": [
@@ -1220,7 +1135,7 @@
   "metalTexto": "Prata 925",
   "tipo": "Anel",
   "colecao": "CinétiKa",
-  "pedra": "",
+  "pedra": "Turmalina ou Rubi ou Safira",
   "prazo": "7 a 15 dias úteis",
   "resumo": "Anel Cidades: A potência e a beleza das grandes megalópoles, a silhueta exuberante e arrojada de seus arranha céus. A infinidade de possibilidades das grandes cidades inspirou o design único desta peça. Coleção CinétiKa de Paulo Santoro.",
   "fotoNova": true,
@@ -1238,16 +1153,14 @@
    "/prototipo/anel-cidades-cidades-3.jpg",
    "/prototipo/anel-cidades-cidades-6.jpg",
    "/prototipo/anel-cidades-cidades-au.jpg",
-   "/prototipo/anel-cidades-whatsapp-image-2026-10-06-at-17-35-15-2.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/61-anel-cidades-1664653611.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/61-1-1664653764mty2ndy1mzc2na.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/61-2-1664653764mty2ndy1mzc2na.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/61-3-1664653764mty2ndy1mzc2na.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/61-1-1664653834mty2ndy1mzgzna.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/61-1664652910.jpg"
+   "/prototipo/anel-cidades-whatsapp-image-2026-10-06-at-17-35-15-2.jpg"
   ],
   "clipes": [],
-  "pedras": []
+  "pedras": [
+   "Turmalina",
+   "Rubi",
+   "Safira"
+  ]
  },
  {
   "id": "60",
@@ -1263,12 +1176,7 @@
   "resumo": "A pedra expõe plenamente sua beleza, capturada e  contida em seu espaço próprio... Mas observe sua estrutura… também como as suas emoções, é por dentro que ela se prende… Conheça seu complemento perfeito, Brinco Black Hole. Coleção Astorya, de Paulo Santoro.",
   "fotoNova": true,
   "imagens": [
-   "/prototipo/anel-black-hole-anel-black-hole.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/60-anel-cela-1664464165.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/60-1-1664463965mty2ndq2mzk2nq.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/60-2-1664463965mty2ndq2mzk2nq.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/60-1-1664464306mty2ndq2ndmwng.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/60-1664463636.jpg"
+   "/prototipo/anel-black-hole-anel-black-hole.jpg"
   ],
   "clipes": [],
   "pedras": []
@@ -1300,13 +1208,7 @@
    "/prototipo/anel-cardeal-cardeal-5.jpg",
    "/prototipo/anel-cardeal-cardeal-6.jpg",
    "/prototipo/anel-cardeal-cardeal.jpg",
-   "/prototipo/anel-cardeal-dsc00593.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/59-anel-cardeal-1664825409.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/59-1-1664466322mty2ndq2njmymg.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/59-1-1664466331mty2ndq2njmzmq.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/59-1-1664466365mty2ndq2njm2nq.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/59-1-1664466664mty2ndq2njy2na.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/59-1664465649.jpg"
+   "/prototipo/anel-cardeal-dsc00593.jpg"
   ],
   "clipes": [],
   "pedras": []
@@ -1320,7 +1222,7 @@
   "metalTexto": "Prata 925",
   "tipo": "Anel",
   "colecao": "CinétiKa",
-  "pedra": "",
+  "pedra": "Madrepérola ou Lápis-lazúli",
   "prazo": "7 a 15 dias úteis",
   "resumo": "Aprecie o movimento de suave transformação das linhas retas para as curvas neste anel, terminando em balanceada harmonia… Não devíamos todos buscar isso em nós mesmos?",
   "fotoNova": true,
@@ -1329,15 +1231,13 @@
    "/prototipo/anel-belico-belico-2.jpg",
    "/prototipo/anel-belico-belico-3.jpg",
    "/prototipo/anel-belico-belico-4.jpg",
-   "/prototipo/anel-belico-belico-5.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/58-anel-belico-1664465085.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/58-1-1664465099mty2ndq2nta5oq.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/58-2-1664465099mty2ndq2nta5oq.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/58-3-1664465099mty2ndq2nta5oq.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/58-1664465159.jpg"
+   "/prototipo/anel-belico-belico-5.jpg"
   ],
   "clipes": [],
-  "pedras": []
+  "pedras": [
+   "Madrepérola",
+   "Lápis-lazúli"
+  ]
  },
  {
   "id": "57",
@@ -1356,12 +1256,7 @@
    "/prototipo/anel-abril-anel-abril-1.jpg",
    "/prototipo/anel-abril-anel-abril-2.jpg",
    "/prototipo/anel-abril-anel-abril-3.jpg",
-   "/prototipo/anel-abril-anel-abril-4.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/57-anel-abril-1664938823.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/57-1-1664938833mty2ndkzodgzmw.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/57-2-1664938833mty2ndkzodgzmw.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/57-3-1664938833mty2ndkzodgzmw.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/57-1664938882.jpg"
+   "/prototipo/anel-abril-anel-abril-4.jpg"
   ],
   "clipes": [],
   "pedras": [
@@ -1383,10 +1278,7 @@
   "fotoNova": true,
   "imagens": [
    "/prototipo/conjunto-marciano-cjto-marciano-2.jpg",
-   "/prototipo/conjunto-marciano-cjto-marciano.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/56-conjunto-marciano-1664825870.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/56-1-1664826023mty2ndgynjaymw.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/56-1664825923.jpg"
+   "/prototipo/conjunto-marciano-cjto-marciano.jpg"
   ],
   "clipes": [],
   "pedras": [
@@ -1404,7 +1296,7 @@
   "metalTexto": "Prata 925",
   "tipo": "Anel",
   "colecao": "CinétiKa",
-  "pedra": "",
+  "pedra": "Madrepérola ou Turmalina ou Topázio",
   "prazo": "7 a 15 dias úteis",
   "resumo": "Marque sua presença. Dê suas coordenadas com o Anel Meridianos. Coleção CinétiKa de Paulo Santoro.",
   "fotoNova": true,
@@ -1414,16 +1306,14 @@
    "/prototipo/anel-meridianos-3-img-6222.jpg",
    "/prototipo/anel-meridianos-4-anel-meridianos-2.jpg",
    "/prototipo/anel-meridianos-5-anel-meridianos-4.jpg",
-   "/prototipo/anel-meridianos-6-img-e0417.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/55-anel-meridianos-1664481719.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/55-1-1664480906mty2ndq4mdkwng.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/55-1-1664480928mty2ndq4mdkyoa.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/55-1-1664481135mty2ndq4mteznq.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/55-1-1664481349mty2ndq4mtm0oq.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/55-1664481390.jpg"
+   "/prototipo/anel-meridianos-6-img-e0417.jpg"
   ],
   "clipes": [],
-  "pedras": []
+  "pedras": [
+   "Madrepérola",
+   "Turmalina",
+   "Topázio"
+  ]
  },
  {
   "id": "54",
@@ -1439,12 +1329,7 @@
   "resumo": "Presença forte. Muita personalidade. Mostre seu estilo com uma joia atraente, diferenciada , que chama a atenção: Anel Mecânico, da Coleção SOLAR.",
   "fotoNova": true,
   "imagens": [
-   "/prototipo/anel-mecanico-1-anel-mecanico.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/54-anel-mecanico-1665084539.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/54-1-1665084563mty2nta4ndu2mw.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/54-2-1665084563mty2nta4ndu2mw.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/54-3-1665084563mty2nta4ndu2mw.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/54-1665084468.jpg"
+   "/prototipo/anel-mecanico-1-anel-mecanico.jpg"
   ],
   "clipes": [
    {
@@ -1472,12 +1357,7 @@
   "fotoNova": true,
   "imagens": [
    "/prototipo/anel-trespassagem-1-anel-trespassagem.jpg",
-   "/prototipo/anel-trespassagem-3-anel-trespassagem.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/53-anel-trespassagem-1664939787.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/53-1-1664939807mty2ndkzotgwnw.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/53-2-1664939807mty2ndkzotgwnw.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/53-3-1664939807mty2ndkzotgwnw.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/53-1664939712.jpg"
+   "/prototipo/anel-trespassagem-3-anel-trespassagem.jpg"
   ],
   "clipes": [
    {
@@ -1496,16 +1376,12 @@
   "metalTexto": "Prata 925 – disponível em ouro 18kt, sob encomenda",
   "tipo": "Anel",
   "colecao": "SOLAR",
-  "pedra": "",
+  "pedra": "Turmalina ou Topázio ou Safira",
   "prazo": "7 a 15 dias úteis",
   "resumo": "A leveza de seus traçados complementam a potência de seu significado – acredite! Coleção SOLAR de PSantoro, 2022.",
   "fotoNova": true,
   "imagens": [
-   "/prototipo/anel-fe-1-anel-fe.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/52-anel-fe-1664306014.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/52-1-1664306029mty2ndmwnjayoq.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/52-2-1664306029mty2ndmwnjayoq.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/52-1664305342.jpg"
+   "/prototipo/anel-fe-1-anel-fe.jpg"
   ],
   "clipes": [
    {
@@ -1513,7 +1389,11 @@
     "posicao": 1
    }
   ],
-  "pedras": []
+  "pedras": [
+   "Turmalina",
+   "Topázio",
+   "Safira"
+  ]
  },
  {
   "id": "51",
@@ -1524,7 +1404,7 @@
   "metalTexto": "",
   "tipo": "Anel",
   "colecao": "SOLAR",
-  "pedra": "",
+  "pedra": "Ônix ou Madrepérola",
   "prazo": "7 a 15 dias úteis",
   "resumo": "Anel Dia & Noite: coloque o Dia (madrepérola) em seus dedos… gire-o, e veja nascer a Noite … (ônix) Gire novamente, para que o Dia nasça mais uma vez! É um DuploAnel, design de Paulo Santoro, mais astral, mais sintonia com seu estilo, para sua vida! Coleção SOLAR.",
   "fotoNova": false,
@@ -1538,7 +1418,10 @@
    "https://www.psantorojoias.com.br/uploads/images/2022/10/51-1665085841.jpg"
   ],
   "clipes": [],
-  "pedras": []
+  "pedras": [
+   "Ônix",
+   "Madrepérola"
+  ]
  },
  {
   "id": "50",
@@ -1549,7 +1432,7 @@
   "metalTexto": "",
   "tipo": "Anel",
   "colecao": "SOLAR",
-  "pedra": "",
+  "pedra": "Olho de Tigre ou Madrepérola",
   "prazo": "7 a 15 dias úteis",
   "resumo": "Anel Sol & Lua – DuploAnel: coloque o Sol (pedra olho de tigre) em seus dedos… gire-o, e veja nascer a Lua (madrepérola)… Gire novamente, para que o Sol nasça mais uma vez! É um DuploAnel, mais combinações, mais harmonias para seu estilo, para sua vida!",
   "fotoNova": false,
@@ -1562,7 +1445,10 @@
    "https://www.psantorojoias.com.br/uploads/images/2022/10/50-1665004821.jpg"
   ],
   "clipes": [],
-  "pedras": []
+  "pedras": [
+   "Olho de Tigre",
+   "Madrepérola"
+  ]
  },
  {
   "id": "49",
@@ -1605,13 +1491,7 @@
    "/prototipo/anel-cordas-1-anel-cordas.jpg",
    "/prototipo/anel-cordas-3-cordas.jpg",
    "/prototipo/anel-cordas-4-cordas.jpg",
-   "/prototipo/anel-cordas-5-cordas.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/48-anel-cordas-1664482957.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/48-2-1664482972mty2ndq4mjk3mg.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/48-3-1664482972mty2ndq4mjk3mg.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/48-1-1664483250mty2ndq4mzi1ma.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/48-1-1664483395mty2ndq4mzm5nq.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/48-1664483016.jpg"
+   "/prototipo/anel-cordas-5-cordas.jpg"
   ],
   "clipes": [
    {
@@ -1630,7 +1510,7 @@
   "metalTexto": "Prata 925 polida",
   "tipo": "Anel",
   "colecao": "SOLAR",
-  "pedra": "",
+  "pedra": "Granada",
   "prazo": "7 a 15 dias úteis",
   "resumo": "Anel Granada: sua imponente testada ladeia as belas granadas lá alinhadas. Impressivo, ao primeiro olhar. Coleção SOLAR, de Paulo Santoro.",
   "fotoNova": true,
@@ -1638,13 +1518,7 @@
    "/prototipo/anel-granada-1-granada-4.jpg",
    "/prototipo/anel-granada-3-granada-3.jpg",
    "/prototipo/anel-granada-4-granada-2.jpg",
-   "/prototipo/anel-granada-5-granada-1.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/10/47-anel-granada-1698174147.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/47-1-1664482190mty2ndq4mje5ma.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/10/47-1-1698174144mty5ode3nde0na.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/10/47-2-1698174144mty5ode3nde0na.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/10/47-3-1698174144mty5ode3nde0na.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/47-1664482726.jpg"
+   "/prototipo/anel-granada-5-granada-1.jpg"
   ],
   "clipes": [
    {
@@ -1652,7 +1526,9 @@
     "posicao": 1
    }
   ],
-  "pedras": []
+  "pedras": [
+   "Granada"
+  ]
  },
  {
   "id": "46",
@@ -1676,13 +1552,7 @@
    "/prototipo/anel-trelica-6anel-trelica-m3.jpg",
    "/prototipo/anel-trelica-7-anel-trelica-m2.jpg",
    "/prototipo/anel-trelica-anel-trelica-m5.jpg",
-   "/prototipo/anel-trelica-anel-trelica-m6.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/46-anel-trelica-1665006654.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/46-1-1665006682mty2ntawnjy4mg.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/46-2-1665006682mty2ntawnjy4mg.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/46-3-1665006682mty2ntawnjy4mg.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/46-4-1665006682mty2ntawnjy4mg.png",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/46-1665006636.jpg"
+   "/prototipo/anel-trelica-anel-trelica-m6.jpg"
   ],
   "clipes": [],
   "pedras": []
@@ -1708,13 +1578,7 @@
    "/prototipo/anel-vetorial-vetorial-2-qdo.jpg",
    "/prototipo/anel-vetorial-vetorial-2.jpg",
    "/prototipo/anel-vetorial-vetorial-3-qdo.jpg",
-   "/prototipo/anel-vetorial-vetorial-3.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/45-anel-vetorial-1665009265.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/45-1-1665009305mty2ntawotmwnq.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/45-2-1665009306mty2ntawotmwng.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/45-1-1665009326mty2ntawotmyng.png",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/45-2-1665009327mty2ntawotmynw.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/45-1665007721.jpg"
+   "/prototipo/anel-vetorial-vetorial-3.jpg"
   ],
   "clipes": [],
   "pedras": [
@@ -1751,7 +1615,7 @@
   "metalTexto": "Prata 925",
   "tipo": "Anel",
   "colecao": "CinétiKa",
-  "pedra": "",
+  "pedra": "Pérola ou Lápis-lazúli",
   "prazo": "7 a 15 dias úteis",
   "resumo": "Esplêndidos anéis circundam o núcleo do planeta. Permita-se encantar com a representação em formas vazadas, geométricas, generosas e diferenciadas, inspiradas nas formas que compõem nosso universo. Coleção CinétiKa de Paulo Santoro.",
   "fotoNova": true,
@@ -1767,13 +1631,7 @@
    "/prototipo/anel-saturno-anel-saturno-m4.jpg",
    "/prototipo/anel-saturno-anel-saturno-m6.jpg",
    "/prototipo/anel-saturno-anel-saturno.jpg",
-   "/prototipo/anel-saturno-saturno-2.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/11/43-anel-saturno-1698929988.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/43-1-1664818899mty2ndgxodg5oq.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/43-1-1664819032mty2ndgxotazmg.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/43-1-1664819134mty2ndgxotezna.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/11/43-1-1698930051mty5odkzmda1mq.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/43-1664817902.jpg"
+   "/prototipo/anel-saturno-saturno-2.jpg"
   ],
   "clipes": [
    {
@@ -1781,7 +1639,10 @@
     "posicao": 1
    }
   ],
-  "pedras": []
+  "pedras": [
+   "Pérola",
+   "Lápis-lazúli"
+  ]
  },
  {
   "id": "42",
@@ -1792,7 +1653,7 @@
   "metalTexto": "Prata 925",
   "tipo": "Anel",
   "colecao": "CinétiKa",
-  "pedra": "",
+  "pedra": "Madrepérola ou Ônix",
   "prazo": "7 a 15 dias úteis",
   "resumo": "Anel Direções: Marque sua trilha com uma peça moderna, esportiva e sofisticada. Conheça também os brincos do conjunto. Coleção CinétiKa, de Paulo Santoro.",
   "fotoNova": true,
@@ -1802,15 +1663,13 @@
    "/prototipo/anel-direcoes-anel-direcoes.jpg",
    "/prototipo/anel-direcoes-direcoes-1.jpg",
    "/prototipo/anel-direcoes-direcoes-2.jpg",
-   "/prototipo/anel-direcoes-direcoes-3.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/42-anel-direcoes-1664651639.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/42-1-1664651660mty2ndy1mty2ma.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/42-2-1664651660mty2ndy1mty2ma.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/42-3-1664651660mty2ndy1mty2ma.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/42-1664651692.jpg"
+   "/prototipo/anel-direcoes-direcoes-3.jpg"
   ],
   "clipes": [],
-  "pedras": []
+  "pedras": [
+   "Madrepérola",
+   "Ônix"
+  ]
  },
  {
   "id": "41",
@@ -1821,7 +1680,7 @@
   "metalTexto": "Prata 925",
   "tipo": "Anel",
   "colecao": "CinétiKa",
-  "pedra": "",
+  "pedra": "Madrepérola ou Ônix ou Hematita",
   "prazo": "7 a 15 dias úteis",
   "resumo": "Luz e sombra, polido ou texturizado, brilhante ou fosco. A vida é feita de contrastes, assuma mais um, com opções de pedras variadas. Coleção CinétiKa de Paulo Santoro.",
   "fotoNova": true,
@@ -1836,13 +1695,7 @@
    "/prototipo/anel-contraste-contraste-1.jpg",
    "/prototipo/anel-contraste-contraste-2.jpg",
    "/prototipo/anel-contraste-contraste-6.jpg",
-   "/prototipo/anel-contraste-contraste-madreperola.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/41-anel-contraste-1664287666.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/41-2-1664287422mty2ndi4nzqymg.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/41-3-1664287422mty2ndi4nzqymg.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/41-1-1664287432mty2ndi4nzqzmg.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/41-1-1664287442mty2ndi4nzq0mg.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/41-1664286859.jpg"
+   "/prototipo/anel-contraste-contraste-madreperola.jpg"
   ],
   "clipes": [
    {
@@ -1850,7 +1703,11 @@
     "posicao": 2
    }
   ],
-  "pedras": []
+  "pedras": [
+   "Madrepérola",
+   "Ônix",
+   "Hematita"
+  ]
  },
  {
   "id": "40",
@@ -1861,7 +1718,7 @@
   "metalTexto": "Prata 925",
   "tipo": "Anel",
   "colecao": "SOLAR",
-  "pedra": "",
+  "pedra": "Turmalina ou Topázio ou Safira",
   "prazo": "7 a 15 dias úteis",
   "resumo": "Anel Lascivo, unindo seu design esguio e sinuoso à beleza da pedra azul encantadora…",
   "fotoNova": true,
@@ -1873,12 +1730,7 @@
    "/prototipo/anel-lascivo-6-lascivo.png",
    "/prototipo/anel-lascivo-7lascivo-detalhe.jpg",
    "/prototipo/anel-lascivo-img-2965.jpg",
-   "/prototipo/anel-lascivo-whatsapp-image-2024-08-29-at-10-14-03.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/09/40-anel-lascivo-1695061622.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/09/40-1-1695061647mty5nta2mty0nw.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/09/40-2-1695061647mty5nta2mty0nw.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/09/40-3-1695061647mty5nta2mty0nw.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/40-1663191343.jpg"
+   "/prototipo/anel-lascivo-whatsapp-image-2024-08-29-at-10-14-03.jpg"
   ],
   "clipes": [
    {
@@ -1886,7 +1738,11 @@
     "posicao": 7
    }
   ],
-  "pedras": []
+  "pedras": [
+   "Turmalina",
+   "Topázio",
+   "Safira"
+  ]
  },
  {
   "id": "39",
@@ -1913,33 +1769,7 @@
    "/prototipo/anel-palafita-perola-movel-1.jpg",
    "/prototipo/anel-palafita-perola-movel-2.jpg",
    "/prototipo/anel-palafita-perola-movel-4.jpg",
-   "/prototipo/anel-palafita-perola-movel-5.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/39-1663190404.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/39-2-1663190433mty2mze5mdqzmw.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/39-3-1663190433mty2mze5mdqzmw.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/39-4-1663190433mty2mze5mdqzmw.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/39-2-1663190444mty2mze5mdq0na.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/39-3-1663190444mty2mze5mdq0na.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/39-4-1663190445mty2mze5mdq0nq.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/39-2-1663190457mty2mze5mdq1nw.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/39-3-1663190457mty2mze5mdq1nw.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/39-4-1663190457mty2mze5mdq1nw.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/39-2-1663190532mty2mze5mduzmg.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/39-3-1663190532mty2mze5mduzmg.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/39-4-1663190532mty2mze5mduzmg.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/39-2-1663190536mty2mze5mduzng.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/39-3-1663190536mty2mze5mduzng.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/39-4-1663190536mty2mze5mduzng.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/39-2-1663190538mty2mze5mduzoa.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/39-3-1663190539mty2mze5mduzoq.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/39-4-1663190539mty2mze5mduzoq.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/39-2-1663190823mty2mze5mdgymw.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/39-3-1663190823mty2mze5mdgymw.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/39-4-1663190824mty2mze5mdgyna.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/39-2-1663190826mty2mze5mdgyng.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/39-3-1663190826mty2mze5mdgyng.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/39-4-1663190826mty2mze5mdgyng.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/39-1663190261.jpg"
+   "/prototipo/anel-palafita-perola-movel-5.jpg"
   ],
   "clipes": [],
   "pedras": [
@@ -1955,7 +1785,7 @@
   "metalTexto": "Prata 925.",
   "tipo": "Anel",
   "colecao": "CinétiKa",
-  "pedra": "",
+  "pedra": "Turmalina ou Topázio",
   "prazo": "7 a 15 dias úteis",
   "resumo": "Eleve-se. Suas ideias, suas crenças. Coloque-as faiscando, iluminando seu caminho para o alto, como a pedra faiscante no Anel Tocha. Coleção Cinétika de Paulo Santoro.",
   "fotoNova": true,
@@ -1971,13 +1801,7 @@
    "/prototipo/anel-tocha-tocha-3.jpg",
    "/prototipo/anel-tocha-tocha-4.jpg",
    "/prototipo/anel-tocha-tocha-5.jpg",
-   "/prototipo/anel-tocha-tocha-6.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/38-anel-tocha-1663189991.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/38-1-1663189659mty2mze4oty1oq.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/38-2-1663189660mty2mze4oty2ma.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/38-3-1663189660mty2mze4oty2ma.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/38-1-1663189761mty2mze4otc2mq.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/38-1663189291.jpg"
+   "/prototipo/anel-tocha-tocha-6.jpg"
   ],
   "clipes": [
    {
@@ -1985,7 +1809,10 @@
     "posicao": 1
    }
   ],
-  "pedras": []
+  "pedras": [
+   "Turmalina",
+   "Topázio"
+  ]
  },
  {
   "id": "36",
@@ -1996,24 +1823,28 @@
   "metalTexto": "Prata 925 – sob encomenda,também em ouro 18kt",
   "tipo": "Anel",
   "colecao": "SOLAR",
-  "pedra": "",
+  "pedra": "Ônix ou Pérola",
   "prazo": "7 a 15 dias úteis",
   "resumo": "1680,00Impressivo em seu design, lúdico no movimento de suas pedras livres: pérola e ônix… Curta em todos os momentos esta joia, desenho de Paulo Santoro para a Coleção SOLAR.",
-  "fotoNova": false,
+  "fotoNova": true,
   "imagens": [
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/36-anel-paralelo-1663116287.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/36-1-1663116342mty2mzexnjm0mg.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/36-2-1663116342mty2mzexnjm0mg.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/36-3-1663116343mty2mzexnjm0mw.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/36-1663115906.jpg"
+   "/prototipo/anel-paralelo-1-anel-paralelo.jpg",
+   "/prototipo/anel-paralelo-4-anel-paralelo.jpg"
   ],
   "clipes": [
    {
     "arquivo": "/prototipo/anel-paralelo-2-paralelo.mp4",
-    "posicao": 0
+    "posicao": 1
+   },
+   {
+    "arquivo": "/prototipo/anel-paralelo-3-paralelo.mp4",
+    "posicao": 2
    }
   ],
-  "pedras": []
+  "pedras": [
+   "Ônix",
+   "Pérola"
+  ]
  },
  {
   "id": "32",
@@ -2029,13 +1860,7 @@
   "resumo": "Vista a Pulseira Fluxos e sinta sua energia circular, potente e sempre renovada. Complemente o conjunto com o leve e esportivo Anel Fluxos. Adquirindo juntos o Anel e a Pulseira Fluxos, formando o par, aproveite um desconto pela compra conjunta! Coleção CinétiKa de Paulo Santoro, 2021.",
   "fotoNova": true,
   "imagens": [
-   "/prototipo/conjunto-fluxos-conjunto-fluxos.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/32-conjunto-fluxos-1665088120.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/32-1-1663009830mty2mzawotgzma.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/32-2-1663009831mty2mzawotgzmq.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/32-3-1663009831mty2mzawotgzmq.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/32-1-1663010109mty2mzaxmdewoq.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/32-1663009518.jpg"
+   "/prototipo/conjunto-fluxos-conjunto-fluxos.jpg"
   ],
   "clipes": [],
   "pedras": []
@@ -2068,13 +1893,7 @@
    "/prototipo/anel-morphus-morphus-2.jpg",
    "/prototipo/anel-morphus-morphus-3.jpg",
    "/prototipo/anel-morphus-morphus-m3.jpg",
-   "/prototipo/anel-morphus-morphus-m5.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/31-anel-morphus-1663007375.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/31-1-1663007501mty2mzawnzuwmq.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/31-2-1663007501mty2mzawnzuwmq.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/31-3-1663007501mty2mzawnzuwmq.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/31-1-1663007526mty2mzawnzuyng.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/31-1663005808.jpg"
+   "/prototipo/anel-morphus-morphus-m5.jpg"
   ],
   "clipes": [],
   "pedras": []
@@ -2113,13 +1932,7 @@
    "/prototipo/anel-perola-movel-perola-movel-1.jpg",
    "/prototipo/anel-perola-movel-perola-movel-2.jpg",
    "/prototipo/anel-perola-movel-perola-movel-4.jpg",
-   "/prototipo/anel-perola-movel-perola-movel-5.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/28-anel-perola-movel-28-1663005692.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/28-2-1663027056mty2mzaynza1ng.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/28-3-1663027056mty2mzaynza1ng.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/28-1-1663027084mty2mzaynza4na.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/10/28-1-1698174670mty5ode3ndy3ma.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/10/28-2-1698174670mty5ode3ndy3ma.jpg"
+   "/prototipo/anel-perola-movel-perola-movel-5.jpg"
   ],
   "clipes": [
    {
@@ -2148,11 +1961,7 @@
    "/prototipo/conjunto-contraste-cjto-contraste-m1.jpg",
    "/prototipo/conjunto-contraste-cjto-contraste-m2.jpg",
    "/prototipo/conjunto-contraste-cjto-contraste-mdreperola.jpg",
-   "/prototipo/conjunto-contraste-conjto-contraste.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/24-conjunto-contraste-1662997637.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/24-1-1662745550mty2mjc0ntu1ma.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/24-2-1662745551mty2mjc0ntu1mq.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/24-1-1662745578mty2mjc0ntu3oa.jpg"
+   "/prototipo/conjunto-contraste-conjto-contraste.jpg"
   ],
   "clipes": [],
   "pedras": [
@@ -2170,19 +1979,17 @@
   "metalTexto": "Ouro 18k polido e texturizado",
   "tipo": "Anel",
   "colecao": "CinétiKa",
-  "pedra": "Olho de tigre",
+  "pedra": "Olho de Tigre",
   "prazo": "10 a 18 dias úteis",
   "resumo": "Tudo na vida são contrastes. Versão em ouro 18k do Anel Contraste, com pedra Olho de Tigre. Disponível o Brinco Contraste na mesma configuração, sob consulta, contate-nos! Coleção SOLAR de Paulo Santoro.",
   "fotoNova": true,
   "imagens": [
    "/prototipo/anel-contraste-ouro18kt-contraste-au.jpg",
-   "/prototipo/anel-contraste-ouro18kt-contraste-dark.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/23-1662744012.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/23-1-1662744488mty2mjc0ndq4oa.jpg"
+   "/prototipo/anel-contraste-ouro18kt-contraste-dark.jpg"
   ],
   "clipes": [],
   "pedras": [
-   "Olho de tigre"
+   "Olho de Tigre"
   ]
  },
  {
@@ -2200,11 +2007,7 @@
   "fotoNova": true,
   "imagens": [
    "/prototipo/conjunto-nebula-cjto-gotas-m1.jpg",
-   "/prototipo/conjunto-nebula-cjto-gotas-m2.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/22-1662743674.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/22-1-1662743928mty2mjc0mzkyoa.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/22-1-1662743956mty2mjc0mzk1ng.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/22-2-1662743956mty2mjc0mzk1ng.jpeg"
+   "/prototipo/conjunto-nebula-cjto-gotas-m2.jpg"
   ],
   "clipes": [],
   "pedras": [
@@ -2220,7 +2023,7 @@
   "metalTexto": "Prata 925 e detalhe em ouro 18k",
   "tipo": "Anel",
   "colecao": "CinétiKa",
-  "pedra": "",
+  "pedra": "Ônix ou Safira",
   "prazo": "7 a 15 dias úteis",
   "resumo": "Anel com personalidade, presença e elegância notáveis, numa forma muito impressiva, com detalhes em ouro na face superior. Design de Paulo Santoro, Coleção CinétiKa Anel Cruzado Metal: Prata 925 e detalhe em ouro 18k Disponível em pedras: turmalina, ônix, zircônia Prazo de Entrega: 7 a 15 dias úteis",
   "fotoNova": true,
@@ -2243,12 +2046,7 @@
    "/prototipo/anel-cruzado-cruzado-7a.jpg",
    "/prototipo/anel-cruzado-cruzado-8.jpg",
    "/prototipo/anel-cruzado-cruzado-9.jpg",
-   "/prototipo/anel-cruzado-cruzado-black.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/21-1662743164.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/10/21-1-1698174351mty5ode3ndm1mq.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/10/21-2-1698174351mty5ode3ndm1mq.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/10/21-3-1698174351mty5ode3ndm1mq.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2023/10/21-4-1698174351mty5ode3ndm1mq.jpg"
+   "/prototipo/anel-cruzado-cruzado-black.jpg"
   ],
   "clipes": [
    {
@@ -2260,7 +2058,10 @@
     "posicao": 1
    }
   ],
-  "pedras": []
+  "pedras": [
+   "Ônix",
+   "Safira"
+  ]
  },
  {
   "id": "19",
@@ -2284,12 +2085,7 @@
    "/prototipo/anel-trelica-ouro18kt-8-whatsapp-image-2021-09-14-at-07-09-14-1.jpg",
    "/prototipo/anel-trelica-ouro18kt-9-whatsapp-image-2021-09-14-at-07-09-14.jpg",
    "/prototipo/anel-trelica-ouro18kt-img-1585.jpg",
-   "/prototipo/anel-trelica-ouro18kt-whatsapp-image-2021-09-14-at-07-09-15.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/19-anel-trelica-1662685271.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/19-1-1662736523mty2mjcznjuymw.jpg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/19-1-1662736575mty2mjcznju3nq.jpeg",
-   "https://www.psantorojoias.com.br/uploads/images/2022/09/19-1-1662736588mty2mjcznju4oa.png",
-   "https://www.psantorojoias.com.br/uploads/images/2022/10/19-1665284785.jpg"
+   "/prototipo/anel-trelica-ouro18kt-whatsapp-image-2021-09-14-at-07-09-15.jpg"
   ],
   "clipes": [
    {
@@ -2316,7 +2112,7 @@
   "metalTexto": "Prata 925, com ônix",
   "tipo": "Anel",
   "colecao": "CinétiKa",
-  "pedra": "Ônix",
+  "pedra": "Ônix ou Pérola",
   "prazo": "7 a 15 dias úteis",
   "resumo": "Anel Anzol, da Coleção CinétiKa: o aro pontilhado e o anzol que prende uma esfera de ônix, livre para balançar a cada gesto. Irmão do Brinco Anzol, com o mesmo convite: puxe, atraia para você. Prata 925 e ônix.",
   "fotoNova": true,
@@ -2325,7 +2121,8 @@
   ],
   "clipes": [],
   "pedras": [
-   "Ônix"
+   "Ônix",
+   "Pérola"
   ]
  }
 ]

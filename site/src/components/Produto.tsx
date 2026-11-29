@@ -43,7 +43,11 @@ export function Galeria({
   let nVideos = 0;
   const itens = todos.filter((it) => it.tipo === "foto" || ++nVideos <= MAX_VIDEOS).slice(0, MAX_QUADROS);
   const [atual, setAtual] = useState(0);
+  // Proporção (largura/altura) de cada foto já carregada. A moldura é 4:5 (0,8): foto perto disso
+  // preenche a moldura; foto deitada ou quadrada entra inteira, sem cortar nem ampliar a peça.
+  const [proporcao, setProporcao] = useState<Record<string, number>>({});
   const item = itens[atual] ?? itens[0];
+  const preenche = item.tipo === "foto" && Math.abs((proporcao[item.src] ?? 0) - 0.8) < 0.1;
 
   return (
     <div className="flex min-w-0 flex-col-reverse gap-4 lg:flex-row">
@@ -75,7 +79,18 @@ export function Galeria({
       <div className="relative w-full min-w-0 flex-1">
         {item.tipo === "foto" ? (
           <div className="relative aspect-[4/5] w-full overflow-hidden bg-superficie">
-            <Image src={item.src} alt={nome} fill priority sizes="(min-width: 1024px) 55vw, 100vw" className="object-cover" />
+            <Image
+              src={item.src}
+              alt={nome}
+              fill
+              priority
+              sizes="(min-width: 1024px) 55vw, 100vw"
+              className={preenche ? "object-cover" : "object-contain"}
+              onLoad={(e) => {
+                const { naturalWidth: w, naturalHeight: h } = e.currentTarget;
+                if (h) setProporcao((p) => ({ ...p, [item.src]: w / h }));
+              }}
+            />
           </div>
         ) : item.video.arquivo ? (
           // Clipe inteiro no quadro (sem cortar as bordas): com o movimento, a peça sai e entra

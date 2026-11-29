@@ -56,6 +56,11 @@ def resumo(desc, nome):
 LADO_MAXIMO = 1600  # px no lado maior: nítido em tela grande, leve para o site
 
 
+# Fotos com lado maior abaixo disso ficam borradas na galeria grande: a ferramenta avisa.
+LADO_MINIMO = 700
+PEQUENAS = []
+
+
 def preparar_foto(origem, destino_sem_ext):
     """Grava uma cópia reduzida da foto (o original fica intacto na pasta do Paulo).
     PNG com transparência continua PNG; o resto vira JPG. Só refaz se o original mudou."""
@@ -167,6 +172,10 @@ def midia_da_pasta(s, arquivos):
                 clipes.append({"arquivo": f"/prototipo/{destino.name}", "posicao": len(novas) + len(clipes)})
             continue
         destino = preparar_foto(arq, PUBLICO / base)
+        # Só avisa das que aparecem: a galeria mostra no máximo 7 quadros
+        with Image.open(destino) as im:
+            if max(im.size) < LADO_MINIMO and len(novas) + len(clipes) < 7:
+                PEQUENAS.append(f"{arq.parent.parent.name} / {arq.parent.name} / {arq.name}   ({im.size[0]} x {im.size[1]} px)")
         novas.append(f"/prototipo/{destino.name}")
     return novas, clipes
 
@@ -213,6 +222,9 @@ def pecas_novas(locais, colecoes, usadas, slugs_existentes):
     return saida
 
 
+GRAFIA_PEDRA = {"onix": "Ônix", "ônix": "Ônix", "lapis-lazuli": "Lápis-lazúli", "lápis lazúli": "Lápis-lazúli", "lapis lazuli": "Lápis-lazúli", "perola": "Pérola", "madreperola": "Madrepérola"}
+
+
 def aplicar_pedras(saida):
     """Opções de pedra de cada peça, da planilha 'Pedras.xlsx' (o Paulo mantém).
     Peça que não está na planilha fica com o texto do site antigo, sem opções para escolher."""
@@ -223,7 +235,9 @@ def aplicar_pedras(saida):
         for l in linhas:
             r = dict(zip(cab, l))
             if r.get("Peça"):
-                opcoes = [o.strip() for o in str(r.get("Pedras (opções)") or "").split(";") if o.strip()]
+                # Separadas por ";" ou "," (as duas formas aparecem na planilha); grafia padronizada
+                brutas = re.split(r"[;,]", str(r.get("Pedras (opções)") or ""))
+                opcoes = [GRAFIA_PEDRA.get(o.strip().lower(), o.strip()) for o in brutas if o.strip()]
                 pedras[str(r["Peça"]).strip()] = (opcoes, str(r.get("Detalhe") or "").strip())
     for p in saida:
         if p["nome"] in pedras:
@@ -273,7 +287,9 @@ def main():
             "prazo": p.get("Prazo de entrega") or "",
             "resumo": renomear(resumo(desc, p["Nome"])),
             "fotoNova": bool(novas),
-            "imagens": novas + imagens,
+            # Decisão do Paulo (29/11/2026): pasta com fotos manda sozinha. As do site antigo só entram
+            # quando a pasta não tem foto, para não repetir a mesma imagem em resolução pior.
+            "imagens": novas or imagens,
             # posicao: lugar do clipe na galeria, contando fotos e clipes da pasta na ordem dos nomes
             "clipes": clipes,
         })
@@ -283,6 +299,17 @@ def main():
 
     SAIDA.parent.mkdir(parents=True, exist_ok=True)
     SAIDA.write_text(json.dumps(saida, ensure_ascii=False, indent=1), encoding="utf-8")
+    # Lista para o Paulo trocar ou tirar da pasta (ou tirar o número, para irem para o fim da fila)
+    aviso = RAIZ / "levantamento" / "Fotos pequenas.txt"
+    linhas_aviso = [
+        f"Fotos que aparecem na galeria mas são pequenas (lado maior abaixo de {LADO_MINIMO} px).",
+        "Na moldura grande elas ficam borradas. Troque por uma maior ou tire da pasta.",
+        "Lista refeita a cada vez que a ferramenta roda.",
+        "",
+        *sorted(PEQUENAS),
+    ]
+    aviso.write_text("\n".join(linhas_aviso) + "\n", encoding="utf-8")
+    print(f"Fotos pequenas na galeria: {len(PEQUENAS)} (lista em {aviso.name})")
     print(f"OK: {len(saida)} peças, {sum(1 for x in saida if x['fotoNova'])} com foto nova -> {SAIDA}")
 
     astorya = exportar_astorya(usadas)
