@@ -2,12 +2,13 @@ import Image from "next/image";
 import Link from "next/link";
 import { colecaoPorNome, CONDICAO_PAGAMENTO, formatarPreco, PARCELAS_MAXIMAS, type Peca } from "@/lib/catalogo";
 import { MENU, SUA_CONTA, SUA_SACOLA } from "@/lib/menu";
+import { precoInicial, temVariosPrecos } from "@/lib/precos";
 
 /** Faixa discreta avisando que é um protótipo. As páginas agora estão todas no menu. */
 export function AvisoPrototipo() {
   return (
     <div className="bg-[#446992] px-4 py-2 text-center text-[11px] tracking-wide text-white">
-      Protótipo · Fase 1 · textos e preços provisórios
+      Protótipo · Fase 1 · textos provisórios
     </div>
   );
 }
@@ -31,7 +32,10 @@ export function CartaoPeca({ peca, proporcao = "aspect-[4/5]", tamanhos }: { pec
           {colecao && <p className="rotulo text-suave">{colecao.nome}</p>}
           <h3 className="mt-1 text-lg font-light">{peca.nome}</h3>
         </div>
-        <p className="shrink-0 text-sm text-suave">{formatarPreco(peca.preco)}</p>
+        <p className="shrink-0 text-right text-sm text-suave">
+          {temVariosPrecos(peca) && <span className="block text-[11px] tracking-wide">a partir de</span>}
+          {formatarPreco(precoInicial(peca))}
+        </p>
       </div>
     </Link>
   );
@@ -53,7 +57,7 @@ export function Preco({ valor }: { valor: number }) {
 export function FaixaConfianca({ pagamento = false }: { pagamento?: boolean }) {
   const todos = [
     ["Design autoral", "Peças criadas por Paulo Santoro"],
-    ["Ouro 18k e Prata 925", "Metais nobres, sob encomenda ou pronta entrega"],
+    ["Ouro 18k, 14k e Prata 925", "Metais nobres, sob encomenda ou pronta entrega"],
     [`Até ${PARCELAS_MAXIMAS}x no cartão`, "Pix, boleto e cartão"],
     ["Frete grátis", "Para todo o Brasil"],
   ];

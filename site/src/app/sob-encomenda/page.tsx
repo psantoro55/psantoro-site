@@ -58,7 +58,7 @@ export default function SobEncomenda() {
               ))}
             </ol>
             <p className="mt-8 max-w-md text-sm font-light leading-relaxed text-suave">
-              Prazo de produção: 10 a 18 dias úteis para ouro 18k e 7 a 15 dias úteis para prata 925, contados a partir
+              Prazo de produção: 10 a 18 dias úteis para ouro (18k ou 14k) e 7 a 15 dias úteis para prata 925, contados a partir
               da confirmação do pagamento, mais o prazo dos Correios.
             </p>
           </div>

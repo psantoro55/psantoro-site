@@ -1,5 +1,6 @@
 import { colecoes, formatarPreco, hrefColecao, imagemDaColecao, PECAS_PRONTAS_ASTORYA, pecas } from "@/lib/catalogo";
 import { normalizar, type ItemBusca } from "@/lib/busca";
+import { precoInicial, temVariosPrecos } from "@/lib/precos";
 
 // Índice da busca do cabeçalho. Não usa nada do pedido, então é gerado uma vez, na publicação.
 export async function GET() {
@@ -13,7 +14,7 @@ export async function GET() {
     })),
     ...pecas.map((p) => ({
       titulo: p.nome,
-      detalhe: [p.colecao.replace("_", " "), formatarPreco(p.preco)].filter(Boolean).join(" · "),
+      detalhe: [p.colecao.replace("_", " "), (temVariosPrecos(p) ? "a partir de " : "") + formatarPreco(precoInicial(p))].filter(Boolean).join(" · "),
       href: `/joias/${p.slug}`,
       imagem: p.imagens[0],
       termos: normalizar(`${p.nome} ${p.colecao} ${p.colecao.replace("_", " ")} ${p.tipo} ${p.metal} ${p.metalTexto} ${p.pedra}`),

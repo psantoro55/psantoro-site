@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import type { Video } from "@/data/videos";
+import type { PrecoMetal } from "@/lib/precos";
 import { linkWhatsApp } from "@/lib/contato";
 import { VideoLocal } from "./VideoLocal";
 import { VideoYoutube } from "./VideoYoutube";
@@ -106,28 +107,42 @@ export function Galeria({
   );
 }
 
-/** Escolha de metal e tamanho (visual; a compra será ligada à Nuvemshop na Fase 3). */
+const brl = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL" });
+
+/** Preço, metal, pedra e tamanho (visual; a compra será ligada à Nuvemshop na Fase 3).
+ *  Peça de ouro: 18k e 14k lado a lado, cada um com seu preço; o preço grande é o do metal escolhido. */
 export function Opcoes({
-  metal,
+  precos,
+  condicao,
   outroMetal,
   anel,
   pedras = [],
   nome,
 }: {
-  metal: string;
+  precos: PrecoMetal[];
+  condicao: string;
   outroMetal?: string;
   anel: boolean;
   pedras?: string[];
   nome?: string;
 }) {
-  const metais = [metal, outroMetal].filter(Boolean) as string[];
+  const metais = [...precos.map((p) => p.rotulo), ...(outroMetal ? [outroMetal] : [])];
   const [m, setM] = useState(metais[0]);
+  const escolhido = precos.find((p) => p.rotulo === m) ?? precos[0];
   const [t, setT] = useState<string | null>(null);
   const [pd, setPd] = useState<string | null>(null);
   // Pedras de preço próximo, escolhidas pelo Paulo; outra pedra é conversa à parte, pelo WhatsApp.
   const outraPedra = nome ? linkWhatsApp(`Olá! Gostaria de saber sobre o ${nome} com outra pedra.`) : null;
   return (
-    <div className="space-y-8">
+    <div className="space-y-10">
+      <div>
+        <p className="text-2xl font-light">{brl.format(escolhido.valor)}</p>
+        <p className="mt-1 text-sm text-suave">
+          {precos.length > 1 && <>Em {escolhido.rotulo.toLowerCase()} · </>}
+          {condicao}
+        </p>
+      </div>
+      <div className="space-y-8">
       {pedras.length > 0 && (
         <fieldset>
           {pedras.length > 1 && (
@@ -170,8 +185,12 @@ export function Opcoes({
               aria-pressed={m === x}
               className={`border px-4 py-3 text-sm font-light transition-colors ${m === x ? "border-destaque bg-destaque/10" : "border-linha text-suave hover:border-destaque"}`}
             >
-              {x === "Ouro" ? "Ouro 18k" : x === "Prata" ? "Prata 925" : x}
-              {x === outroMetal && <span className="ml-2 text-xs text-suave">sob consulta</span>}
+              {x === "Ouro" ? "Ouro 18k" : x}
+              {x === outroMetal ? (
+                <span className="ml-2 text-xs text-suave">sob consulta</span>
+              ) : (
+                precos.length > 1 && <span className="ml-2 text-xs text-suave">{brl.format(precos.find((p) => p.rotulo === x)!.valor)}</span>
+              )}
             </button>
           ))}
         </div>
@@ -197,6 +216,7 @@ export function Opcoes({
           </div>
         </fieldset>
       )}
+      </div>
     </div>
   );
 }

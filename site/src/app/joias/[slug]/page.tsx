@@ -1,10 +1,11 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Cabecalho } from "@/components/Cabecalho";
-import { AvisoPrototipo, CartaoPeca, FaixaConfianca, Preco, Rodape } from "@/components/Blocos";
+import { AvisoPrototipo, CartaoPeca, FaixaConfianca, Rodape } from "@/components/Blocos";
 import { Galeria, Opcoes } from "@/components/Produto";
 import { videosDaPeca } from "@/data/videos";
-import { colecaoPorNome, pecaPorSlug, pecas, pecasDaColecao, tambemEmOuro } from "@/lib/catalogo";
+import { colecaoPorNome, CONDICAO_PAGAMENTO, pecaPorSlug, pecas, pecasDaColecao, tambemEmOuro } from "@/lib/catalogo";
+import { precosDaPeca } from "@/lib/precos";
 
 // Protótipo: página pode bloquear na navegação. Na Fase 3 o conteúdo dinâmico
 // (preço e estoque vindos da Nuvemshop) ficará dentro de <Suspense>.
@@ -22,7 +23,8 @@ export default async function PaginaProduto({ params }: { params: Promise<{ slug
   const colecao = colecaoPorNome(peca.colecao);
   const relacionadas = pecasDaColecao(peca.colecao).filter((p) => p.slug !== peca.slug).slice(0, 3);
   const detalhes = [
-    ["Metal", peca.metalTexto || peca.metal],
+    // Peça de ouro sai em 18k ou 14k: o texto da planilha só fala do 18k
+    ["Metal", peca.metal === "Ouro" ? (peca.metalTexto || "Ouro").replace(/18\s*kt?/i, "18k ou 14k") : peca.metalTexto || peca.metal],
     ["Pedra", peca.pedra],
     ["Prazo", peca.prazo],
     ["Coleção", peca.colecao],
@@ -45,11 +47,14 @@ export default async function PaginaProduto({ params }: { params: Promise<{ slug
           {colecao && <p className="rotulo mt-3 text-destaque">Coleção {colecao.nome}</p>}
 
           <div className="mt-8">
-            <Preco valor={peca.preco} />
-          </div>
-
-          <div className="mt-10">
-            <Opcoes metal={peca.metal} outroMetal={tambemEmOuro(peca) ? "Ouro" : undefined} anel={peca.tipo === "Anel"} pedras={peca.pedras} nome={peca.nome} />
+            <Opcoes
+              precos={precosDaPeca(peca)}
+              condicao={CONDICAO_PAGAMENTO}
+              outroMetal={tambemEmOuro(peca) ? "Ouro" : undefined}
+              anel={peca.tipo === "Anel"}
+              pedras={peca.pedras}
+              nome={peca.nome}
+            />
           </div>
 
           <div className="mt-10 grid gap-3">

@@ -3,9 +3,10 @@
 import { useMemo, useState } from "react";
 import { CartaoPeca } from "./Blocos";
 import type { Peca } from "@/lib/catalogo";
+import { precoInicial } from "@/lib/precos";
 
 const METAIS = [
-  { valor: "Ouro", rotulo: "Ouro 18k" },
+  { valor: "Ouro", rotulo: "Ouro" },
   { valor: "Prata", rotulo: "Prata 925" },
 ];
 const FAIXAS = [
@@ -66,12 +67,12 @@ export function Catalogo({ pecas, colecoes, entreFiltrosEFotos }: { pecas: Peca[
       if (f.colecao && p.colecao !== f.colecao) return false;
       if (f.faixa !== null) {
         const { min, max } = FAIXAS[f.faixa];
-        if (p.preco < min || p.preco >= max) return false;
+        if (precoInicial(p) < min || precoInicial(p) >= max) return false;
       }
       return true;
     });
-    if (ordem === "menor") return [...r].sort((a, b) => a.preco - b.preco);
-    if (ordem === "maior") return [...r].sort((a, b) => b.preco - a.preco);
+    if (ordem === "menor") return [...r].sort((a, b) => precoInicial(a) - precoInicial(b));
+    if (ordem === "maior") return [...r].sort((a, b) => precoInicial(b) - precoInicial(a));
     return [...r].sort((a, b) => Number(b.fotoNova) - Number(a.fotoNova));
   }, [pecas, f, ordem]);
 

@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { linkWhatsApp } from "@/lib/contato";
 
-const METAIS = ["Ouro 18k", "Prata 925"];
+const METAIS = ["Ouro 18k", "Ouro 14k", "Prata 925"];
 
 const campo =
   "w-full border border-linha bg-transparent px-4 py-3 font-light text-texto outline-none transition-colors placeholder:text-suave/70 focus:border-destaque";
