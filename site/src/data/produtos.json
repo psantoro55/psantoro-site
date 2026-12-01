@@ -1143,17 +1143,10 @@
    "/prototipo/anel-cidades-1-anel-cidades-1.jpg",
    "/prototipo/anel-cidades-2-cidades.jpg",
    "/prototipo/anel-cidades-3-cidades-4.jpg",
+   "/prototipo/anel-cidades-4-cidades.jpg",
    "/prototipo/anel-cidades-5-cidades.jpg",
    "/prototipo/anel-cidades-6-cidades.jpg",
-   "/prototipo/anel-cidades-6c73bdad-6260-45f0-856e-958efd00ade1.jpg",
-   "/prototipo/anel-cidades-7-cidades-5.jpg",
-   "/prototipo/anel-cidades-anel-cidades.jpg",
-   "/prototipo/anel-cidades-cidades-1.jpg",
-   "/prototipo/anel-cidades-cidades-2.jpg",
-   "/prototipo/anel-cidades-cidades-3.jpg",
-   "/prototipo/anel-cidades-cidades-6.jpg",
-   "/prototipo/anel-cidades-cidades-au.jpg",
-   "/prototipo/anel-cidades-whatsapp-image-2026-10-06-at-17-35-15-2.jpg"
+   "/prototipo/anel-cidades-7-cidades-5.jpg"
   ],
   "clipes": [],
   "pedras": [
@@ -1372,7 +1365,7 @@
   "slug": "anel-fe",
   "nome": "Anel Fé",
   "preco": 1780,
-  "metal": "Ouro",
+  "metal": "Prata",
   "metalTexto": "Prata 925 – disponível em ouro 18kt, sob encomenda",
   "tipo": "Anel",
   "colecao": "SOLAR",
@@ -1571,14 +1564,10 @@
   "resumo": "Uma peça leve, vazada, quase transparente. Há nela uma pedra livre, completamente solta. As joias exaltam nossa personalidade. Há sempre algo por trás de cada peça, algo em comum com o que nos destaca. Coleção CinétiKa de Paulo Santoro.",
   "fotoNova": true,
   "imagens": [
-   "/prototipo/anel-vetorial-vetoriai-1a.jpg",
+   "/prototipo/anel-vetorial-1-vetorial-1-qdo.jpg",
    "/prototipo/anel-vetorial-vetoriai-3a.jpg",
-   "/prototipo/anel-vetorial-vetorial-1-qdo.jpg",
-   "/prototipo/anel-vetorial-vetorial-1.jpg",
    "/prototipo/anel-vetorial-vetorial-2-qdo.jpg",
-   "/prototipo/anel-vetorial-vetorial-2.jpg",
-   "/prototipo/anel-vetorial-vetorial-3-qdo.jpg",
-   "/prototipo/anel-vetorial-vetorial-3.jpg"
+   "/prototipo/anel-vetorial-vetorial-3-qdo.jpg"
   ],
   "clipes": [],
   "pedras": [
@@ -1808,7 +1797,7 @@
   "slug": "anel-paralelo",
   "nome": "Anel Paralelo",
   "preco": 2100,
-  "metal": "Ouro",
+  "metal": "Prata",
   "metalTexto": "Prata 925 – sob encomenda,também em ouro 18kt",
   "tipo": "Anel",
   "colecao": "SOLAR",
@@ -1980,7 +1969,7 @@
   "slug": "anel-cruzado",
   "nome": "Anel Cruzado",
   "preco": 2950,
-  "metal": "Ouro",
+  "metal": "Prata",
   "metalTexto": "Prata 925 e detalhe em ouro 18k",
   "tipo": "Anel",
   "colecao": "CinétiKa",

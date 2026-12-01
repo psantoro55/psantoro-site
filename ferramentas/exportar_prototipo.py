@@ -282,7 +282,9 @@ def main():
             "slug": s,
             "nome": renomear(p["Nome"].replace("\xa0", " ").strip()),
             "preco": p["Preço (R$)"],
-            "metal": p.get("Metal (detectado)") or "",
+            # O texto do metal manda: "Prata 925 ... também em ouro" ou "Prata com detalhe em ouro"
+            # é peça de prata (a detecção antiga marcava como ouro e o site mostrava preço 14k)
+            "metal": "Prata" if str(p.get("Metal (texto)") or "").strip().lower().startswith("prata") else (p.get("Metal (detectado)") or ""),
             "metalTexto": p.get("Metal (texto)") or "",
             "tipo": p.get("Tipo (detectado)") or "Outros",
             "colecao": colecoes.get(pasta) or colecoes.get(renomear(pasta)) or p.get("Coleção (detectada)") or "",
