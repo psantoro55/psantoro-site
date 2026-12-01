@@ -23,8 +23,8 @@ SAIDA = RAIZ / "levantamento" / "Nuvemshop - importar produtos.csv"
 MARCA = "PSantoro Joias"
 TAMANHOS = ["P", "M", "G", "GG"]  # igual a site/src/lib/tamanhos.ts
 TIPO_PLURAL = {"Anel": "Anéis", "Brinco": "Brincos", "Conjunto": "Conjuntos", "Pingente": "Pingentes", "Pulseira": "Pulseiras"}
-# Embalagem de envio (Paulo, 01/12/2026): caixa padrão 7 x 19 x 28 cm, 0,3 kg com a joia
-PESO_KG, ALTURA, LARGURA, COMPRIMENTO = "0.30", "7", "19", "28"
+# Embalagem de envio (Paulo, 01/12/2026): caixa 7 x 12 x 28 cm (a mais usada, frete menor), 0,3 kg com a joia
+PESO_KG, ALTURA, LARGURA, COMPRIMENTO = "0.30", "7", "12", "28"
 
 
 def preco(v):
