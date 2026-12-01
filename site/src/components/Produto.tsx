@@ -6,6 +6,7 @@ import { useState } from "react";
 import type { Video } from "@/data/videos";
 import type { PrecoMetal } from "@/lib/precos";
 import { linkWhatsApp } from "@/lib/contato";
+import { FAIXAS_ANEL } from "@/lib/tamanhos";
 import { VideoLocal } from "./VideoLocal";
 import { VideoYoutube } from "./VideoYoutube";
 
@@ -201,19 +202,39 @@ export function Opcoes({
             <legend className="rotulo text-suave">Tamanho</legend>
             <Link href="/guia-de-tamanhos" className="text-xs text-suave underline underline-offset-4 hover:text-texto">Guia de tamanhos</Link>
           </div>
-          <div className="mt-3 flex flex-wrap gap-2">
-            {["12", "14", "16", "18", "20", "22", "24"].map((x) => (
+          <div className="mt-3 grid grid-cols-4 gap-2">
+            {FAIXAS_ANEL.map((x) => (
               <button
-                key={x}
+                key={x.tamanho}
                 type="button"
-                onClick={() => setT(x)}
-                aria-pressed={t === x}
-                className={`h-11 w-11 border text-sm font-light transition-colors ${t === x ? "border-destaque bg-destaque/10" : "border-linha text-suave hover:border-destaque"}`}
+                onClick={() => setT(x.tamanho)}
+                aria-pressed={t === x.tamanho}
+                className={`border px-2 py-3 text-sm font-light transition-colors ${t === x.tamanho ? "border-destaque bg-destaque/10" : "border-linha text-suave hover:border-destaque"}`}
               >
-                {x}
+                {x.tamanho}
+                <span className="mt-1 block text-[11px] text-suave">aro {x.aros}</span>
               </button>
             ))}
           </div>
+          {/* Quadro do site antigo: medida no nó do dedo e aro correspondente na aneleira */}
+          <table className="mt-4 w-full text-left text-xs font-light text-suave">
+            <thead>
+              <tr className="border-b border-linha">
+                <th scope="col" className="py-2 font-light">Tamanho</th>
+                <th scope="col" className="py-2 font-light">No nó do dedo</th>
+                <th scope="col" className="py-2 font-light">Aneleira</th>
+              </tr>
+            </thead>
+            <tbody>
+              {FAIXAS_ANEL.map((x) => (
+                <tr key={x.tamanho} className={`border-b border-linha ${t === x.tamanho ? "text-texto" : ""}`}>
+                  <td className="py-2">{x.tamanho}</td>
+                  <td className="py-2">{x.dedo}</td>
+                  <td className="py-2">{x.aros}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
         </fieldset>
       )}
       </div>

@@ -228,6 +228,11 @@ def pecas_novas(locais, colecoes, usadas, slugs_existentes):
 GRAFIA_PEDRA = {"onix": "Ônix", "ônix": "Ônix", "lapis-lazuli": "Lápis-lazúli", "lápis lazúli": "Lápis-lazúli", "lapis lazuli": "Lápis-lazúli", "perola": "Pérola", "madreperola": "Madrepérola"}
 
 
+def sem_ano(nome):
+    """Nome para casar as planilhas, sem ano solto (o Paulo tirou o "2023" do Anel Tocha em 01/12/2026)."""
+    return re.sub(r"\s+(?:19|20)\d\d(?!\d)", "", str(nome)).strip()
+
+
 def aplicar_pedras(saida):
     """Opções de pedra de cada peça, da planilha 'Pedras.xlsx' (o Paulo mantém).
     Peça que não está na planilha fica com o texto do site antigo, sem opções para escolher."""
@@ -241,10 +246,10 @@ def aplicar_pedras(saida):
                 # Separadas por ";" ou "," (as duas formas aparecem na planilha); grafia padronizada
                 brutas = re.split(r"[;,]", str(r.get("Pedras (opções)") or ""))
                 opcoes = [GRAFIA_PEDRA.get(o.strip().lower(), o.strip()) for o in brutas if o.strip()]
-                pedras[str(r["Peça"]).strip()] = (opcoes, str(r.get("Detalhe") or "").strip())
+                pedras[sem_ano(r["Peça"])] = (opcoes, str(r.get("Detalhe") or "").strip())
     for p in saida:
-        if p["nome"] in pedras:
-            opcoes, detalhe = pedras[p["nome"]]
+        if sem_ano(p["nome"]) in pedras:
+            opcoes, detalhe = pedras[sem_ano(p["nome"])]
             p["pedras"] = opcoes
             p["pedra"] = (" ou ".join(opcoes) + (f", {detalhe}" if detalhe and opcoes else "")) if opcoes else ""
         else:

@@ -19,7 +19,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 PRODUTOS = RAIZ / "site" / "src" / "data" / "produtos.json"
 SAIDA = RAIZ / "levantamento" / "Carga Nuvemshop (revisão).xlsx"
 FATOR_14K = 0.775  # igual a site/src/lib/precos.ts
-TAMANHOS_ANEL = "12 a 24 (a confirmar)"
+TAMANHOS_ANEL = "P / M / G / GG"  # decisão do Paulo, 01/12/2026 (quadro em site/src/lib/tamanhos.ts)
 
 # Sufixos que só dizem o metal: tirados para achar o "nome da joia"
 SUFIXO_METAL = re.compile(r"\s*(?:[-,]\s*)?(?:em\s+)?ouro\s*(?:branco|18\s*kt?)\s*$", re.I)
@@ -54,13 +54,14 @@ def main():
         prata = next((p for p in grupo if p["metal"] == "Prata"), None)
         ouro = next((p for p in grupo if p["metal"] == "Ouro"), None)
         base = prata or ouro
+        # Decisões do Paulo em 01/12/2026 viram nota (sem amarelo); amarelo fica só para dúvida nova
         obs = []
         if ouro and re.search(r"branco", ouro["nome"] + ouro["metalTexto"], re.I):
-            obs.append("Ouro BRANCO: variante 'Ouro branco 18k / 14k'?")
-        if prata and not ouro and re.search(r"ouro", prata["metalTexto"] + " " + prata["resumo"], re.I):
-            obs.append("Texto fala em ouro: incluir ouro com preço próprio?")
+            obs.append("Decidido: o ouro é OURO BRANCO (opções 'Ouro branco 18k' e 'Ouro branco 14k')")
+        if prata and not ouro and re.search(r"ouro", prata["metalTexto"], re.I):
+            obs.append("Decidido: só prata; o texto cita o detalhe em ouro 14k")
         if base["colecao"] == "Astorya":
-            obs.append("Astorya: fica fora da loja até o lançamento")
+            obs.append("Decidido: Astorya fica fora da loja até o lançamento")
         if len(grupo) > 2:
             obs.append(f"{len(grupo)} peças com o mesmo nome: conferir")
         pedras = sorted({x for p in grupo for x in p["pedras"]})
@@ -98,7 +99,7 @@ def main():
             c.alignment = Alignment(wrap_text=True, vertical="top")
             if isinstance(c.value, (int, float)):
                 c.number_format = '#,##0.00'
-        if linha[10].value:
+        if linha[10].value and "Decidido" not in str(linha[10].value):
             linha[10].fill = PatternFill("solid", fgColor="FFF2CC")
     ws.freeze_panes = "B2"
     ws.auto_filter.ref = ws.dimensions
@@ -114,7 +115,9 @@ def main():
         "arredondado para cima ao múltiplo de R$ 5. Pode corrigir qualquer preço direto na célula.",
         "",
         "Observações em amarelo: pontos para você decidir.",
-        "Tamanhos de anel: hoje o site mostra 12 a 24, só números pares. Confirme a faixa real.",
+        "Tamanhos de anel: P / M / G / GG (quadro do site antigo, também na página Guia de tamanhos).",
+        "Decidido em 01/12/2026: ouro branco vira opção; Tocha sem '2023' (junta prata e ouro branco);",
+        "Fé e Paralelo só prata; Cruzado só prata, com detalhe em ouro 14k; Astorya fora da loja por ora.",
         "Pedras: não mudam o preço (uma opção para o cliente escolher).",
         "",
         "Pode editar nomes, preços, 'Vai para a loja?' e observações. Depois me avise:",

@@ -151,6 +151,4 @@ export function formatarPreco(valor: number) {
 export const PARCELAS_MAXIMAS = 10;
 export const CONDICAO_PAGAMENTO = `Em até ${PARCELAS_MAXIMAS}x no cartão · Pix e boleto`;
 
-export function tambemEmOuro(p: Peca) {
-  return p.metal === "Prata" && /ouro/i.test(p.metalTexto + " " + p.resumo);
-}
+

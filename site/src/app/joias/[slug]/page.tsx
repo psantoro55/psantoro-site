@@ -4,7 +4,7 @@ import { Cabecalho } from "@/components/Cabecalho";
 import { AvisoPrototipo, CartaoPeca, FaixaConfianca, Rodape } from "@/components/Blocos";
 import { Galeria, Opcoes } from "@/components/Produto";
 import { videosDaPeca } from "@/data/videos";
-import { colecaoPorNome, CONDICAO_PAGAMENTO, pecaPorSlug, pecas, pecasDaColecao, tambemEmOuro } from "@/lib/catalogo";
+import { colecaoPorNome, CONDICAO_PAGAMENTO, pecaPorSlug, pecas, pecasDaColecao } from "@/lib/catalogo";
 import { precosDaPeca } from "@/lib/precos";
 
 // Protótipo: página pode bloquear na navegação. Na Fase 3 o conteúdo dinâmico
@@ -27,8 +27,8 @@ export default async function PaginaProduto({ params }: { params: Promise<{ slug
   const aqui = daColecao.findIndex((p) => p.slug === peca.slug);
   const relacionadas = [...daColecao.slice(aqui + 1), ...daColecao.slice(0, Math.max(aqui, 0))].slice(0, 3);
   const detalhes = [
-    // Peça de ouro sai em 18k ou 14k: o texto da planilha só fala do 18k
-    ["Metal", peca.metal === "Ouro" ? (peca.metalTexto || "Ouro").replace(/18\s*kt?/i, "18k ou 14k") : peca.metalTexto || peca.metal],
+    // O Paulo já escreve na planilha "Ouro 14kt e 18kt" (01/12/2026)
+    ["Metal", (peca.metalTexto || peca.metal).replace(/(\d+)\s*kt\b/gi, "$1k").replace(/\.$/, "")],
     ["Pedra", peca.pedra],
     ["Prazo", peca.prazo],
     ["Coleção", peca.colecao],
@@ -54,7 +54,6 @@ export default async function PaginaProduto({ params }: { params: Promise<{ slug
             <Opcoes
               precos={precosDaPeca(peca)}
               condicao={CONDICAO_PAGAMENTO}
-              outroMetal={tambemEmOuro(peca) ? "Ouro" : undefined}
               anel={peca.tipo === "Anel"}
               pedras={peca.pedras}
               nome={peca.nome}

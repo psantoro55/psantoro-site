@@ -3,13 +3,11 @@ import { Cabecalho } from "@/components/Cabecalho";
 import { AvisoPrototipo, Rodape } from "@/components/Blocos";
 import { linkWhatsApp } from "@/lib/contato";
 import { titulo } from "@/lib/menu";
+import { AROS, FAIXAS_ANEL } from "@/lib/tamanhos";
 
 export const metadata = { title: titulo("Guia de tamanhos de anel") };
 
-// Numeração brasileira de aro: circunferência interna ≈ 40 + aro, em milímetros.
-// Diâmetro = circunferência ÷ π. CONFERIR com a aneleira do ateliê antes do lançamento.
-const AROS = Array.from({ length: 19 }, (_, i) => 10 + i);
-const mm = (n: number) => n.toLocaleString("pt-BR", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+// Tabelas do site antigo (Políticas, "Como comprar"), enviadas pelo Paulo em 01/12/2026: ver lib/tamanhos.ts.
 
 const COMO = [
   {
@@ -20,12 +18,12 @@ const COMO = [
   {
     titulo: "Com um anel que já serve",
     texto:
-      "Escolha um anel que sirva bem no dedo certo. Meça com uma régua o diâmetro interno, de borda a borda por dentro, em milímetros, e procure o valor na coluna do diâmetro.",
+      "Escolha um anel que sirva bem no dedo certo. Meça com uma régua o diâmetro interno, de borda a borda por dentro, e procure o valor na coluna do diâmetro.",
   },
   {
-    titulo: "Com uma tira de papel",
+    titulo: "Com um barbante ou fio",
     texto:
-      "Corte uma tira fina de papel, sem elástico. Passe em volta da base do dedo, sem apertar, e marque onde as pontas se encontram. Abra a tira, meça da ponta até a marca em milímetros e procure o valor na coluna da circunferência.",
+      "Dê uma volta no dedo com um barbante, linha ou outro fio que não estique, e marque no fio a medida exata da volta. Estenda o fio sobre uma régua e leia o comprimento em milímetros. Diminua 40: o resultado é o seu aro. Exemplo: mediu 56 mm, 56 − 40 = aro 16.",
   },
 ];
 
@@ -62,21 +60,44 @@ export default function GuiaDeTamanhos() {
 
         <div className="mt-16 grid gap-14 md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] md:gap-20">
           <section aria-labelledby="tabela">
-            <h2 id="tabela" className="text-3xl font-light">Tabela de aros</h2>
+            <h2 id="faixas" className="text-3xl font-light">P, M, G e GG</h2>
+            <p className="mt-3 text-sm font-light leading-relaxed text-suave">
+              Na página de cada anel você escolhe uma destas faixas. A medida é a volta no nó do dedo.
+            </p>
+            <table className="mt-6 w-full text-left text-sm font-light">
+              <thead className="text-suave">
+                <tr className="border-b border-linha">
+                  <th scope="col" className="py-3 font-light">Tamanho</th>
+                  <th scope="col" className="py-3 font-light">No nó do dedo</th>
+                  <th scope="col" className="py-3 font-light">Aneleira</th>
+                </tr>
+              </thead>
+              <tbody>
+                {FAIXAS_ANEL.map((x) => (
+                  <tr key={x.tamanho} className="border-b border-linha">
+                    <td className="py-2.5 text-texto">{x.tamanho}</td>
+                    <td className="py-2.5">{x.dedo}</td>
+                    <td className="py-2.5">aro {x.aros}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+
+            <h2 id="tabela" className="mt-14 text-3xl font-light">Tabela de aros</h2>
             <table className="mt-6 w-full text-left text-sm font-light">
               <thead className="text-suave">
                 <tr className="border-b border-linha">
                   <th scope="col" className="py-3 font-light">Aro</th>
-                  <th scope="col" className="py-3 font-light">Diâmetro interno</th>
-                  <th scope="col" className="py-3 font-light">Circunferência</th>
+                  <th scope="col" className="py-3 font-light">Diâmetro</th>
+                  <th scope="col" className="py-3 font-light">Medida da fita</th>
                 </tr>
               </thead>
               <tbody>
                 {AROS.map((a) => (
-                  <tr key={a} className="border-b border-linha">
-                    <td className="py-2.5 text-texto">{a}</td>
-                    <td className="py-2.5">{mm((40 + a) / Math.PI)} mm</td>
-                    <td className="py-2.5">{40 + a} mm</td>
+                  <tr key={a.aro} className="border-b border-linha">
+                    <td className="py-2.5 text-texto">{a.aro}</td>
+                    <td className="py-2.5">{a.diametro} cm</td>
+                    <td className="py-2.5">{a.fita} cm</td>
                   </tr>
                 ))}
               </tbody>

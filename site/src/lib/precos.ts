@@ -11,11 +11,13 @@ export const paraCima5 = (v: number) => Math.ceil(v / 5) * 5;
 export type PrecoMetal = { metal: string; rotulo: string; valor: number };
 
 /** Preços de uma peça, um por metal. Peça de ouro: 18k (preço da planilha) e 14k (calculado). */
-export function precosDaPeca(p: { metal: string; preco: number }): PrecoMetal[] {
+export function precosDaPeca(p: { metal: string; preco: number; metalTexto?: string }): PrecoMetal[] {
   if (p.metal === "Ouro") {
+    // Meridianos e Tocha também saem em ouro branco, 18k ou 14k (Paulo, 01/12/2026)
+    const ouro = /branco/i.test(p.metalTexto ?? "") ? "Ouro branco" : "Ouro";
     return [
-      { metal: "Ouro 18k", rotulo: "Ouro 18k", valor: p.preco },
-      { metal: "Ouro 14k", rotulo: "Ouro 14k", valor: paraCima5(p.preco * FATOR_14K) },
+      { metal: `${ouro} 18k`, rotulo: `${ouro} 18k`, valor: p.preco },
+      { metal: `${ouro} 14k`, rotulo: `${ouro} 14k`, valor: paraCima5(p.preco * FATOR_14K) },
     ];
   }
   return [{ metal: p.metal, rotulo: p.metal === "Prata" ? "Prata 925" : p.metal, valor: p.preco }];
