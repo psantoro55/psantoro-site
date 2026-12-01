@@ -48,6 +48,8 @@ def slug(texto):
 def resumo(desc, nome):
     """Primeiras frases da descrição, sem o bloco técnico ("Detalhes:")."""
     texto = re.split(r"\bDetalhes\b:?", desc)[0]
+    # Alguns textos não têm "Detalhes", e o bloco técnico começa direto numa linha com "Metal:" (Anel Cruzado)
+    texto = re.split(r"\n[^\n]*\bMetal:", texto)[0]
     linhas = [l.strip() for l in texto.split("\n") if l.strip()]
     linhas = [l for l in linhas if l.replace("\xa0", " ").strip().lower() != nome.lower()]
     return " ".join(linhas)[:400]
