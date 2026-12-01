@@ -22,9 +22,9 @@ export default function Joias() {
         <h1 className="text-5xl font-light lg:text-7xl" aria-label="Vitrine Virtual">VitrineVirtual</h1>
         <p className="mt-5 max-w-xl font-light leading-relaxed text-suave">
           Monte sua vitrine do jeito que quiser: combine tipo de peça, metal, coleção e faixa de preço. Para conhecer a
-          história de cada peça, visite as{" "}
+          história de cada peça, visite{" "}
           <Link href="/colecoes" className="text-texto underline decoration-linha underline-offset-4 hover:decoration-destaque">
-            ColeçõesTemáticas
+            ConheçaColeções
           </Link>
           .
         </p>

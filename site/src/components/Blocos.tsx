@@ -90,11 +90,11 @@ export function Rodape() {
           <Image src="/marca/logo-psantoro-branco.png" alt="PSantoro" width={471} height={342} className="hidden h-11 w-auto [.tema-escuro_&]:block" />
           <Image src="/marca/logo-psantoro-preto.png" alt="PSantoro" width={471} height={342} className="h-11 w-auto [.tema-escuro_&]:hidden" />
           <p className="mt-6 max-w-xs text-sm font-light leading-relaxed text-suave">
-            Joias autorais em ouro 18k e prata 925, organizadas em coleções temáticas.
+            Joias autorais em ouro 18k, ouro 14k e prata 925, organizadas em coleções temáticas.
           </p>
         </div>
         {[
-          ["Loja", ["VitrineVirtual", "ColeçõesTemáticas", "EmBreve…", "SobEncomenda", "SuaConta", "SuaSacola"]],
+          ["Loja", ["ConheçaColeções", "VitrineVirtual", "EmBreve…", "SobEncomenda", "SuaConta", "SuaSacola"]],
           ["A marca", ["NossaProposta", "Instagram"]],
           ["Ajuda", ["Guia de tamanhos", "Como comprar", "Pagamento", "Frete e prazos", "Trocas e devoluções", "Privacidade"]],
         ].map(([titulo, links]) => (

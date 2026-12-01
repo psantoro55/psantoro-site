@@ -21,7 +21,11 @@ export default async function PaginaProduto({ params }: { params: Promise<{ slug
   if (!peca) notFound();
 
   const colecao = colecaoPorNome(peca.colecao);
-  const relacionadas = pecasDaColecao(peca.colecao).filter((p) => p.slug !== peca.slug).slice(0, 3);
+  // "Da mesma coleção": as 3 peças que vêm logo depois desta na coleção, voltando ao começo no fim.
+  // Assim cada página indica peças diferentes (pedido do Paulo, 01/12/2026), sempre as mesmas por página.
+  const daColecao = pecasDaColecao(peca.colecao);
+  const aqui = daColecao.findIndex((p) => p.slug === peca.slug);
+  const relacionadas = [...daColecao.slice(aqui + 1), ...daColecao.slice(0, Math.max(aqui, 0))].slice(0, 3);
   const detalhes = [
     // Peça de ouro sai em 18k ou 14k: o texto da planilha só fala do 18k
     ["Metal", peca.metal === "Ouro" ? (peca.metalTexto || "Ouro").replace(/18\s*kt?/i, "18k ou 14k") : peca.metalTexto || peca.metal],

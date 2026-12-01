@@ -7,8 +7,8 @@ export function SeletorColecoes({ atual }: { atual: string }) {
     <nav aria-label="Coleções temáticas" className="border-b border-linha">
       <ul className="sem-barra mx-auto flex max-w-[1440px] items-center gap-8 overflow-x-auto px-4 py-4 sm:px-8 lg:px-12">
         <li className="shrink-0">
-          <Link href="/colecoes" aria-label="Coleções Temáticas" className="text-sm font-light text-suave transition-colors hover:text-texto">
-            ColeçõesTemáticas
+          <Link href="/colecoes" aria-label="Conheça Coleções" className="text-sm font-light text-suave transition-colors hover:text-texto">
+            ConheçaColeções
           </Link>
         </li>
         {colecoes.map((c) => (

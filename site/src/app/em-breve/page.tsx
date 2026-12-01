@@ -133,7 +133,7 @@ export default function EmBreve() {
         <div className="mx-auto flex max-w-[1440px] flex-wrap items-baseline justify-between gap-6 px-4 py-14 sm:px-8 lg:px-12">
           <p className="serifa text-2xl font-light">Enquanto Astorya não chega, conheça as coleções atuais.</p>
           <Link href="/colecoes" className="text-sm font-light underline decoration-linha underline-offset-4 hover:decoration-destaque">
-            Ver as ColeçõesTemáticas
+            ConheçaColeções
           </Link>
         </div>
       </section>

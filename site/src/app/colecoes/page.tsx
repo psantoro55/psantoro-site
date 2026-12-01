@@ -5,7 +5,7 @@ import { AvisoPrototipo, FaixaConfianca, Rodape } from "@/components/Blocos";
 import { colecoes, hrefColecao, imagemDaColecao, pecasDaColecao } from "@/lib/catalogo";
 import { titulo } from "@/lib/menu";
 
-export const metadata = { title: titulo("Coleções Temáticas") };
+export const metadata = { title: titulo("Conheça Coleções") };
 
 // Abertura das coleções: as quatro de uma vez, no topo. Cada uma leva à sua página.
 export default function ColecoesTematicas() {
@@ -14,7 +14,7 @@ export default function ColecoesTematicas() {
       <AvisoPrototipo />
       <Cabecalho />
       <main className="mx-auto w-full max-w-[1440px] px-4 pb-24 pt-14 sm:px-8 lg:px-12 lg:pt-20">
-        <h1 className="text-5xl font-light lg:text-7xl" aria-label="Coleções Temáticas">ColeçõesTemáticas</h1>
+        <h1 className="text-5xl font-light lg:text-7xl" aria-label="Conheça Coleções">ConheçaColeções</h1>
         <p className="mt-5 max-w-xl font-light leading-relaxed text-suave">
           Cada coleção parte de um tema e constrói seu próprio universo de formas. Escolha uma para conhecer as peças e
           a história por trás delas.

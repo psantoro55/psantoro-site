@@ -18,7 +18,7 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const colecao = colecaoPorSlug((await params).slug);
-  return { title: titulo(colecao ? `Coleção ${colecao.nome}` : "Coleções Temáticas") };
+  return { title: titulo(colecao ? `Coleção ${colecao.nome}` : "Conheça Coleções") };
 }
 
 /** Agrupa em pares: uma peça grande e outra menor, deslocada — composição editorial. */
