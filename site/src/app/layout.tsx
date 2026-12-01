@@ -20,7 +20,7 @@ const cormorant = Cormorant_Garamond({
 
 export const metadata: Metadata = {
   title: "PSantoro Joias",
-  description: "Joias autorais de Paulo Santoro em ouro 18k e prata 925.",
+  description: "Joias autorais de Paulo Santoro em ouro 18k, ouro 14k e prata 925.",
   // Protótipo: não deixar o Google indexar. Remover no lançamento (Fase 7).
   robots: { index: false, follow: false },
 };

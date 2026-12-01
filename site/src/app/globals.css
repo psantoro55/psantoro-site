@@ -75,6 +75,22 @@ blockquote,
   text-transform: uppercase;
 }
 
+/* Celular (opinião do André, 01/12/2026): texto pequeno em traço fino e cinza some na tela pequena.
+   Só abaixo de 640px: rótulos um pouco maiores e texto pequeno sem o traço fino. Títulos não mudam. */
+@media (max-width: 639px) {
+  .tema-escuro {
+    --suave: #bdb5a6; /* cinza um pouco mais claro que no computador (#a39b8c) */
+  }
+  .rotulo {
+    font-size: 0.75rem;
+  }
+  .text-xs.font-light,
+  .text-sm.font-light,
+  .text-suave.font-light {
+    font-weight: 400;
+  }
+}
+
 .sem-barra {
   scrollbar-width: none;
 }

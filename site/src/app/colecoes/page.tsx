@@ -40,7 +40,7 @@ export default function ColecoesTematicas() {
                   </div>
                   <p className="serifa mt-5 text-3xl font-light text-destaque lg:text-4xl">{c.numero}</p>
                   <h2 className="mt-2 text-2xl font-light transition-colors group-hover:text-destaque-suave lg:text-3xl">{c.nome}</h2>
-                  <p className="mt-2 text-sm font-light text-suave">{c.chamada}</p>
+                  <p className="mt-2 text-[15px] leading-snug text-texto/80 sm:text-sm sm:font-light sm:text-suave">{c.chamada}</p>
                   <p className="rotulo mt-4 text-suave">{c.emBreve ? "Em breve" : `${n} peças`}</p>
                 </Link>
               </li>
