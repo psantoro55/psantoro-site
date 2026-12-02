@@ -92,7 +92,7 @@ def main():
                 "Preço": preco(valor),
                 "Peso (kg)": PESO_KG, "Altura (cm)": ALTURA, "Largura (cm)": LARGURA, "Comprimento (cm)": COMPRIMENTO,
                 "Estoque": "",  # vazio = sem limite (peça feita após o pedido)
-                "Frete gratis": "NÃO",
+                "Frete gratis": "SIM",  # política: frete sempre grátis (25/11/2026)
                 "Produto Físico": "SIM",
             })
             if i == 0:  # dados do produto só na primeira linha, como no modelo
