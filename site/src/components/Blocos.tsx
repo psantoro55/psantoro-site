@@ -118,7 +118,7 @@ export function Rodape() {
         <p>© 2027 PSantoro Joias · Design de Paulo Santoro</p>
         {/* Frase autorizada pelo suporte da Nuvemshop (Jordana, 03/12/2026); no headless o selo não é obrigatório */}
         <p>
-          Compra segura · Loja e pagamentos{" "}
+          Compra segura · Pagamentos{" "}
           <a href="https://www.nuvemshop.com.br" target="_blank" rel="noopener noreferrer" className="underline decoration-linha underline-offset-4 transition-colors hover:text-texto">
             Nuvemshop
           </a>
