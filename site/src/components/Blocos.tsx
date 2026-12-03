@@ -114,9 +114,16 @@ export function Rodape() {
           </div>
         ))}
       </div>
-      <p className="mx-auto max-w-[1440px] px-4 pb-8 text-xs text-suave sm:px-8 lg:px-12">
-        © 2027 PSantoro Joias · Design de Paulo Santoro
-      </p>
+      <div className="mx-auto flex max-w-[1440px] flex-col gap-2 px-4 pb-8 text-xs text-suave sm:flex-row sm:justify-between sm:pl-8 sm:pr-24 lg:pl-12">
+        <p>© 2027 PSantoro Joias · Design de Paulo Santoro</p>
+        {/* Frase autorizada pelo suporte da Nuvemshop (Jordana, 03/12/2026); no headless o selo não é obrigatório */}
+        <p>
+          Compra segura · Loja e pagamentos{" "}
+          <a href="https://www.nuvemshop.com.br" target="_blank" rel="noopener noreferrer" className="underline decoration-linha underline-offset-4 transition-colors hover:text-texto">
+            Nuvemshop
+          </a>
+        </p>
+      </div>
     </footer>
   );
 }
