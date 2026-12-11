@@ -2,4 +2,3 @@ Fotos que aparecem na galeria mas são pequenas (lado maior abaixo de 700 px).
 Na moldura grande elas ficam borradas. Troque por uma maior ou tire da pasta.
 Lista refeita a cada vez que a ferramenta roda.
 
-SOLAR / Anel SOLAR em ouro 18kt / 2 SOLAR 3.jpg   (492 x 581 px)
