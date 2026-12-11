@@ -60,7 +60,8 @@
   "resumo": "Anel Sete Peças, beleza do metal com movimentos.",
   "fotoNova": true,
   "imagens": [
-   "/prototipo/anel-sete-pecas-anel-sete-pecas.jpg"
+   "/prototipo/anel-sete-pecas-anel-sete-pecas.jpg",
+   "/prototipo/anel-sete-pecas-sete-pecas-2.jpg"
   ],
   "clipes": [],
   "pedras": []
@@ -831,7 +832,7 @@
    "/prototipo/anel-solar-1-anel-solar.jpg",
    "/prototipo/anel-solar-3-anel-solar.jpg",
    "/prototipo/anel-solar-5-solar-qdo.jpg",
-   "/prototipo/anel-solar-6-anel-solar.jpg"
+   "/prototipo/anel-solar-7-anel-solar.jpg"
   ],
   "clipes": [
    {
@@ -1188,7 +1189,7 @@
   "imagens": [
    "/prototipo/anel-cardeal-1-anel-cardeal.jpg",
    "/prototipo/anel-cardeal-2-dsc00591.jpg",
-   "/prototipo/anel-cardeal-3-cardeal.jpg",
+   "/prototipo/anel-cardeal-3-cardeal-gde.jpg",
    "/prototipo/anel-cardeal-4anel-cardeal-2.jpg",
    "/prototipo/anel-cardeal-5-anel-cardeal-1.jpg",
    "/prototipo/anel-cardeal-6-cardeal-2.jpg",
@@ -1611,12 +1612,11 @@
    "/prototipo/anel-saturno-3-anel-saturno-m1.jpg",
    "/prototipo/anel-saturno-4-anel-saturno.jpg",
    "/prototipo/anel-saturno-5-anel-saturno.jpg",
-   "/prototipo/anel-saturno-6-saturno-pqno.jpg",
+   "/prototipo/anel-saturno-6-saturno.jpg",
    "/prototipo/anel-saturno-7-anel-saturno-m3.jpg",
-   "/prototipo/anel-saturno-8-saturno.jpg",
+   "/prototipo/anel-saturno-9-saturno-pqno.jpg",
    "/prototipo/anel-saturno-anel-saturno-m2.jpg",
    "/prototipo/anel-saturno-anel-saturno-m4.jpg",
-   "/prototipo/anel-saturno-anel-saturno-m6.jpg",
    "/prototipo/anel-saturno-anel-saturno.jpg",
    "/prototipo/anel-saturno-saturno-2.jpg"
   ],
@@ -1977,7 +1977,6 @@
   "fotoNova": true,
   "imagens": [
    "/prototipo/anel-cruzado-5-anel-cruzado.jpg",
-   "/prototipo/anel-cruzado-6-anel-cruzado-1.jpg",
    "/prototipo/anel-cruzado-7-cruzado-1.jpg"
   ],
   "clipes": [

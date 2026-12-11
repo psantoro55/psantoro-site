@@ -14,3 +14,7 @@ Fotos para o site/
 *.docx
 .claude/settings.local.json
 Imagens depoimentos/
+
+# Espelho dos sites antigos (cópia local, não versionar)
+espelho-sites/
+Backup sites PS provedor/

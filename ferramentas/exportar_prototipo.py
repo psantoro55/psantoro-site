@@ -70,7 +70,11 @@ def preparar_foto(origem, destino_sem_ext):
         transparente = im.mode in ("RGBA", "LA") or "transparency" in im.info
         destino = destino_sem_ext.with_suffix(".png" if transparente else ".jpg")
         if destino.exists() and destino.stat().st_mtime >= origem.stat().st_mtime:
-            return destino
+            # Foto trocada mas com data antiga (copiada de outro lugar): a data não acusa,
+            # então confere também o tamanho que a cópia deveria ter
+            with Image.open(destino) as feita:
+                if abs(max(feita.size) - min(max(im.size), LADO_MAXIMO)) <= 2:
+                    return destino
         im = ImageOps.exif_transpose(im)
         im.thumbnail((LADO_MAXIMO, LADO_MAXIMO), Image.LANCZOS)
         if transparente:
